@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Cloud Architecture Basics</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Cloud Computing
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Cloud Service Models</li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Cloud Deployment Models
+              </li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Virtualization and Containers
+              </li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Cloud Storage Solutions
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Cloud Security Fundamentals
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text"
+              >Lesson Cloud Architecture Basics 1 of 6</span
+            >
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise Cloud Architecture Basics</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-cloud" />
+          <label for="intro-cloud" class="toggle">
+            Introduction to Cloud Computing
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does cloud computing primarily enable?</p>
+            <form>
+              <input type="radio" id="q1a1" name="cloud_q1" />
+              <label for="q1a1">Local storage expansion</label><br />
+              <input type="radio" id="q1a2" name="cloud_q1" />
+              <label for="q1a2">On-demand resource delivery</label><br />
+              <input type="radio" id="q1a3" name="cloud_q1" />
+              <label for="q1a3">Physical server maintenance</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is a key characteristic of cloud computing?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="cloud_q2" />
+              <label for="q2a1">Fixed hardware allocation</label><br />
+              <input type="radio" id="q2a2" name="cloud_q2" />
+              <label for="q2a2">Scalability</label><br />
+              <input type="radio" id="q2a3" name="cloud_q2" />
+              <label for="q2a3">Manual software updates</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a primary benefit of cloud computing?</p>
+            <form>
+              <input type="radio" id="q3a1" name="cloud_q3" />
+              <label for="q3a1">Increased hardware costs</label><br />
+              <input type="radio" id="q3a2" name="cloud_q3" />
+              <label for="q3a2">Cost efficiency</label><br />
+              <input type="radio" id="q3a3" name="cloud_q3" />
+              <label for="q3a3">Limited accessibility</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which technology is foundational to cloud computing?</p>
+            <form>
+              <input type="radio" id="q4a1" name="cloud_q4" />
+              <label for="q4a1">Virtualization</label><br />
+              <input type="radio" id="q4a2" name="cloud_q4" />
+              <label for="q4a2">Tape storage</label><br />
+              <input type="radio" id="q4a3" name="cloud_q4" />
+              <label for="q4a3">Analog computing</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which term describes accessing cloud resources over the internet?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="cloud_q5" />
+              <label for="q5a1">Local access</label><br />
+              <input type="radio" id="q5a2" name="cloud_q5" />
+              <label for="q5a2">Broad network access</label><br />
+              <input type="radio" id="q5a3" name="cloud_q5" />
+              <label for="q5a3">Restricted connectivity</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a common example of a cloud provider?</p>
+            <form>
+              <input type="radio" id="q6a1" name="cloud_q6" />
+              <label for="q6a1">Amazon Web Services (AWS)</label><br />
+              <input type="radio" id="q6a2" name="cloud_q6" />
+              <label for="q6a2">Microsoft Word</label><br />
+              <input type="radio" id="q6a3" name="cloud_q6" />
+              <label for="q6a3">Adobe Photoshop</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which model allows users to rent virtual machines?</p>
+            <form>
+              <input type="radio" id="q7a1" name="cloud_q7" />
+              <label for="q7a1">Infrastructure as a Service</label><br />
+              <input type="radio" id="q7a2" name="cloud_q7" />
+              <label for="q7a2">Software as a Service</label><br />
+              <input type="radio" id="q7a3" name="cloud_q7" />
+              <label for="q7a3">Platform as a Service</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does elasticity in cloud computing refer to?</p>
+            <form>
+              <input type="radio" id="q8a1" name="cloud_q8" />
+              <label for="q8a1">Fixed resource allocation</label><br />
+              <input type="radio" id="q8a2" name="cloud_q8" />
+              <label for="q8a2">Dynamic resource scaling</label><br />
+              <input type="radio" id="q8a3" name="cloud_q8" />
+              <label for="q8a3">Manual server upgrades</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which feature allows cloud resources to be shared across users?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="cloud_q9" />
+              <label for="q9a1">Multi-tenancy</label><br />
+              <input type="radio" id="q9a2" name="cloud_q9" />
+              <label for="q9a2">Single-tenancy</label><br />
+              <input type="radio" id="q9a3" name="cloud_q9" />
+              <label for="q9a3">Dedicated hosting</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key driver for adopting cloud computing?</p>
+            <form>
+              <input type="radio" id="q10a1" name="cloud_q10" />
+              <label for="q10a1">Reduced flexibility</label><br />
+              <input type="radio" id="q10a2" name="cloud_q10" />
+              <label for="q10a2">Business agility</label><br />
+              <input type="radio" id="q10a3" name="cloud_q10" />
+              <label for="q10a3">Increased capital expenditure</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="cloud-service-models" />
+          <label for="cloud-service-models" class="toggle">
+            Cloud Service Models <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does IaaS stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="cloud_q1" />
+              <label for="q1a1">Internet as a Service</label><br />
+              <input type="radio" id="q1a2" name="cloud_q1" />
+              <label for="q1a2">Infrastructure as a Service</label><br />
+              <input type="radio" id="q1a3" name="cloud_q1" />
+              <label for="q1a3">Information as a Service</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which service model provides access to software applications?</p>
+            <form>
+              <input type="radio" id="q2a1" name="cloud_q2" />
+              <label for="q2a1">PaaS</label><br />
+              <input type="radio" id="q2a2" name="cloud_q2" />
+              <label for="q2a2">SaaS</label><br />
+              <input type="radio" id="q2a3" name="cloud_q2" />
+              <label for="q2a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which service model is used for developing applications?</p>
+            <form>
+              <input type="radio" id="q3a1" name="cloud_q3" />
+              <label for="q3a1">Platform as a Service</label><br />
+              <input type="radio" id="q3a2" name="cloud_q3" />
+              <label for="q3a2">Software as a Service</label><br />
+              <input type="radio" id="q3a3" name="cloud_q3" />
+              <label for="q3a3">Infrastructure as a Service</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which model provides virtualized computing resources?</p>
+            <form>
+              <input type="radio" id="q4a1" name="cloud_q4" />
+              <label for="q4a1">IaaS</label><br />
+              <input type="radio" id="q4a2" name="cloud_q4" />
+              <label for="q4a2">SaaS</label><br />
+              <input type="radio" id="q4a3" name="cloud_q4" />
+              <label for="q4a3">PaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which service model requires the least management from the user?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="cloud_q5" />
+              <label for="q5a1">IaaS</label><br />
+              <input type="radio" id="q5a2" name="cloud_q5" />
+              <label for="q5a2">SaaS</label><br />
+              <input type="radio" id="q5a3" name="cloud_q5" />
+              <label for="q5a3">PaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which model includes tools for application development?</p>
+            <form>
+              <input type="radio" id="q6a1" name="cloud_q6" />
+              <label for="q6a1">SaaS</label><br />
+              <input type="radio" id="q6a2" name="cloud_q6" />
+              <label for="q6a2">PaaS</label><br />
+              <input type="radio" id="q6a3" name="cloud_q6" />
+              <label for="q6a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which service model is exemplified by Google Docs?</p>
+            <form>
+              <input type="radio" id="q7a1" name="cloud_q7" />
+              <label for="q7a1">SaaS</label><br />
+              <input type="radio" id="q7a2" name="cloud_q7" />
+              <label for="q7a2">PaaS</label><br />
+              <input type="radio" id="q7a3" name="cloud_q7" />
+              <label for="q7a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which model allows users to manage operating systems?</p>
+            <form>
+              <input type="radio" id="q8a1" name="cloud_q8" />
+              <label for="q8a1">SaaS</label><br />
+              <input type="radio" id="q8a2" name="cloud_q8" />
+              <label for="q8a2">IaaS</label><br />
+              <input type="radio" id="q8a3" name="cloud_q8" />
+              <label for="q8a3">PaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which service model is best for hosting custom applications?</p>
+            <form>
+              <input type="radio" id="q9a1" name="cloud_q9" />
+              <label for="q9a1">PaaS</label><br />
+              <input type="radio" id="q9a2" name="cloud_q9" />
+              <label for="q9a2">SaaS</label><br />
+              <input type="radio" id="q9a3" name="cloud_q9" />
+              <label for="q9a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which model is most suitable for managing virtual machines?</p>
+            <form>
+              <input type="radio" id="q10a1" name="cloud_q10" />
+              <label for="q10a1">IaaS</label><br />
+              <input type="radio" id="q10a2" name="cloud_q10" />
+              <label for="q10a2">SaaS</label><br />
+              <input type="radio" id="q10a3" name="cloud_q10" />
+              <label for="q10a3">PaaS</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="cloud-deployment-models" />
+          <label for="cloud-deployment-models" class="toggle">
+            Cloud Deployment Models <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which deployment model is accessible to the general public?</p>
+            <form>
+              <input type="radio" id="q1a1" name="cloud_q1" />
+              <label for="q1a1">Private cloud</label><br />
+              <input type="radio" id="q1a2" name="cloud_q1" />
+              <label for="q1a2">Public cloud</label><br />
+              <input type="radio" id="q1a3" name="cloud_q1" />
+              <label for="q1a3">Hybrid cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which deployment model is exclusive to a single organization?</p>
+            <form>
+              <input type="radio" id="q2a1" name="cloud_q2" />
+              <label for="q2a1">Public cloud</label><br />
+              <input type="radio" id="q2a2" name="cloud_q2" />
+              <label for="q2a2">Private cloud</label><br />
+              <input type="radio" id="q2a3" name="cloud_q2" />
+              <label for="q2a3">Community cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which model combines public and private clouds?</p>
+            <form>
+              <input type="radio" id="q3a1" name="cloud_q3" />
+              <label for="q3a1">Hybrid cloud</label><br />
+              <input type="radio" id="q3a2" name="cloud_q3" />
+              <label for="q3a2">Community cloud</label><br />
+              <input type="radio" id="q3a3" name="cloud_q3" />
+              <label for="q3a3">Public cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which model is shared by organizations with similar needs?</p>
+            <form>
+              <input type="radio" id="q4a1" name="cloud_q4" />
+              <label for="q4a1">Community cloud</label><br />
+              <input type="radio" id="q4a2" name="cloud_q4" />
+              <label for="q4a2">Private cloud</label><br />
+              <input type="radio" id="q4a3" name="cloud_q4" />
+              <label for="q4a3">Public cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which model offers the highest level of control?</p>
+            <form>
+              <input type="radio" id="q5a1" name="cloud_q5" />
+              <label for="q5a1">Public cloud</label><br />
+              <input type="radio" id="q5a2" name="cloud_q5" />
+              <label for="q5a2">Private cloud</label><br />
+              <input type="radio" id="q5a3" name="cloud_q5" />
+              <label for="q5a3">Hybrid cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which model is most cost-effective for general use?</p>
+            <form>
+              <input type="radio" id="q6a1" name="cloud_q6" />
+              <label for="q6a1">Private cloud</label><br />
+              <input type="radio" id="q6a2" name="cloud_q6" />
+              <label for="q6a2">Public cloud</label><br />
+              <input type="radio" id="q6a3" name="cloud_q6" />
+              <label for="q6a3">Community cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which model is best for sensitive data?</p>
+            <form>
+              <input type="radio" id="q7a1" name="cloud_q7" />
+              <label for="q7a1">Public cloud</label><br />
+              <input type="radio" id="q7a2" name="cloud_q7" />
+              <label for="q7a2">Private cloud</label><br />
+              <input type="radio" id="q7a3" name="cloud_q7" />
+              <label for="q7a3">Community cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which model balances cost and security?</p>
+            <form>
+              <input type="radio" id="q8a1" name="cloud_q8" />
+              <label for="q8a1">Public cloud</label><br />
+              <input type="radio" id="q8a2" name="cloud_q8" />
+              <label for="q8a2">Hybrid cloud</label><br />
+              <input type="radio" id="q8a3" name="cloud_q8" />
+              <label for="q8a3">Private cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which model is used by healthcare organizations sharing resources?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="cloud_q9" />
+              <label for="q9a1">Community cloud</label><br />
+              <input type="radio" id="q9a2" name="cloud_q9" />
+              <label for="q9a2">Public cloud</label><br />
+              <input type="radio" id="q9a3" name="cloud_q9" />
+              <label for="q9a3">Hybrid cloud</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which model is hosted on third-party infrastructure?</p>
+            <form>
+              <input type="radio" id="q10a1" name="cloud_q10" />
+              <label for="q10a1">Private cloud</label><br />
+              <input type="radio" id="q10a2" name="cloud_q10" />
+              <label for="q10a2">Public cloud</label><br />
+              <input type="radio" id="q10a3" name="cloud_q10" />
+              <label for="q10a3">Community cloud</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="cloud-virtualization" />
+          <label for="cloud-virtualization" class="toggle">
+            Virtualization and Containers <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the main purpose of virtualization?</p>
+            <form>
+              <input type="radio" id="q1a1" name="cloud_q1" />
+              <label for="q1a1">Run multiple OS on one physical server</label
+              ><br />
+              <input type="radio" id="q1a2" name="cloud_q1" />
+              <label for="q1a2">Increase physical server count</label><br />
+              <input type="radio" id="q1a3" name="cloud_q1" />
+              <label for="q1a3">Reduce network bandwidth</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a hypervisor?</p>
+            <form>
+              <input type="radio" id="q2a1" name="cloud_q2" />
+              <label for="q2a1">Virtual machine monitor</label><br />
+              <input type="radio" id="q2a2" name="cloud_q2" />
+              <label for="q2a2">Network router</label><br />
+              <input type="radio" id="q2a3" name="cloud_q2" />
+              <label for="q2a3">Storage controller</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a container?</p>
+            <form>
+              <input type="radio" id="q3a1" name="cloud_q3" />
+              <label for="q3a1">Lightweight virtualized environment</label
+              ><br />
+              <input type="radio" id="q3a2" name="cloud_q3" />
+              <label for="q3a2">Physical server</label><br />
+              <input type="radio" id="q3a3" name="cloud_q3" />
+              <label for="q3a3">Database system</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which technology is used to manage containers?</p>
+            <form>
+              <input type="radio" id="q4a1" name="cloud_q4" />
+              <label for="q4a1">Docker</label><br />
+              <input type="radio" id="q4a2" name="cloud_q4" />
+              <label for="q4a2">VMware</label><br />
+              <input type="radio" id="q4a3" name="cloud_q4" />
+              <label for="q4a3">Hyper-V</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of containers over virtual machines?</p>
+            <form>
+              <input type="radio" id="q5a1" name="cloud_q5" />
+              <label for="q5a1">Higher resource efficiency</label><br />
+              <input type="radio" id="q5a2" name="cloud_q5" />
+              <label for="q5a2">More isolated environments</label><br />
+              <input type="radio" id="q5a3" name="cloud_q5" />
+              <label for="q5a3">Slower deployment</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which component is shared in containerized environments?</p>
+            <form>
+              <input type="radio" id="q6a1" name="cloud_q6" />
+              <label for="q6a1">Operating system kernel</label><br />
+              <input type="radio" id="q6a2" name="cloud_q6" />
+              <label for="q6a2">Entire operating system</label><br />
+              <input type="radio" id="q6a3" name="cloud_q6" />
+              <label for="q6a3">Physical hardware</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which tool orchestrates container deployment?</p>
+            <form>
+              <input type="radio" id="q7a1" name="cloud_q7" />
+              <label for="q7a1">Kubernetes</label><br />
+              <input type="radio" id="q7a2" name="cloud_q7" />
+              <label for="q7a2">VirtualBox</label><br />
+              <input type="radio" id="q7a3" name="cloud_q7" />
+              <label for="q7a3">XenServer</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does a Type 1 hypervisor run on?</p>
+            <form>
+              <input type="radio" id="q8a1" name="cloud_q8" />
+              <label for="q8a1">Bare metal</label><br />
+              <input type="radio" id="q8a2" name="cloud_q8" />
+              <label for="q8a2">Operating system</label><br />
+              <input type="radio" id="q8a3" name="cloud_q8" />
+              <label for="q8a3">Application layer</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a key feature of containers?</p>
+            <form>
+              <input type="radio" id="q9a1" name="cloud_q9" />
+              <label for="q9a1">Portability</label><br />
+              <input type="radio" id="q9a2" name="cloud_q9" />
+              <label for="q9a2">Heavy resource usage</label><br />
+              <input type="radio" id="q9a3" name="cloud_q9" />
+              <label for="q9a3">Fixed configurations</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which is a common use case for virtualization?</p>
+            <form>
+              <input type="radio" id="q10a1" name="cloud_q10" />
+              <label for="q10a1">Server consolidation</label><br />
+              <input type="radio" id="q10a2" name="cloud_q10" />
+              <label for="q10a2">Physical server expansion</label><br />
+              <input type="radio" id="q10a3" name="cloud_q10" />
+              <label for="q10a3">Network encryption</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="cloud-storage" />
+          <label for="cloud-storage" class="toggle">
+            Cloud Storage Solutions <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a type of cloud storage?</p>
+            <form>
+              <input type="radio" id="q1a1" name="cloud_q1" />
+              <label for="q1a1">Object storage</label><br />
+              <input type="radio" id="q1a2" name="cloud_q1" />
+              <label for="q1a2">Physical storage</label><br />
+              <input type="radio" id="q1a3" name="cloud_q1" />
+              <label for="q1a3">Tape storage</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which storage type is best for unstructured data?</p>
+            <form>
+              <input type="radio" id="q2a1" name="cloud_q2" />
+              <label for="q2a1">Block storage</label><br />
+              <input type="radio" id="q2a2" name="cloud_q2" />
+              <label for="q2a2">Object storage</label><br />
+              <input type="radio" id="q2a3" name="cloud_q2" />
+              <label for="q2a3">File storage</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which storage type is used for databases?</p>
+            <form>
+              <input type="radio" id="q3a1" name="cloud_q3" />
+              <label for="q3a1">Block storage</label><br />
+              <input type="radio" id="q3a2" name="cloud_q3" />
+              <label for="q3a2">Object storage</label><br />
+              <input type="radio" id="q3a3" name="cloud_q3" />
+              <label for="q3a3">File storage</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which storage type mimics traditional file systems?</p>
+            <form>
+              <input type="radio" id="q4a1" name="cloud_q4" />
+              <label for="q4a1">File storage</label><br />
+              <input type="radio" id="q4a2" name="cloud_q4" />
+              <label for="q4a2">Block storage</label><br />
+              <input type="radio" id="q4a3" name="cloud_q4" />
+              <label for="q4a3">Object storage</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of cloud storage?</p>
+            <form>
+              <input type="radio" id="q5a1" name="cloud_q5" />
+              <label for="q5a1">Scalability</label><br />
+              <input type="radio" id="q5a2" name="cloud_q5" />
+              <label for="q5a2">Fixed capacity</label><br />
+              <input type="radio" id="q5a3" name="cloud_q5" />
+              <label for="q5a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which service is an example of object storage?</p>
+            <form>
+              <input type="radio" id="q6a1" name="cloud_q6" />
+              <label for="q6a1">Amazon S3</label><br />
+              <input type="radio" id="q6a2" name="cloud_q6" />
+              <label for="q6a2">Amazon EBS</label><br />
+              <input type="radio" id="q6a3" name="cloud_q6" />
+              <label for="q6a3">Amazon EFS</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which storage type is best for high-performance computing?</p>
+            <form>
+              <input type="radio" id="q7a1" name="cloud_q7" />
+              <label for="q7a1">Block storage</label><br />
+              <input type="radio" id="q7a2" name="cloud_q7" />
+              <label for="q7a2">File storage</label><br />
+              <input type="radio" id="q7a3" name="cloud_q7" />
+              <label for="q7a3">Object storage</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a feature of object storage?</p>
+            <form>
+              <input type="radio" id="q8a1" name="cloud_q8" />
+              <label for="q8a1">Metadata tagging</label><br />
+              <input type="radio" id="q8a2" name="cloud_q8" />
+              <label for="q8a2">Fixed block size</label><br />
+              <input type="radio" id="q8a3" name="cloud_q8" />
+              <label for="q8a3">Hierarchical structure</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which storage type is used for shared file access?</p>
+            <form>
+              <input type="radio" id="q9a1" name="cloud_q9" />
+              <label for="q9a1">File storage</label><br />
+              <input type="radio" id="q9a2" name="cloud_q9" />
+              <label for="q9a2">Block storage</label><br />
+              <input type="radio" id="q9a3" name="cloud_q9" />
+              <label for="q9a3">Object storage</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which is a common use case for cloud storage?</p>
+            <form>
+              <input type="radio" id="q10a1" name="cloud_q10" />
+              <label for="q10a1">Data archiving</label><br />
+              <input type="radio" id="q10a2" name="cloud_q10" />
+              <label for="q10a2">Physical server maintenance</label><br />
+              <input type="radio" id="q10a3" name="cloud_q10" />
+              <label for="q10a3">Local processing</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="cloud-security" />
+          <label for="cloud-security" class="toggle">
+            Cloud Security Fundamentals <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a key aspect of cloud security?</p>
+            <form>
+              <input type="radio" id="q1a1" name="cloud_q1" />
+              <label for="q1a1">Data encryption</label><br />
+              <input type="radio" id="q1a2" name="cloud_q1" />
+              <label for="q1a2">Physical server access</label><br />
+              <input type="radio" id="q1a3" name="cloud_q1" />
+              <label for="q1a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which protocol is used for secure data transfer in the cloud?</p>
+            <form>
+              <input type="radio" id="q2a1" name="cloud_q2" />
+              <label for="q2a1">HTTP</label><br />
+              <input type="radio" id="q2a2" name="cloud_q2" />
+              <label for="q2a2">HTTPS</label><br />
+              <input type="radio" id="q2a3" name="cloud_q2" />
+              <label for="q2a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is used to control access in cloud environments?</p>
+            <form>
+              <input type="radio" id="q3a1" name="cloud_q3" />
+              <label for="q3a1">Identity and Access Management</label><br />
+              <input type="radio" id="q3a2" name="cloud_q3" />
+              <label for="q3a2">Network firewalls</label><br />
+              <input type="radio" id="q3a3" name="cloud_q3" />
+              <label for="q3a3">Physical locks</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What protects data at rest in the cloud?</p>
+            <form>
+              <input type="radio" id="q4a1" name="cloud_q4" />
+              <label for="q4a1">Encryption</label><br />
+              <input type="radio" id="q4a2" name="cloud_q4" />
+              <label for="q4a2">Compression</label><br />
+              <input type="radio" id="q4a3" name="cloud_q4" />
+              <label for="q4a3">Redundancy</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common cloud security threat?</p>
+            <form>
+              <input type="radio" id="q5a1" name="cloud_q5" />
+              <label for="q5a1">Data breaches</label><br />
+              <input type="radio" id="q5a2" name="cloud_q5" />
+              <label for="q5a2">Slow performance</label><br />
+              <input type="radio" id="q5a3" name="cloud_q5" />
+              <label for="q5a3">High latency</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What ensures compliance in cloud environments?</p>
+            <form>
+              <input type="radio" id="q6a1" name="cloud_q6" />
+              <label for="q6a1">Audit logging</label><br />
+              <input type="radio" id="q6a2" name="cloud_q6" />
+              <label for="q6a2">Data compression</label><br />
+              <input type="radio" id="q6a3" name="cloud_q6" />
+              <label for="q6a3">Network routing</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is used to secure cloud network traffic?</p>
+            <form>
+              <input type="radio" id="q7a1" name="cloud_q7" />
+              <label for="q7a1">Virtual Private Network</label><br />
+              <input type="radio" id="q7a2" name="cloud_q7" />
+              <label for="q7a2">Public Wi-Fi</label><br />
+              <input type="radio" id="q7a3" name="cloud_q7" />
+              <label for="q7a3">Local storage</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a method to protect cloud credentials?</p>
+            <form>
+              <input type="radio" id="q8a1" name="cloud_q8" />
+              <label for="q8a1">Multi-factor authentication</label><br />
+              <input type="radio" id="q8a2" name="cloud_q8" />
+              <label for="q8a2">Single password</label><br />
+              <input type="radio" id="q8a3" name="cloud_q8" />
+              <label for="q8a3">Open access</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What monitors cloud environments for threats?</p>
+            <form>
+              <input type="radio" id="q9a1" name="cloud_q9" />
+              <label for="q9a1">Intrusion detection system</label><br />
+              <input type="radio" id="q9a2" name="cloud_q9" />
+              <label for="q9a2">Data compression tool</label><br />
+              <input type="radio" id="q9a3" name="cloud_q9" />
+              <label for="q9a3">File sharing service</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a shared responsibility in cloud security?</p>
+            <form>
+              <input type="radio" id="q10a1" name="cloud_q10" />
+              <label for="q10a1">Securing user data</label><br />
+              <input type="radio" id="q10a2" name="cloud_q10" />
+              <label for="q10a2">Physical server maintenance</label><br />
+              <input type="radio" id="q10a3" name="cloud_q10" />
+              <label for="q10a3">Hardware upgrades</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="../Javascript/Cloud_Architecture_Basics.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>

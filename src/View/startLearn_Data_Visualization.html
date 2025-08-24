@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn Data Visualization</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Data Visualization</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/DataViz_Intro.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Data Visualization
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Types of Charts</li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Data Visualization Tools
+              </li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Principles of Effective Visualization
+              </li>
+              <li onclick="changeLesson(4)">Lesson 5: Working with Data</li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Interactive Visualizations
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-dataviz" />
+          <label for="intro-dataviz" class="toggle">
+            Introduction to Data Visualization
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary goal of data visualization?</p>
+            <form>
+              <input type="radio" id="q1a1" name="dataviz_q1" />
+              <label for="q1a1">To make data look complex</label><br />
+              <input type="radio" id="q1a2" name="dataviz_q1" />
+              <label for="q1a2">To communicate insights clearly</label><br />
+              <input type="radio" id="q1a3" name="dataviz_q1" />
+              <label for="q1a3">To store large datasets</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is a common use case for data
+              visualization?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="dataviz_q2" />
+              <label for="q2a1">Writing code</label><br />
+              <input type="radio" id="q2a2" name="dataviz_q2" />
+              <label for="q2a2">Identifying trends in data</label><br />
+              <input type="radio" id="q2a3" name="dataviz_q2" />
+              <label for="q2a3">Encrypting data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does a good data visualization avoid?</p>
+            <form>
+              <input type="radio" id="q3a1" name="dataviz_q3" />
+              <label for="q3a1">Clear labels</label><br />
+              <input type="radio" id="q3a2" name="dataviz_q3" />
+              <label for="q3a2">Visual clutter</label><br />
+              <input type="radio" id="q3a3" name="dataviz_q3" />
+              <label for="q3a3">Accurate data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which type of data is often visualized using charts?</p>
+            <form>
+              <input type="radio" id="q4a1" name="dataviz_q4" />
+              <label for="q4a1">Qualitative data only</label><br />
+              <input type="radio" id="q4a2" name="dataviz_q4" />
+              <label for="q4a2">Quantitative data</label><br />
+              <input type="radio" id="q4a3" name="dataviz_q4" />
+              <label for="q4a3">Unstructured text</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which of the following is an example of a data visualization?</p>
+            <form>
+              <input type="radio" id="q5a1" name="dataviz_q5" />
+              <label for="q5a1">A spreadsheet</label><br />
+              <input type="radio" id="q5a2" name="dataviz_q5" />
+              <label for="q5a2">A bar chart</label><br />
+              <input type="radio" id="q5a3" name="dataviz_q5" />
+              <label for="q5a3">A text document</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Why is color important in data visualization?</p>
+            <form>
+              <input type="radio" id="q6a1" name="dataviz_q6" />
+              <label for="q6a1">To make charts look pretty</label><br />
+              <input type="radio" id="q6a2" name="dataviz_q6" />
+              <label for="q6a2">To highlight patterns and differences</label
+              ><br />
+              <input type="radio" id="q6a3" name="dataviz_q6" />
+              <label for="q6a3">To reduce data accuracy</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which of the following is a benefit of data visualization?</p>
+            <form>
+              <input type="radio" id="q7a1" name="dataviz_q7" />
+              <label for="q7a1">Faster decision-making</label><br />
+              <input type="radio" id="q7a2" name="dataviz_q7" />
+              <label for="q7a2">Increased data storage</label><br />
+              <input type="radio" id="q7a3" name="dataviz_q7" />
+              <label for="q7a3">Reduced data accuracy</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does a legend in a chart typically represent?</p>
+            <form>
+              <input type="radio" id="q8a1" name="dataviz_q8" />
+              <label for="q8a1">The chart title</label><br />
+              <input type="radio" id="q8a2" name="dataviz_q8" />
+              <label for="q8a2">The meaning of colors or symbols</label><br />
+              <input type="radio" id="q8a3" name="dataviz_q8" />
+              <label for="q8a3">The data source</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which of the following is a key component of a data visualization?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="dataviz_q9" />
+              <label for="q9a1">A long paragraph</label><br />
+              <input type="radio" id="q9a2" name="dataviz_q9" />
+              <label for="q9a2">A clear axis</label><br />
+              <input type="radio" id="q9a3" name="dataviz_q9" />
+              <label for="q9a3">A database query</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which field heavily relies on data visualization?</p>
+            <form>
+              <input type="radio" id="q10a1" name="dataviz_q10" />
+              <label for="q10a1">Data science</label><br />
+              <input type="radio" id="q10a2" name="dataviz_q10" />
+              <label for="q10a2">Graphic design</label><br />
+              <input type="radio" id="q10a3" name="dataviz_q10" />
+              <label for="q10a3">Text editing</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="chart-types" />
+          <label for="chart-types" class="toggle">
+            Types of Charts <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which chart is best for comparing values across categories?</p>
+            <form>
+              <input type="radio" id="q1a1" name="dataviz_q1" />
+              <label for="q1a1">Bar chart</label><br />
+              <input type="radio" id="q1a2" name="dataviz_q1" />
+              <label for="q1a2">Pie chart</label><br />
+              <input type="radio" id="q1a3" name="dataviz_q1" />
+              <label for="q1a3">Line chart</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which chart is ideal for showing trends over time?</p>
+            <form>
+              <input type="radio" id="q2a1" name="dataviz_q2" />
+              <label for="q2a1">Pie chart</label><br />
+              <input type="radio" id="q2a2" name="dataviz_q2" />
+              <label for="q2a2">Line chart</label><br />
+              <input type="radio" id="q2a3" name="dataviz_q2" />
+              <label for="q2a3">Scatter plot</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which chart is used to show the distribution of data?</p>
+            <form>
+              <input type="radio" id="q3a1" name="dataviz_q3" />
+              <label for="q3a1">Histogram</label><br />
+              <input type="radio" id="q3a2" name="dataviz_q3" />
+              <label for="q3a2">Pie chart</label><br />
+              <input type="radio" id="q3a3" name="dataviz_q3" />
+              <label for="q3a3">Bar chart</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which chart is best for showing proportions of a whole?</p>
+            <form>
+              <input type="radio" id="q4a1" name="dataviz_q4" />
+              <label for="q4a1">Line chart</label><br />
+              <input type="radio" id="q4a2" name="dataviz_q4" />
+              <label for="q4a2">Pie chart</label><br />
+              <input type="radio" id="q4a3" name="dataviz_q4" />
+              <label for="q4a3">Scatter plot</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which chart is used to show relationships between two variables?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="dataviz_q5" />
+              <label for="q5a1">Bar chart</label><br />
+              <input type="radio" id="q5a2" name="dataviz_q5" />
+              <label for="q5a2">Scatter plot</label><br />
+              <input type="radio" id="q5a3" name="dataviz_q5" />
+              <label for="q5a3">Pie chart</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which chart is suitable for showing hierarchical data?</p>
+            <form>
+              <input type="radio" id="q6a1" name="dataviz_q6" />
+              <label for="q6a1">Tree map</label><br />
+              <input type="radio" id="q6a2" name="dataviz_q6" />
+              <label for="q6a2">Line chart</label><br />
+              <input type="radio" id="q6a3" name="dataviz_q6" />
+              <label for="q6a3">Bar chart</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which chart is used to compare multiple variables across
+              categories?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="dataviz_q7" />
+              <label for="q7a1">Stacked bar chart</label><br />
+              <input type="radio" id="q7a2" name="dataviz_q7" />
+              <label for="q7a2">Pie chart</label><br />
+              <input type="radio" id="q7a3" name="dataviz_q7" />
+              <label for="q7a3">Line chart</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which chart is used to show geographic data?</p>
+            <form>
+              <input type="radio" id="q8a1" name="dataviz_q8" />
+              <label for="q8a1">Bar chart</label><br />
+              <input type="radio" id="q8a2" name="dataviz_q8" />
+              <label for="q8a2">Map</label><br />
+              <input type="radio" id="q8a3" name="dataviz_q8" />
+              <label for="q8a3">Pie chart</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which chart is best for showing changes in data over time?</p>
+            <form>
+              <input type="radio" id="q9a1" name="dataviz_q9" />
+              <label for="q9a1">Area chart</label><br />
+              <input type="radio" id="q9a2" name="dataviz_q9" />
+              <label for="q9a2">Pie chart</label><br />
+              <input type="radio" id="q9a3" name="dataviz_q9" />
+              <label for="q9a3">Bar chart</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which chart is used to show the frequency of data?</p>
+            <form>
+              <input type="radio" id="q10a1" name="dataviz_q10" />
+              <label for="q10a1">Histogram</label><br />
+              <input type="radio" id="q10a2" name="dataviz_q10" />
+              <label for="q10a2">Pie chart</label><br />
+              <input type="radio" id="q10a3" name="dataviz_q10" />
+              <label for="q10a3">Line chart</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="dataviz-tools" />
+          <label for="dataviz-tools" class="toggle">
+            Data Visualization Tools <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which tool is commonly used for creating interactive
+              visualizations?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="dataviz_q1" />
+              <label for="q1a1">Tableau</label><br />
+              <input type="radio" id="q1a2" name="dataviz_q1" />
+              <label for="q1a2">Notepad</label><br />
+              <input type="radio" id="q1a3" name="dataviz_q1" />
+              <label for="q1a3">Photoshop</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which tool is a JavaScript library for creating dynamic charts?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="dataviz_q2" />
+              <label for="q2a1">D3.js</label><br />
+              <input type="radio" id="q2a2" name="dataviz_q2" />
+              <label for="q2a2">Excel</label><br />
+              <input type="radio" id="q2a3" name="dataviz_q2" />
+              <label for="q2a3">Word</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which tool is known for its ease of use in creating dashboards?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="dataviz_q3" />
+              <label for="q3a1">Power BI</label><br />
+              <input type="radio" id="q3a2" name="dataviz_q3" />
+              <label for="q3a2">GIMP</label><br />
+              <input type="radio" id="q3a3" name="dataviz_q3" />
+              <label for="q3a3">Notepad++</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which tool is primarily used for statistical analysis and
+              visualization?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="dataviz_q4" />
+              <label for="q4a1">R</label><br />
+              <input type="radio" id="q4a2" name="dataviz_q4" />
+              <label for="q4a2">Sublime Text</label><br />
+              <input type="radio" id="q4a3" name="dataviz_q4" />
+              <label for="q4a3">Atom</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which tool is popular for creating Python-based visualizations?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="dataviz_q5" />
+              <label for="q5a1">Matplotlib</label><br />
+              <input type="radio" id="q5a2" name="dataviz_q5" />
+              <label for="q5a2">Photoshop</label><br />
+              <input type="radio" id="q5a3" name="dataviz_q5" />
+              <label for="q5a3">Brackets</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which tool is used for creating web-based interactive
+              visualizations?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="dataviz_q6" />
+              <label for="q6a1">Plotly</label><br />
+              <input type="radio" id="q6a2" name="dataviz_q6" />
+              <label for="q6a2">Notepad</label><br />
+              <input type="radio" id="q6a3" name="dataviz_q6" />
+              <label for="q6a3">Wordpad</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which tool is known for its drag-and-drop interface?</p>
+            <form>
+              <input type="radio" id="q7a1" name="dataviz_q7" />
+              <label for="q7a1">Tableau</label><br />
+              <input type="radio" id="q7a2" name="dataviz_q7" />
+              <label for="q7a2">Vim</label><br />
+              <input type="radio" id="q7a3" name="dataviz_q7" />
+              <label for="q7a3">Emacs</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which tool is used for creating visualizations in Jupyter
+              notebooks?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="dataviz_q8" />
+              <label for="q8a1">Seaborn</label><br />
+              <input type="radio" id="q8a2" name="dataviz_q8" />
+              <label for="q8a2">Sublime Text</label><br />
+              <input type="radio" id="q8a3" name="dataviz_q8" />
+              <label for="q8a3">Notepad++</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which tool is used for creating geographic visualizations?</p>
+            <form>
+              <input type="radio" id="q9a1" name="dataviz_q9" />
+              <label for="q9a1">ArcGIS</label><br />
+              <input type="radio" id="q9a2" name="dataviz_q9" />
+              <label for="q9a2">Brackets</label><br />
+              <input type="radio" id="q9a3" name="dataviz_q9" />
+              <label for="q9a3">Atom</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which tool is known for its integration with Microsoft products?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="dataviz_q10" />
+              <label for="q10a1">Power BI</label><br />
+              <input type="radio" id="q10a2" name="dataviz_q10" />
+              <label for="q10a2">Sublime Text</label><br />
+              <input type="radio" id="q10a3" name="dataviz_q10" />
+              <label for="q10a3">Notepad</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="viz-principles" />
+          <label for="viz-principles" class="toggle">
+            Principles of Effective Visualization
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which principle emphasizes avoiding unnecessary elements in a
+              visualization?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="dataviz_q1" />
+              <label for="q1a1">Minimize clutter</label><br />
+              <input type="radio" id="q1a2" name="dataviz_q1" />
+              <label for="q1a2">Maximize colors</label><br />
+              <input type="radio" id="q1a3" name="dataviz_q1" />
+              <label for="q1a3">Use 3D effects</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which principle focuses on ensuring data is accurately
+              represented?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="dataviz_q2" />
+              <label for="q2a1">Data integrity</label><br />
+              <input type="radio" id="q2a2" name="dataviz_q2" />
+              <label for="q2a2">Visual appeal</label><br />
+              <input type="radio" id="q2a3" name="dataviz_q2" />
+              <label for="q2a3">Complex design</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which principle ensures that visualizations are easy to
+              understand?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="dataviz_q3" />
+              <label for="q3a1">Clarity</label><br />
+              <input type="radio" id="q3a2" name="dataviz_q3" />
+              <label for="q3a2">Complexity</label><br />
+              <input type="radio" id="q3a3" name="dataviz_q3" />
+              <label for="q3a3">Decoration</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which principle involves choosing the right chart for the data?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="dataviz_q4" />
+              <label for="q4a1">Appropriate chart selection</label><br />
+              <input type="radio" id="q4a2" name="dataviz_q4" />
+              <label for="q4a2">Color variety</label><br />
+              <input type="radio" id="q4a3" name="dataviz_q4" />
+              <label for="q4a3">3D effects</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which principle emphasizes the use of consistent scales?</p>
+            <form>
+              <input type="radio" id="q5a1" name="dataviz_q5" />
+              <label for="q5a1">Consistency</label><br />
+              <input type="radio" id="q5a2" name="dataviz_q5" />
+              <label for="q5a2">Variety</label><br />
+              <input type="radio" id="q5a3" name="dataviz_q5" />
+              <label for="q5a3">Decoration</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which principle ensures that visualizations are accessible to all
+              users?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="dataviz_q6" />
+              <label for="q6a1">Accessibility</label><br />
+              <input type="radio" id="q6a2" name="dataviz_q6" />
+              <label for="q6a2">Complexity</label><br />
+              <input type="radio" id="q6a3" name="dataviz_q6" />
+              <label for="q6a3">3D effects</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which principle focuses on highlighting the most important data?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="dataviz_q7" />
+              <label for="q7a1">Emphasis</label><br />
+              <input type="radio" id="q7a2" name="dataviz_q7" />
+              <label for="q7a2">Uniformity</label><br />
+              <input type="radio" id="q7a3" name="dataviz_q7" />
+              <label for="q7a3">Decoration</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which principle involves using colors effectively?</p>
+            <form>
+              <input type="radio" id="q8a1" name="dataviz_q8" />
+              <label for="q8a1">Color usage</label><br />
+              <input type="radio" id="q8a2" name="dataviz_q8" />
+              <label for="q8a2">Complex design</label><br />
+              <input type="radio" id="q8a3" name="dataviz_q8" />
+              <label for="q8a3">3D effects</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which principle ensures that labels are clear and readable?</p>
+            <form>
+              <input type="radio" id="q9a1" name="dataviz_q9" />
+              <label for="q9a1">Label clarity</label><br />
+              <input type="radio" id="q9a2" name="dataviz_q9" />
+              <label for="q9a2">Color variety</label><br />
+              <input type="radio" id="q9a3" name="dataviz_q9" />
+              <label for="q9a3">Complex design</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which principle focuses on balancing aesthetics and functionality?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="dataviz_q10" />
+              <label for="q10a1">Balance</label><br />
+              <input type="radio" id="q10a2" name="dataviz_q10" />
+              <label for="q10a2">Complexity</label><br />
+              <input type="radio" id="q10a3" name="dataviz_q10" />
+              <label for="q10a3">Decoration</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="working-data" />
+          <label for="working-data" class="toggle">
+            Working with Data <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              What is the first step in working with data for visualization?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="dataviz_q1" />
+              <label for="q1a1">Data collection</label><br />
+              <input type="radio" id="q1a2" name="dataviz_q1" />
+              <label for="q1a2">Data visualization</label><br />
+              <input type="radio" id="q1a3" name="dataviz_q1" />
+              <label for="q1a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the process of removing errors from data called?</p>
+            <form>
+              <input type="radio" id="q2a1" name="dataviz_q2" />
+              <label for="q2a1">Data cleaning</label><br />
+              <input type="radio" id="q2a2" name="dataviz_q2" />
+              <label for="q2a2">Data visualization</label><br />
+              <input type="radio" id="q2a3" name="dataviz_q2" />
+              <label for="q2a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              What is the process of converting data into a suitable format
+              called?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="dataviz_q3" />
+              <label for="q3a1">Data transformation</label><br />
+              <input type="radio" id="q3a2" name="dataviz_q3" />
+              <label for="q3a2">Data visualization</label><br />
+              <input type="radio" id="q3a3" name="dataviz_q3" />
+              <label for="q3a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              What is the process of combining data from multiple sources
+              called?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="dataviz_q4" />
+              <label for="q4a1">Data integration</label><br />
+              <input type="radio" id="q4a2" name="dataviz_q4" />
+              <label for="q4a2">Data visualization</label><br />
+              <input type="radio" id="q4a3" name="dataviz_q4" />
+              <label for="q4a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the process of summarizing data called?</p>
+            <form>
+              <input type="radio" id="q5a1" name="dataviz_q5" />
+              <label for="q5a1">Data aggregation</label><br />
+              <input type="radio" id="q5a2" name="dataviz_q5" />
+              <label for="q5a2">Data visualization</label><br />
+              <input type="radio" id="q5a3" name="dataviz_q5" />
+              <label for="q5a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the process of identifying patterns in data called?</p>
+            <form>
+              <input type="radio" id="q6a1" name="dataviz_q6" />
+              <label for="q6a1">Data analysis</label><br />
+              <input type="radio" id="q6a2" name="dataviz_q6" />
+              <label for="q6a2">Data visualization</label><br />
+              <input type="radio" id="q6a3" name="dataviz_q6" />
+              <label for="q6a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the process of ensuring data quality called?</p>
+            <form>
+              <input type="radio" id="q7a1" name="dataviz_q7" />
+              <label for="q7a1">Data validation</label><br />
+              <input type="radio" id="q7a2" name="dataviz_q7" />
+              <label for="q7a2">Data visualization</label><br />
+              <input type="radio" id="q7a3" name="dataviz_q7" />
+              <label for="q7a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              What is the process of organizing data for visualization called?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="dataviz_q8" />
+              <label for="q8a1">Data preparation</label><br />
+              <input type="radio" id="q8a2" name="dataviz_q8" />
+              <label for="q8a2">Data visualization</label><br />
+              <input type="radio" id="q8a3" name="dataviz_q8" />
+              <label for="q8a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is the process of selecting relevant data called?</p>
+            <form>
+              <input type="radio" id="q9a1" name="dataviz_q9" />
+              <label for="q9a1">Data filtering</label><br />
+              <input type="radio" id="q9a2" name="dataviz_q9" />
+              <label for="q9a2">Data visualization</label><br />
+              <input type="radio" id="q9a3" name="dataviz_q9" />
+              <label for="q9a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the process of handling missing data called?</p>
+            <form>
+              <input type="radio" id="q10a1" name="dataviz_q10" />
+              <label for="q10a1">Data imputation</label><br />
+              <input type="radio" id="q10a2" name="dataviz_q10" />
+              <label for="q10a2">Data visualization</label><br />
+              <input type="radio" id="q10a3" name="dataviz_q10" />
+              <label for="q10a3">Data storage</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="interactive-viz" />
+          <label for="interactive-viz" class="toggle">
+            Interactive Visualizations <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a key feature of interactive visualizations?</p>
+            <form>
+              <input type="radio" id="q1a1" name="dataviz_q1" />
+              <label for="q1a1">User interaction</label><br />
+              <input type="radio" id="q1a2" name="dataviz_q1" />
+              <label for="q1a2">Static display</label><br />
+              <input type="radio" id="q1a3" name="dataviz_q1" />
+              <label for="q1a3">Complex design</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which tool is commonly used for creating interactive
+              visualizations?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="dataviz_q2" />
+              <label for="q2a1">D3.js</label><br />
+              <input type="radio" id="q2a2" name="dataviz_q2" />
+              <label for="q2a2">Notepad</label><br />
+              <input type="radio" id="q2a3" name="dataviz_q2" />
+              <label for="q2a3">Photoshop</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common interaction in visualizations?</p>
+            <form>
+              <input type="radio" id="q3a1" name="dataviz_q3" />
+              <label for="q3a1">Zooming</label><br />
+              <input type="radio" id="q3a2" name="dataviz_q3" />
+              <label for="q3a2">Printing</label><br />
+              <input type="radio" id="q3a3" name="dataviz_q3" />
+              <label for="q3a3">Editing text</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which feature allows users to view additional data on hover?</p>
+            <form>
+              <input type="radio" id="q4a1" name="dataviz_q4" />
+              <label for="q4a1">Tooltip</label><br />
+              <input type="radio" id="q4a2" name="dataviz_q4" />
+              <label for="q4a2">Legend</label><br />
+              <input type="radio" id="q4a3" name="dataviz_q4" />
+              <label for="q4a3">Axis</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of interactive visualizations?</p>
+            <form>
+              <input type="radio" id="q5a1" name="dataviz_q5" />
+              <label for="q5a1">Enhanced user engagement</label><br />
+              <input type="radio" id="q5a2" name="dataviz_q5" />
+              <label for="q5a2">Reduced data accuracy</label><br />
+              <input type="radio" id="q5a3" name="dataviz_q5" />
+              <label for="q5a3">Increased complexity</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which feature allows users to select data subsets?</p>
+            <form>
+              <input type="radio" id="q6a1" name="dataviz_q6" />
+              <label for="q6a1">Filtering</label><br />
+              <input type="radio" id="q6a2" name="dataviz_q6" />
+              <label for="q6a2">Legend</label><br />
+              <input type="radio" id="q6a3" name="dataviz_q6" />
+              <label for="q6a3">Axis</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              What is a common platform for hosting interactive visualizations?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="dataviz_q7" />
+              <label for="q7a1">Web browser</label><br />
+              <input type="radio" id="q7a2" name="dataviz_q7" />
+              <label for="q7a2">Text editor</label><br />
+              <input type="radio" id="q7a3" name="dataviz_q7" />
+              <label for="q7a3">Spreadsheet</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which feature allows users to change the chart type?</p>
+            <form>
+              <input type="radio" id="q8a1" name="dataviz_q8" />
+              <label for="q8a1">Dynamic switching</label><br />
+              <input type="radio" id="q8a2" name="dataviz_q8" />
+              <label for="q8a2">Static display</label><br />
+              <input type="radio" id="q8a3" name="dataviz_q8" />
+              <label for="q8a3">Complex design</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a challenge of interactive visualizations?</p>
+            <form>
+              <input type="radio" id="q9a1" name="dataviz_q9" />
+              <label for="q9a1">Performance issues</label><br />
+              <input type="radio" id="q9a2" name="dataviz_q9" />
+              <label for="q9a2">Reduced data accuracy</label><br />
+              <input type="radio" id="q9a3" name="dataviz_q9" />
+              <label for="q9a3">Lack of user interest</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which feature allows users to explore data at different levels?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="dataviz_q10" />
+              <label for="q10a1">Drill-down</label><br />
+              <input type="radio" id="q10a2" name="dataviz_q10" />
+              <label for="q10a2">Legend</label><br />
+              <input type="radio" id="q10a3" name="dataviz_q10" />
+              <label for="q10a3">Axis</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Learn_Data_Visualization.js"></script>
+  </body>
+</html>

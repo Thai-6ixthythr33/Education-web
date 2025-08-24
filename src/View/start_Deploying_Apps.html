@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Cloud Deployment</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Cloud Deployment
+              </li>
+              <li onclick="changeLesson(1)">
+                Lesson 2: Choosing a Cloud Platform
+              </li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Preparing Your App for Deployment
+              </li>
+              <li onclick="changeLesson(3)">Lesson 4: Deploying Your App</li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Scaling and Monitoring
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Best Practices for Cloud Deployment
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: Deploying Apps in the Cloud</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-cloud-deployment" />
+          <label for="intro-cloud-deployment" class="toggle">
+            Introduction to Cloud Deployment
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is cloud deployment?</p>
+            <form>
+              <input type="radio" id="q1a1" name="intro_q1" />
+              <label for="q1a1">Running apps on local servers</label><br />
+              <input type="radio" id="q1a2" name="intro_q1" />
+              <label for="q1a2">Hosting apps on remote servers</label><br />
+              <input type="radio" id="q1a3" name="intro_q1" />
+              <label for="q1a3">Installing apps on user devices</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a key benefit of cloud deployment?</p>
+            <form>
+              <input type="radio" id="q2a1" name="intro_q2" />
+              <label for="q2a1">Scalability</label><br />
+              <input type="radio" id="q2a2" name="intro_q2" />
+              <label for="q2a2">Fixed resources</label><br />
+              <input type="radio" id="q2a3" name="intro_q2" />
+              <label for="q2a3">Manual maintenance</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which is a common cloud deployment model?</p>
+            <form>
+              <input type="radio" id="q3a1" name="intro_q3" />
+              <label for="q3a1">Public cloud</label><br />
+              <input type="radio" id="q3a2" name="intro_q3" />
+              <label for="q3a2">Local cloud</label><br />
+              <input type="radio" id="q3a3" name="intro_q3" />
+              <label for="q3a3">Private server</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does IaaS provide in cloud deployment?</p>
+            <form>
+              <input type="radio" id="q4a1" name="intro_q4" />
+              <label for="q4a1">Virtual infrastructure</label><br />
+              <input type="radio" id="q4a2" name="intro_q4" />
+              <label for="q4a2">Application code</label><br />
+              <input type="radio" id="q4a3" name="intro_q4" />
+              <label for="q4a3">User interfaces</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What does PaaS provide in cloud deployment?</p>
+            <form>
+              <input type="radio" id="q5a1" name="intro_q5" />
+              <label for="q5a1">Development platforms</label><br />
+              <input type="radio" id="q5a2" name="intro_q5" />
+              <label for="q5a2">Physical servers</label><br />
+              <input type="radio" id="q5a3" name="intro_q5" />
+              <label for="q5a3">End-user software</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does SaaS provide in cloud deployment?</p>
+            <form>
+              <input type="radio" id="q6a1" name="intro_q6" />
+              <label for="q6a1">Complete applications</label><br />
+              <input type="radio" id="q6a2" name="intro_q6" />
+              <label for="q6a2">Virtual machines</label><br />
+              <input type="radio" id="q6a3" name="intro_q6" />
+              <label for="q6a3">Operating systems</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a hybrid cloud deployment?</p>
+            <form>
+              <input type="radio" id="q7a1" name="intro_q7" />
+              <label for="q7a1">Mix of public and private clouds</label><br />
+              <input type="radio" id="q7a2" name="intro_q7" />
+              <label for="q7a2">Only public clouds</label><br />
+              <input type="radio" id="q7a3" name="intro_q7" />
+              <label for="q7a3">Only private clouds</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which technology supports cloud deployment?</p>
+            <form>
+              <input type="radio" id="q8a1" name="intro_q8" />
+              <label for="q8a1">Virtualization</label><br />
+              <input type="radio" id="q8a2" name="intro_q8" />
+              <label for="q8a2">Local storage</label><br />
+              <input type="radio" id="q8a3" name="intro_q8" />
+              <label for="q8a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common cloud provider?</p>
+            <form>
+              <input type="radio" id="q9a1" name="intro_q9" />
+              <label for="q9a1">Amazon Web Services</label><br />
+              <input type="radio" id="q9a2" name="intro_q9" />
+              <label for="q9a2">Local servers</label><br />
+              <input type="radio" id="q9a3" name="intro_q9" />
+              <label for="q9a3">Desktop apps</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a goal of cloud deployment?</p>
+            <form>
+              <input type="radio" id="q10a1" name="intro_q10" />
+              <label for="q10a1">Improve accessibility</label><br />
+              <input type="radio" id="q10a2" name="intro_q10" />
+              <label for="q10a2">Limit scalability</label><br />
+              <input type="radio" id="q10a3" name="intro_q10" />
+              <label for="q10a3">Increase local storage</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="choose-platform" />
+          <label for="choose-platform" class="toggle">
+            Choosing a Cloud Platform <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a key factor in choosing a cloud platform?</p>
+            <form>
+              <input type="radio" id="q1a1" name="platform_q1" />
+              <label for="q1a1">Service offerings</label><br />
+              <input type="radio" id="q1a2" name="platform_q1" />
+              <label for="q1a2">Local hardware</label><br />
+              <input type="radio" id="q1a3" name="platform_q1" />
+              <label for="q1a3">Physical location</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which platform is known for IaaS services?</p>
+            <form>
+              <input type="radio" id="q2a1" name="platform_q2" />
+              <label for="q2a1">AWS EC2</label><br />
+              <input type="radio" id="q2a2" name="platform_q2" />
+              <label for="q2a2">Google Docs</label><br />
+              <input type="radio" id="q2a3" name="platform_q2" />
+              <label for="q2a3">Salesforce</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which platform is known for PaaS services?</p>
+            <form>
+              <input type="radio" id="q3a1" name="platform_q3" />
+              <label for="q3a1">Google App Engine</label><br />
+              <input type="radio" id="q3a2" name="platform_q3" />
+              <label for="q3a2">Microsoft Office</label><br />
+              <input type="radio" id="q3a3" name="platform_q3" />
+              <label for="q3a3">Amazon S3</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which platform is known for SaaS services?</p>
+            <form>
+              <input type="radio" id="q4a1" name="platform_q4" />
+              <label for="q4a1">Microsoft 365</label><br />
+              <input type="radio" id="q4a2" name="platform_q4" />
+              <label for="q4a2">Azure VMs</label><br />
+              <input type="radio" id="q4a3" name="platform_q4" />
+              <label for="q4a3">Heroku</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What should be considered for platform scalability?</p>
+            <form>
+              <input type="radio" id="q5a1" name="platform_q5" />
+              <label for="q5a1">Elastic resources</label><br />
+              <input type="radio" id="q5a2" name="platform_q5" />
+              <label for="q5a2">Fixed capacity</label><br />
+              <input type="radio" id="q5a3" name="platform_q5" />
+              <label for="q5a3">Manual upgrades</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a cost consideration for platforms?</p>
+            <form>
+              <input type="radio" id="q6a1" name="platform_q6" />
+              <label for="q6a1">Pay-as-you-go pricing</label><br />
+              <input type="radio" id="q6a2" name="platform_q6" />
+              <label for="q6a2">Fixed hardware costs</label><br />
+              <input type="radio" id="q6a3" name="platform_q6" />
+              <label for="q6a3">Local maintenance</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is important for platform security?</p>
+            <form>
+              <input type="radio" id="q7a1" name="platform_q7" />
+              <label for="q7a1">Shared responsibility model</label><br />
+              <input type="radio" id="q7a2" name="platform_q7" />
+              <label for="q7a2">Local firewalls</label><br />
+              <input type="radio" id="q7a3" name="platform_q7" />
+              <label for="q7a3">Physical access</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which platform feature supports global reach?</p>
+            <form>
+              <input type="radio" id="q8a1" name="platform_q8" />
+              <label for="q8a1">Multiple regions</label><br />
+              <input type="radio" id="q8a2" name="platform_q8" />
+              <label for="q8a2">Single server</label><br />
+              <input type="radio" id="q8a3" name="platform_q8" />
+              <label for="q8a3">Local networks</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What should be evaluated for platform support?</p>
+            <form>
+              <input type="radio" id="q9a1" name="platform_q9" />
+              <label for="q9a1">Community and documentation</label><br />
+              <input type="radio" id="q9a2" name="platform_q9" />
+              <label for="q9a2">Local IT staff</label><br />
+              <input type="radio" id="q9a3" name="platform_q9" />
+              <label for="q9a3">Hardware vendors</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which platform is best for machine learning?</p>
+            <form>
+              <input type="radio" id="q10a1" name="platform_q10" />
+              <label for="q10a1">Google Cloud</label><br />
+              <input type="radio" id="q10a2" name="platform_q10" />
+              <label for="q10a2">Dropbox</label><br />
+              <input type="radio" id="q10a3" name="platform_q10" />
+              <label for="q10a3">Slack</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="prepare-app" />
+          <label for="prepare-app" class="toggle">
+            Preparing Your App for Deployment
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a key step in app preparation?</p>
+            <form>
+              <input type="radio" id="q1a1" name="prepare_q1" />
+              <label for="q1a1">Containerization</label><br />
+              <input type="radio" id="q1a2" name="prepare_q1" />
+              <label for="q1a2">Local installation</label><br />
+              <input type="radio" id="q1a3" name="prepare_q1" />
+              <label for="q1a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which tool is used for containerization?</p>
+            <form>
+              <input type="radio" id="q2a1" name="prepare_q2" />
+              <label for="q2a1">Docker</label><br />
+              <input type="radio" id="q2a2" name="prepare_q2" />
+              <label for="q2a2">Photoshop</label><br />
+              <input type="radio" id="q2a3" name="prepare_q2" />
+              <label for="q2a3">Excel</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What ensures app compatibility?</p>
+            <form>
+              <input type="radio" id="q3a1" name="prepare_q3" />
+              <label for="q3a1">Dependency management</label><br />
+              <input type="radio" id="q3a2" name="prepare_q3" />
+              <label for="q3a2">Local storage</label><br />
+              <input type="radio" id="q3a3" name="prepare_q3" />
+              <label for="q3a3">Manual updates</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a common dependency management tool?</p>
+            <form>
+              <input type="radio" id="q4a1" name="prepare_q4" />
+              <label for="q4a1">npm</label><br />
+              <input type="radio" id="q4a2" name="prepare_q4" />
+              <label for="q4a2">WordPress</label><br />
+              <input type="radio" id="q4a3" name="prepare_q4" />
+              <label for="q4a3">Trello</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Why is environment configuration important?</p>
+            <form>
+              <input type="radio" id="q5a1" name="prepare_q5" />
+              <label for="q5a1">Consistency across environments</label><br />
+              <input type="radio" id="q5a2" name="prepare_q5" />
+              <label for="q5a2">Local hardware</label><br />
+              <input type="radio" id="q5a3" name="prepare_q5" />
+              <label for="q5a3">Manual scaling</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is used for environment configuration?</p>
+            <form>
+              <input type="radio" id="q6a1" name="prepare_q6" />
+              <label for="q6a1">Environment variables</label><br />
+              <input type="radio" id="q6a2" name="prepare_q6" />
+              <label for="q6a2">Local drives</label><br />
+              <input type="radio" id="q6a3" name="prepare_q6" />
+              <label for="q6a3">Physical servers</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a security consideration for apps?</p>
+            <form>
+              <input type="radio" id="q7a1" name="prepare_q7" />
+              <label for="q7a1">Secure API keys</label><br />
+              <input type="radio" id="q7a2" name="prepare_q7" />
+              <label for="q7a2">Open ports</label><br />
+              <input type="radio" id="q7a3" name="prepare_q7" />
+              <label for="q7a3">Public credentials</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What ensures app reliability?</p>
+            <form>
+              <input type="radio" id="q8a1" name="prepare_q8" />
+              <label for="q8a1">Testing</label><br />
+              <input type="radio" id="q8a2" name="prepare_q8" />
+              <label for="q8a2">Manual updates</label><br />
+              <input type="radio" id="q8a3" name="prepare_q8" />
+              <label for="q8a3">Local backups</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common testing framework?</p>
+            <form>
+              <input type="radio" id="q9a1" name="prepare_q9" />
+              <label for="q9a1">Jest</label><br />
+              <input type="radio" id="q9a2" name="prepare_q9" />
+              <label for="q9a2">Jira</label><br />
+              <input type="radio" id="q9a3" name="prepare_q9" />
+              <label for="q9a3">Slack</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a benefit of preparing apps properly?</p>
+            <form>
+              <input type="radio" id="q10a1" name="prepare_q10" />
+              <label for="q10a1">Smooth deployment</label><br />
+              <input type="radio" id="q10a2" name="prepare_q10" />
+              <label for="q10a2">Increased downtime</label><br />
+              <input type="radio" id="q10a3" name="prepare_q10" />
+              <label for="q10a3">Manual scaling</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="deploy-app" />
+          <label for="deploy-app" class="toggle">
+            Deploying Your App <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a common deployment method?</p>
+            <form>
+              <input type="radio" id="q1a1" name="deploy_q1" />
+              <label for="q1a1">Continuous deployment</label><br />
+              <input type="radio" id="q1a2" name="deploy_q1" />
+              <label for="q1a2">Manual installation</label><br />
+              <input type="radio" id="q1a3" name="deploy_q1" />
+              <label for="q1a3">Local hosting</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which tool supports continuous deployment?</p>
+            <form>
+              <input type="radio" id="q2a1" name="deploy_q2" />
+              <label for="q2a1">GitHub Actions</label><br />
+              <input type="radio" id="q2a2" name="deploy_q2" />
+              <label for="q2a2">Microsoft Word</label><br />
+              <input type="radio" id="q2a3" name="deploy_q2" />
+              <label for="q2a3">Notion</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a deployment pipeline?</p>
+            <form>
+              <input type="radio" id="q3a1" name="deploy_q3" />
+              <label for="q3a1">Automated build and deploy process</label><br />
+              <input type="radio" id="q3a2" name="deploy_q3" />
+              <label for="q3a2">Manual server setup</label><br />
+              <input type="radio" id="q3a3" name="deploy_q3" />
+              <label for="q3a3">Local storage</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a benefit of continuous deployment?</p>
+            <form>
+              <input type="radio" id="q4a1" name="deploy_q4" />
+              <label for="q4a1">Faster releases</label><br />
+              <input type="radio" id="q4a2" name="deploy_q4" />
+              <label for="q4a2">Increased downtime</label><br />
+              <input type="radio" id="q4a3" name="deploy_q4" />
+              <label for="q4a3">Manual updates</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a deployment environment?</p>
+            <form>
+              <input type="radio" id="q5a1" name="deploy_q5" />
+              <label for="q5a1">Staging or production</label><br />
+              <input type="radio" id="q5a2" name="deploy_q5" />
+              <label for="q5a2">Local desktop</label><br />
+              <input type="radio" id="q5a3" name="deploy_q5" />
+              <label for="q5a3">Physical server</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is used to manage deployments?</p>
+            <form>
+              <input type="radio" id="q6a1" name="deploy_q6" />
+              <label for="q6a1">Orchestration tools</label><br />
+              <input type="radio" id="q6a2" name="deploy_q6" />
+              <label for="q6a2">Local scripts</label><br />
+              <input type="radio" id="q6a3" name="deploy_q6" />
+              <label for="q6a3">Manual uploads</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which is a common orchestration tool?</p>
+            <form>
+              <input type="radio" id="q7a1" name="deploy_q7" />
+              <label for="q7a1">Kubernetes</label><br />
+              <input type="radio" id="q7a2" name="deploy_q7" />
+              <label for="q7a2">PowerPoint</label><br />
+              <input type="radio" id="q7a3" name="deploy_q7" />
+              <label for="q7a3">Zoom</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a rollback in deployment?</p>
+            <form>
+              <input type="radio" id="q8a1" name="deploy_q8" />
+              <label for="q8a1">Reverting to a previous version</label><br />
+              <input type="radio" id="q8a2" name="deploy_q8" />
+              <label for="q8a2">Installing new features</label><br />
+              <input type="radio" id="q8a3" name="deploy_q8" />
+              <label for="q8a3">Manual scaling</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What ensures deployment security?</p>
+            <form>
+              <input type="radio" id="q9a1" name="deploy_q9" />
+              <label for="q9a1">Encrypted connections</label><br />
+              <input type="radio" id="q9a2" name="deploy_q9" />
+              <label for="q9a2">Open ports</label><br />
+              <input type="radio" id="q9a3" name="deploy_q9" />
+              <label for="q9a3">Public repositories</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a deployment strategy?</p>
+            <form>
+              <input type="radio" id="q10a1" name="deploy_q10" />
+              <label for="q10a1">Blue-green deployment</label><br />
+              <input type="radio" id="q10a2" name="deploy_q10" />
+              <label for="q10a2">Manual uploads</label><br />
+              <input type="radio" id="q10a3" name="deploy_q10" />
+              <label for="q10a3">Local hosting</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="scale-monitor" />
+          <label for="scale-monitor" class="toggle">
+            Scaling and Monitoring <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is scaling in cloud deployment?</p>
+            <form>
+              <input type="radio" id="q1a1" name="scale_q1" />
+              <label for="q1a1">Adjusting resources dynamically</label><br />
+              <input type="radio" id="q1a2" name="scale_q1" />
+              <label for="q1a2">Fixed server capacity</label><br />
+              <input type="radio" id="q1a3" name="scale_q1" />
+              <label for="q1a3">Manual upgrades</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is auto-scaling?</p>
+            <form>
+              <input type="radio" id="q2a1" name="scale_q2" />
+              <label for="q2a1">Automatic resource adjustment</label><br />
+              <input type="radio" id="q2a2" name="scale_q2" />
+              <label for="q2a2">Manual resource allocation</label><br />
+              <input type="radio" id="q2a3" name="scale_q2" />
+              <label for="q2a3">Local hosting</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a benefit of auto-scaling?</p>
+            <form>
+              <input type="radio" id="q3a1" name="scale_q3" />
+              <label for="q3a1">Cost efficiency</label><br />
+              <input type="radio" id="q3a2" name="scale_q3" />
+              <label for="q3a2">Fixed costs</label><br />
+              <input type="radio" id="q3a3" name="scale_q3" />
+              <label for="q3a3">Manual maintenance</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is monitoring in cloud deployment?</p>
+            <form>
+              <input type="radio" id="q4a1" name="scale_q4" />
+              <label for="q4a1">Tracking app performance</label><br />
+              <input type="radio" id="q4a2" name="scale_q4" />
+              <label for="q4a2">Manual updates</label><br />
+              <input type="radio" id="q4a3" name="scale_q4" />
+              <label for="q4a3">Local backups</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which tool is used for monitoring?</p>
+            <form>
+              <input type="radio" id="q5a1" name="scale_q5" />
+              <label for="q5a1">Prometheus</label><br />
+              <input type="radio" id="q5a2" name="scale_q5" />
+              <label for="q5a2">Canva</label><br />
+              <input type="radio" id="q5a3" name="scale_q5" />
+              <label for="q5a3">Asana</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a key metric for monitoring?</p>
+            <form>
+              <input type="radio" id="q6a1" name="scale_q6" />
+              <label for="q6a1">CPU usage</label><br />
+              <input type="radio" id="q6a2" name="scale_q6" />
+              <label for="q6a2">Local storage</label><br />
+              <input type="radio" id="q6a3" name="scale_q6" />
+              <label for="q6a3">Manual logs</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is load balancing?</p>
+            <form>
+              <input type="radio" id="q7a1" name="scale_q7" />
+              <label for="q7a1">Distributing traffic</label><br />
+              <input type="radio" id="q7a2" name="scale_q7" />
+              <label for="q7a2">Single server</label><br />
+              <input type="radio" id="q7a3" name="scale_q7" />
+              <label for="q7a3">Manual routing</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which platform offers load balancing?</p>
+            <form>
+              <input type="radio" id="q8a1" name="scale_q8" />
+              <label for="q8a1">AWS ELB</label><br />
+              <input type="radio" id="q8a2" name="scale_q8" />
+              <label for="q8a2">Google Sheets</label><br />
+              <input type="radio" id="q8a3" name="scale_q8" />
+              <label for="q8a3">Dropbox</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a benefit of monitoring?</p>
+            <form>
+              <input type="radio" id="q9a1" name="scale_q9" />
+              <label for="q9a1">Early issue detection</label><br />
+              <input type="radio" id="q9a2" name="scale_q9" />
+              <label for="q9a2">Increased downtime</label><br />
+              <input type="radio" id="q9a3" name="scale_q9" />
+              <label for="q9a3">Manual scaling</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is horizontal scaling?</p>
+            <form>
+              <input type="radio" id="q10a1" name="scale_q10" />
+              <label for="q10a1">Adding more servers</label><br />
+              <input type="radio" id="q10a2" name="scale_q10" />
+              <label for="q10a2">Upgrading server</label><br />
+              <input type="radio" id="q10a3" name="scale_q10" />
+              <label for="q10a3">Manual updates</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="best-practices" />
+          <label for="best-practices" class="toggle">
+            Best Practices for Cloud Deployment
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a best practice for deployment?</p>
+            <form>
+              <input type="radio" id="q1a1" name="best_q1" />
+              <label for="q1a1">Automate deployments</label><br />
+              <input type="radio" id="q1a2" name="best_q1" />
+              <label for="q1a2">Manual uploads</label><br />
+              <input type="radio" id="q1a3" name="best_q1" />
+              <label for="q1a3">Local hosting</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What ensures high availability?</p>
+            <form>
+              <input type="radio" id="q2a1" name="best_q2" />
+              <label for="q2a1">Multi-region deployment</label><br />
+              <input type="radio" id="q2a2" name="best_q2" />
+              <label for="q2a2">Single server</label><br />
+              <input type="radio" id="q2a3" name="best_q2" />
+              <label for="q2a3">Local backups</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a security best practice?</p>
+            <form>
+              <input type="radio" id="q3a1" name="best_q3" />
+              <label for="q3a1">Regular audits</label><br />
+              <input type="radio" id="q3a2" name="best_q3" />
+              <label for="q3a2">Open ports</label><br />
+              <input type="radio" id="q3a3" name="best_q3" />
+              <label for="q3a3">Public credentials</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What optimizes cloud costs?</p>
+            <form>
+              <input type="radio" id="q4a1" name="best_q4" />
+              <label for="q4a1">Resource tagging</label><br />
+              <input type="radio" id="q4a2" name="best_q4" />
+              <label for="q4a2">Fixed resources</label><br />
+              <input type="radio" id="q4a3" name="best_q4" />
+              <label for="q4a3">Manual scaling</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What improves deployment reliability?</p>
+            <form>
+              <input type="radio" id="q5a1" name="best_q5" />
+              <label for="q5a1">Rollback strategies</label><br />
+              <input type="radio" id="q5a2" name="best_q5" />
+              <label for="q5a2">Manual updates</label><br />
+              <input type="radio" id="q5a3" name="best_q5" />
+              <label for="q5a3">Single server</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a best practice for monitoring?</p>
+            <form>
+              <input type="radio" id="q6a1" name="best_q6" />
+              <label for="q6a1">Set up alerts</label><br />
+              <input type="radio" id="q6a2" name="best_q6" />
+              <label for="q6a2">Manual checks</label><br />
+              <input type="radio" id="q6a3" name="best_q6" />
+              <label for="q6a3">Local logs</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What ensures consistent deployments?</p>
+            <form>
+              <input type="radio" id="q7a1" name="best_q7" />
+              <label for="q7a1">Infrastructure as code</label><br />
+              <input type="radio" id="q7a2" name="best_q7" />
+              <label for="q7a2">Manual configs</label><br />
+              <input type="radio" id="q7a3" name="best_q7" />
+              <label for="q7a3">Local scripts</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which tool supports infrastructure as code?</p>
+            <form>
+              <input type="radio" id="q8a1" name="best_q8" />
+              <label for="q8a1">Terraform</label><br />
+              <input type="radio" id="q8a2" name="best_q8" />
+              <label for="q8a2">Figma</label><br />
+              <input type="radio" id="q8a3" name="best_q8" />
+              <label for="q8a3">Miro</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a best practice for scalability?</p>
+            <form>
+              <input type="radio" id="q9a1" name="best_q9" />
+              <label for="q9a1">Design for elasticity</label><br />
+              <input type="radio" id="q9a2" name="best_q9" />
+              <label for="q9a2">Fixed resources</label><br />
+              <input type="radio" id="q9a3" name="best_q9" />
+              <label for="q9a3">Manual scaling</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a benefit of best practices?</p>
+            <form>
+              <input type="radio" id="q10a1" name="best_q10" />
+              <label for="q10a1">Improved reliability</label><br />
+              <input type="radio" id="q10a2" name="best_q10" />
+              <label for="q10a2">Increased downtime</label><br />
+              <input type="radio" id="q10a3" name="best_q10" />
+              <label for="q10a3">Manual maintenance</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/learn_Deploying_Apps.js"></script>
+  </body>
+</html>

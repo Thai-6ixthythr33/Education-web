@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enroll in Quantum Computing</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../Style/enroll_style.css" />
+  </head>
+  <body>
+    <div class="main-content">
+      <div class="form-card">
+        <nav class="navbar">
+          <div class="nav-container">
+            <div>
+              <a href="../View/index.html">Home</a>
+              <a href="../View/view_all.html">Courses</a>
+              <a href="../View/About.html">About</a>
+              <a href="../View/Contact.html">Contact</a>
+            </div>
+            <div class="menu-icon">•••</div>
+          </div>
+        </nav>
+
+        <h1>Enroll in Quantum Computing</h1>
+
+        <form
+          action="../View/Quantum_Computing.html"
+          method="get"
+          class="enroll-form"
+        >
+          <label class="label-title" for="course">Course</label>
+          <div class="course-info">
+            <div class="course-icon">⚛️</div>
+            <span>Quantum Computing</span>
+          </div>
+
+          <label class="label-title">Name</label>
+          <div class="name-fields">
+            <input
+              type="text"
+              id="first-name"
+              name="first_name"
+              placeholder="First name"
+              required
+            />
+            <input
+              type="text"
+              id="last-name"
+              name="last_name"
+              placeholder="Last name"
+              required
+            />
+          </div>
+
+          <label class="label-title" for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Email address"
+            required
+          />
+
+          <label class="label-title" for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Password"
+            required
+          />
+
+          <button class="enroll-btn">Enroll</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">Online Education</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Design Tools</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/Design_Tools_Intro.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Design Tools
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Figma Basics</li>
+              <li onclick="changeLesson(2)">Lesson 3: Sketch Fundamentals</li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Adobe XD for Prototyping
+              </li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Collaborative Design Workflows
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Exporting and Handoff for Development
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: Design Tools</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-design-tools" />
+          <label for="intro-design-tools" class="toggle">
+            Introduction to Design Tools <i class="fa-solid fa-plus icon"></i>
+          </label>
+          <div class="content">
+            <p>What is the primary purpose of design tools?</p>
+            <form>
+              <input type="radio" id="q1a1" name="dt_q1" />
+              <label for="q1a1">Create and prototype UI designs</label><br />
+              <input type="radio" id="q1a2" name="dt_q1" />
+              <label for="q1a2">Write backend code</label><br />
+              <input type="radio" id="q1a3" name="dt_q1" />
+              <label for="q1a3">Manage databases</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>Which tool is known for cloud-based collaboration?</p>
+            <form>
+              <input type="radio" id="q2a1" name="dt_q2" />
+              <label for="q2a1">Figma</label><br />
+              <input type="radio" id="q2a2" name="dt_q2" />
+              <label for="q2a2">Photoshop</label><br />
+              <input type="radio" id="q2a3" name="dt_q2" />
+              <label for="q2a3">Illustrator</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What is a common feature of modern design tools?</p>
+            <form>
+              <input type="radio" id="q3a1" name="dt_q3" />
+              <label for="q3a1">Real-time collaboration</label><br />
+              <input type="radio" id="q3a2" name="dt_q3" />
+              <label for="q3a2">Code compilation</label><br />
+              <input type="radio" id="q3a3" name="dt_q3" />
+              <label for="q3a3">Hardware rendering</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="figma-basics" />
+          <label for="figma-basics" class="toggle">
+            Figma Basics <i class="fa-solid fa-plus icon"></i>
+          </label>
+          <div class="content">
+            <p>What is Figma primarily used for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="fb_q1" />
+              <label for="q1a1">UI/UX design</label><br />
+              <input type="radio" id="q1a2" name="fb_q1" />
+              <label for="q1a2">3D modeling</label><br />
+              <input type="radio" id="q1a3" name="fb_q1" />
+              <label for="q1a3">Video editing</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What is a Figma frame?</p>
+            <form>
+              <input type="radio" id="q2a1" name="fb_q2" />
+              <label for="q2a1">Canvas for designing screens</label><br />
+              <input type="radio" id="q2a2" name="fb_q2" />
+              <label for="q2a2">Code editor</label><br />
+              <input type="radio" id="q2a3" name="fb_q2" />
+              <label for="q2a3">Database schema</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What feature allows Figma team collaboration?</p>
+            <form>
+              <input type="radio" id="q3a1" name="fb_q3" />
+              <label for="q3a1">Cloud-based sharing</label><br />
+              <input type="radio" id="q3a2" name="fb_q3" />
+              <label for="q3a2">Local file storage</label><br />
+              <input type="radio" id="q3a3" name="fb_q3" />
+              <label for="q3a3">Email attachments</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="sketch-fundamentals" />
+          <label for="sketch-fundamentals" class="toggle">
+            Sketch Fundamentals <i class="fa-solid fa-plus icon"></i>
+          </label>
+          <div class="content">
+            <p>What platform is Sketch primarily designed for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="sf_q1" />
+              <label for="q1a1">macOS</label><br />
+              <input type="radio" id="q1a2" name="sf_q1" />
+              <label for="q1a2">Windows</label><br />
+              <input type="radio" id="q1a3" name="sf_q1" />
+              <label for="q1a3">Linux</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What is a Sketch artboard?</p>
+            <form>
+              <input type="radio" id="q2a1" name="sf_q2" />
+              <label for="q2a1">Design canvas for screens</label><br />
+              <input type="radio" id="q2a2" name="sf_q2" />
+              <label for="q2a2">Code compiler</label><br />
+              <input type="radio" id="q2a3" name="sf_q2" />
+              <label for="q2a3">Database table</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What is a key Sketch feature for reusability?</p>
+            <form>
+              <input type="radio" id="q3a1" name="sf_q3" />
+              <label for="q3a1">Symbols</label><br />
+              <input type="radio" id="q3a2" name="sf_q3" />
+              <label for="q3a2">Scripts</label><br />
+              <input type="radio" id="q3a3" name="sf_q3" />
+              <label for="q3a3">Modules</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="adobe-xd-prototyping" />
+          <label for="adobe-xd-prototyping" class="toggle">
+            Adobe XD for Prototyping <i class="fa-solid fa-plus icon"></i>
+          </label>
+          <div class="content">
+            <p>What is Adobe XD used for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="xd_q1" />
+              <label for="q1a1">Prototyping and UI design</label><br />
+              <input type="radio" id="q1a2" name="xd_q1" />
+              <label for="q1a2">Video editing</label><br />
+              <input type="radio" id="q1a3" name="xd_q1" />
+              <label for="q1a3">3D rendering</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What feature enables interactive prototypes in XD?</p>
+            <form>
+              <input type="radio" id="q2a1" name="xd_q2" />
+              <label for="q2a1">Artboard transitions</label><br />
+              <input type="radio" id="q2a2" name="xd_q2" />
+              <label for="q2a2">Code snippets</label><br />
+              <input type="radio" id="q2a3" name="xd_q2" />
+              <label for="q2a3">Database queries</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What does Adobe XD’s repeat grid do?</p>
+            <form>
+              <input type="radio" id="q3a1" name="xd_q3" />
+              <label for="q3a1">Duplicates elements efficiently</label><br />
+              <input type="radio" id="q3a2" name="xd_q3" />
+              <label for="q3a2">Compiles code</label><br />
+              <input type="radio" id="q3a3" name="xd_q3" />
+              <label for="q3a3">Manages fonts</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="collaborative-workflows" />
+          <label for="collaborative-workflows" class="toggle">
+            Collaborative Design Workflows <i class="fa-solid fa-plus icon"></i>
+          </label>
+          <div class="content">
+            <p>What is a benefit of collaborative design?</p>
+            <form>
+              <input type="radio" id="q1a1" name="cw_q1" />
+              <label for="q1a1">Real-time feedback</label><br />
+              <input type="radio" id="q1a2" name="cw_q1" />
+              <label for="q1a2">Isolated workflows</label><br />
+              <input type="radio" id="q1a3" name="cw_q1" />
+              <label for="q1a3">Static designs</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What tool supports version control in design?</p>
+            <form>
+              <input type="radio" id="q2a1" name="cw_q2" />
+              <label for="q2a1">Abstract</label><br />
+              <input type="radio" id="q2a2" name="cw_q2" />
+              <label for="q2a2">Photoshop</label><br />
+              <input type="radio" id="q2a3" name="cw_q2" />
+              <label for="q2a3">Illustrator</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What feature in Figma aids team collaboration?</p>
+            <form>
+              <input type="radio" id="q3a1" name="cw_q3" />
+              <label for="q3a1">Multi-user editing</label><br />
+              <input type="radio" id="q3a2" name="cw_q3" />
+              <label for="q3a2">Single-user editing</label><br />
+              <input type="radio" id="q3a3" name="cw_q3" />
+              <label for="q3a3">Offline mode</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="exporting-handoff" />
+          <label for="exporting-handoff" class="toggle">
+            Exporting and Handoff for Development
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+          <div class="content">
+            <p>What is a design handoff?</p>
+            <form>
+              <input type="radio" id="q1a1" name="eh_q1" />
+              <label for="q1a1">Transferring designs to developers</label><br />
+              <input type="radio" id="q1a2" name="eh_q1" />
+              <label for="q1a2">Creating 3D models</label><br />
+              <input type="radio" id="q1a3" name="eh_q1" />
+              <label for="q1a3">Writing backend code</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What format is commonly used for asset export?</p>
+            <form>
+              <input type="radio" id="q2a1" name="eh_q2" />
+              <label for="q2a1">PNG, SVG</label><br />
+              <input type="radio" id="q2a2" name="eh_q2" />
+              <label for="q2a2">EXE, DLL</label><br />
+              <input type="radio" id="q2a3" name="eh_q2" />
+              <label for="q2a3">SQL, CSV</label>
+            </form>
+          </div>
+          <div class="content">
+            <p>What tool helps with design specs for handoff?</p>
+            <form>
+              <input type="radio" id="q3a1" name="eh_q3" />
+              <label for="q3a1">Zeplin</label><br />
+              <input type="radio" id="q3a2" name="eh_q3" />
+              <label for="q3a2">Blender</label><br />
+              <input type="radio" id="q3a3" name="eh_q3" />
+              <label for="q3a3">MySQL</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="../Javascript/start_learn_html.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

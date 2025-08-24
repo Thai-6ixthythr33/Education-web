@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Typography</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="typography_placeholder.jpg"
+          >
+            <source src="../../image/Typography_Intro.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Typography
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Typeface Anatomy</li>
+              <li onclick="changeLesson(2)">Lesson 3: Type Classifications</li>
+              <li onclick="changeLesson(3)">Lesson 4: Typographic Hierarchy</li>
+              <li onclick="changeLesson(4)">Lesson 5: Font Pairing</li>
+              <li onclick="changeLesson(5)">Lesson 6: Typography in Design</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-typography" />
+          <label for="intro-typography" class="toggle">
+            Introduction to Typography <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is typography?</p>
+            <form>
+              <input type="radio" id="q1a1" name="typo_q1" />
+              <label for="q1a1">The art of arranging text</label><br />
+              <input type="radio" id="q1a2" name="typo_q1" />
+              <label for="q1a2">The design of images</label><br />
+              <input type="radio" id="q1a3" name="typo_q1" />
+              <label for="q1a3">The creation of color schemes</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the primary goal of typography in design?</p>
+            <form>
+              <input type="radio" id="q2a1" name="typo_q2" />
+              <label for="q2a1">To make text decorative</label><br />
+              <input type="radio" id="q2a2" name="typo_q2" />
+              <label for="q2a2">To ensure readability and communication</label
+              ><br />
+              <input type="radio" id="q2a3" name="typo_q2" />
+              <label for="q2a3">To reduce text size</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a typeface?</p>
+            <form>
+              <input type="radio" id="q3a1" name="typo_q3" />
+              <label for="q3a1">A single style of text</label><br />
+              <input type="radio" id="q3a2" name="typo_q3" />
+              <label for="q3a2">A family of related fonts</label><br />
+              <input type="radio" id="q3a3" name="typo_q3" />
+              <label for="q3a3">A text alignment technique</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a font?</p>
+            <form>
+              <input type="radio" id="q4a1" name="typo_q4" />
+              <label for="q4a1">A specific style within a typeface</label><br />
+              <input type="radio" id="q4a2" name="typo_q4" />
+              <label for="q4a2">A collection of typefaces</label><br />
+              <input type="radio" id="q4a3" name="typo_q4" />
+              <label for="q4a3">A text decoration method</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What does kerning refer to in typography?</p>
+            <form>
+              <input type="radio" id="q5a1" name="typo_q5" />
+              <label for="q5a1">The space between lines of text</label><br />
+              <input type="radio" id="q5a2" name="typo_q5" />
+              <label for="q5a2">The space between individual letters</label
+              ><br />
+              <input type="radio" id="q5a3" name="typo_q5" />
+              <label for="q5a3">The size of the text</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is leading in typography?</p>
+            <form>
+              <input type="radio" id="q6a1" name="typo_q6" />
+              <label for="q6a1">The weight of the font</label><br />
+              <input type="radio" id="q6a2" name="typo_q6" />
+              <label for="q6a2">The space between lines of text</label><br />
+              <input type="radio" id="q6a3" name="typo_q6" />
+              <label for="q6a3">The alignment of text</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Why is typography important in branding?</p>
+            <form>
+              <input type="radio" id="q7a1" name="typo_q7" />
+              <label for="q7a1">It defines logo shapes</label><br />
+              <input type="radio" id="q7a2" name="typo_q7" />
+              <label for="q7a2">It conveys brand personality</label><br />
+              <input type="radio" id="q7a3" name="typo_q7" />
+              <label for="q7a3">It sets color schemes</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is tracking in typography?</p>
+            <form>
+              <input type="radio" id="q8a1" name="typo_q8" />
+              <label for="q8a1"
+                >The overall spacing between letters in a block of text</label
+              ><br />
+              <input type="radio" id="q8a2" name="typo_q8" />
+              <label for="q8a2">The space between words</label><br />
+              <input type="radio" id="q8a3" name="typo_q8" />
+              <label for="q8a3">The font size adjustment</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which typography element affects readability the most?</p>
+            <form>
+              <input type="radio" id="q9a1" name="typo_q9" />
+              <label for="q9a1">Font color</label><br />
+              <input type="radio" id="q9a2" name="typo_q9" />
+              <label for="q9a2">Font size and spacing</label><br />
+              <input type="radio" id="q9a3" name="typo_q9" />
+              <label for="q9a3">Font decoration</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the purpose of using a baseline in typography?</p>
+            <form>
+              <input type="radio" id="q10a1" name="typo_q10" />
+              <label for="q10a1">To align text consistently</label><br />
+              <input type="radio" id="q10a2" name="typo_q10" />
+              <label for="q10a2">To adjust font weight</label><br />
+              <input type="radio" id="q10a3" name="typo_q10" />
+              <label for="q10a3">To change text color</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="typeface-anatomy" />
+          <label for="typeface-anatomy" class="toggle">
+            Typeface Anatomy <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the x-height in typeface anatomy?</p>
+            <form>
+              <input type="radio" id="q1a1" name="typo_q1" />
+              <label for="q1a1">The height of uppercase letters</label><br />
+              <input type="radio" id="q1a2" name="typo_q1" />
+              <label for="q1a2">The height of lowercase letters</label><br />
+              <input type="radio" id="q1a3" name="typo_q1" />
+              <label for="q1a3">The width of letters</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a serif in typeface anatomy?</p>
+            <form>
+              <input type="radio" id="q2a1" name="typo_q2" />
+              <label for="q2a1"
+                >A small line or stroke at the end of a letter</label
+              ><br />
+              <input type="radio" id="q2a2" name="typo_q2" />
+              <label for="q2a2">The main body of a letter</label><br />
+              <input type="radio" id="q2a3" name="typo_q2" />
+              <label for="q2a3">The space between letters</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the ascender in a typeface?</p>
+            <form>
+              <input type="radio" id="q3a1" name="typo_q3" />
+              <label for="q3a1">The part of a letter below the baseline</label
+              ><br />
+              <input type="radio" id="q3a2" name="typo_q3" />
+              <label for="q3a2">The part of a letter above the x-height</label
+              ><br />
+              <input type="radio" id="q3a3" name="typo_q3" />
+              <label for="q3a3">The width of a letter</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the descender in typeface anatomy?</p>
+            <form>
+              <input type="radio" id="q4a1" name="typo_q4" />
+              <label for="q4a1">The part of a letter above the x-height</label
+              ><br />
+              <input type="radio" id="q4a2" name="typo_q4" />
+              <label for="q4a2">The part of a letter below the baseline</label
+              ><br />
+              <input type="radio" id="q4a3" name="typo_q4" />
+              <label for="q4a3">The main stroke of a letter</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the counter in a typeface?</p>
+            <form>
+              <input type="radio" id="q5a1" name="typo_q5" />
+              <label for="q5a1"
+                >The enclosed or partially enclosed space in a letter</label
+              ><br />
+              <input type="radio" id="q5a2" name="typo_q5" />
+              <label for="q5a2">The height of a letter</label><br />
+              <input type="radio" id="q5a3" name="typo_q5" />
+              <label for="q5a3">The width of a letter</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the stem in typeface anatomy?</p>
+            <form>
+              <input type="radio" id="q6a1" name="typo_q6" />
+              <label for="q6a1">The main vertical stroke in a letter</label
+              ><br />
+              <input type="radio" id="q6a2" name="typo_q6" />
+              <label for="q6a2">The horizontal stroke in a letter</label><br />
+              <input type="radio" id="q6a3" name="typo_q6" />
+              <label for="q6a3">The space between letters</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a bowl in typeface anatomy?</p>
+            <form>
+              <input type="radio" id="q7a1" name="typo_q7" />
+              <label for="q7a1">The curved part enclosing a counter</label
+              ><br />
+              <input type="radio" id="q7a2" name="typo_q7" />
+              <label for="q7a2">The straight part of a letter</label><br />
+              <input type="radio" id="q7a3" name="typo_q7" />
+              <label for="q7a3">The space between lines</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is the cap height in typeface anatomy?</p>
+            <form>
+              <input type="radio" id="q8a1" name="typo_q8" />
+              <label for="q8a1">The height of lowercase letters</label><br />
+              <input type="radio" id="q8a2" name="typo_q8" />
+              <label for="q8a2">The height of uppercase letters</label><br />
+              <input type="radio" id="q8a3" name="typo_q8" />
+              <label for="q8a3">The width of a letter</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a ligature in typography?</p>
+            <form>
+              <input type="radio" id="q9a1" name="typo_q9" />
+              <label for="q9a1"
+                >A combination of two or more letters into one character</label
+              ><br />
+              <input type="radio" id="q9a2" name="typo_q9" />
+              <label for="q9a2">The space between lines</label><br />
+              <input type="radio" id="q9a3" name="typo_q9" />
+              <label for="q9a3">The weight of a font</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the shoulder in typeface anatomy?</p>
+            <form>
+              <input type="radio" id="q10a1" name="typo_q10" />
+              <label for="q10a1"
+                >The curved stroke of a letter like 'n' or 'h'</label
+              ><br />
+              <input type="radio" id="q10a2" name="typo_q10" />
+              <label for="q10a2">The straight stroke of a letter</label><br />
+              <input type="radio" id="q10a3" name="typo_q10" />
+              <label for="q10a3">The space inside a letter</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="type-classifications" />
+          <label for="type-classifications" class="toggle">
+            Type Classifications <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which typeface classification is characterized by small lines at
+              stroke ends?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="typo_q1" />
+              <label for="q1a1">Sans Serif</label><br />
+              <input type="radio" id="q1a2" name="typo_q1" />
+              <label for="q1a2">Serif</label><br />
+              <input type="radio" id="q1a3" name="typo_q1" />
+              <label for="q1a3">Script</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which typeface classification has a handwritten appearance?</p>
+            <form>
+              <input type="radio" id="q2a1" name="typo_q2" />
+              <label for="q2a1">Serif</label><br />
+              <input type="radio" id="q2a2" name="typo_q2" />
+              <label for="q2a2">Script</label><br />
+              <input type="radio" id="q2a3" name="typo_q2" />
+              <label for="q2a3">Sans Serif</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which typeface classification is known for clean, modern lines?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="typo_q3" />
+              <label for="q3a1">Serif</label><br />
+              <input type="radio" id="q3a2" name="typo_q3" />
+              <label for="q3a2">Sans Serif</label><br />
+              <input type="radio" id="q3a3" name="typo_q3" />
+              <label for="q3a3">Display</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which typeface classification is often used for decorative
+              purposes?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="typo_q4" />
+              <label for="q4a1">Sans Serif</label><br />
+              <input type="radio" id="q4a2" name="typo_q4" />
+              <label for="q4a2">Display</label><br />
+              <input type="radio" id="q4a3" name="typo_q4" />
+              <label for="q4a3">Serif</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which typeface classification is best for formal documents?</p>
+            <form>
+              <input type="radio" id="q5a1" name="typo_q5" />
+              <label for="q5a1">Script</label><br />
+              <input type="radio" id="q5a2" name="typo_q5" />
+              <label for="q5a2">Serif</label><br />
+              <input type="radio" id="q5a3" name="typo_q5" />
+              <label for="q5a3">Display</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which typeface classification is ideal for digital screens?</p>
+            <form>
+              <input type="radio" id="q6a1" name="typo_q6" />
+              <label for="q6a1">Serif</label><br />
+              <input type="radio" id="q6a2" name="typo_q6" />
+              <label for="q6a2">Sans Serif</label><br />
+              <input type="radio" id="q6a3" name="typo_q6" />
+              <label for="q6a3">Script</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which typeface classification mimics handwriting?</p>
+            <form>
+              <input type="radio" id="q7a1" name="typo_q7" />
+              <label for="q7a1">Serif</label><br />
+              <input type="radio" id="q7a2" name="typo_q7" />
+              <label for="q7a2">Script</label><br />
+              <input type="radio" id="q7a3" name="typo_q7" />
+              <label for="q7a3">Slab Serif</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a slab serif typeface?</p>
+            <form>
+              <input type="radio" id="q8a1" name="typo_q8" />
+              <label for="q8a1"
+                >A serif typeface with thick, block-like serifs</label
+              ><br />
+              <input type="radio" id="q8a2" name="typo_q8" />
+              <label for="q8a2">A sans serif typeface with thin lines</label
+              ><br />
+              <input type="radio" id="q8a3" name="typo_q8" />
+              <label for="q8a3">A script typeface with curves</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which typeface classification is often used for headlines?</p>
+            <form>
+              <input type="radio" id="q9a1" name="typo_q9" />
+              <label for="q9a1">Sans Serif</label><br />
+              <input type="radio" id="q9a2" name="typo_q9" />
+              <label for="q9a2">Display</label><br />
+              <input type="radio" id="q9a3" name="typo_q9" />
+              <label for="q9a3">Script</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which typeface classification has a traditional, book-like feel?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="typo_q10" />
+              <label for="q10a1">Sans Serif</label><br />
+              <input type="radio" id="q10a2" name="typo_q10" />
+              <label for="q10a2">Serif</label><br />
+              <input type="radio" id="q10a3" name="typo_q10" />
+              <label for="q10a3">Display</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="typographic-hierarchy" />
+          <label for="typographic-hierarchy" class="toggle">
+            Typographic Hierarchy <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is typographic hierarchy?</p>
+            <form>
+              <input type="radio" id="q1a1" name="typo_q1" />
+              <label for="q1a1"
+                >The arrangement of text to guide the reader’s eye</label
+              ><br />
+              <input type="radio" id="q1a2" name="typo_q1" />
+              <label for="q1a2">The selection of font colors</label><br />
+              <input type="radio" id="q1a3" name="typo_q1" />
+              <label for="q1a3">The spacing between letters</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>How can font size contribute to typographic hierarchy?</p>
+            <form>
+              <input type="radio" id="q2a1" name="typo_q2" />
+              <label for="q2a1">By making all text the same size</label><br />
+              <input type="radio" id="q2a2" name="typo_q2" />
+              <label for="q2a2"
+                >By using larger sizes for more important text</label
+              ><br />
+              <input type="radio" id="q2a3" name="typo_q2" />
+              <label for="q2a3">By reducing text readability</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What role does font weight play in hierarchy?</p>
+            <form>
+              <input type="radio" id="q3a1" name="typo_q3" />
+              <label for="q3a1">It changes text color</label><br />
+              <input type="radio" id="q3a2" name="typo_q3" />
+              <label for="q3a2">It emphasizes important text</label><br />
+              <input type="radio" id="q3a3" name="typo_q3" />
+              <label for="q3a3">It adjusts line spacing</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>How does contrast aid typographic hierarchy?</p>
+            <form>
+              <input type="radio" id="q4a1" name="typo_q4" />
+              <label for="q4a1">By making text harder to read</label><br />
+              <input type="radio" id="q4a2" name="typo_q4" />
+              <label for="q4a2">By distinguishing between text elements</label
+              ><br />
+              <input type="radio" id="q4a3" name="typo_q4" />
+              <label for="q4a3">By reducing font sizes</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              What is the purpose of using whitespace in typographic hierarchy?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="typo_q5" />
+              <label for="q5a1">To fill empty spaces</label><br />
+              <input type="radio" id="q5a2" name="typo_q5" />
+              <label for="q5a2">To separate and organize content</label><br />
+              <input type="radio" id="q5a3" name="typo_q5" />
+              <label for="q5a3">To change font styles</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which element is often used for headings in a hierarchy?</p>
+            <form>
+              <input type="radio" id="q6a1" name="typo_q6" />
+              <label for="q6a1">Small, light fonts</label><br />
+              <input type="radio" id="q6a2" name="typo_q6" />
+              <label for="q6a2">Large, bold fonts</label><br />
+              <input type="radio" id="q6a3" name="typo_q6" />
+              <label for="q6a3">Italicized fonts</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>How can alignment contribute to typographic hierarchy?</p>
+            <form>
+              <input type="radio" id="q7a1" name="typo_q7" />
+              <label for="q7a1">By changing font colors</label><br />
+              <input type="radio" id="q7a2" name="typo_q7" />
+              <label for="q7a2">By organizing text visually</label><br />
+              <input type="radio" id="q7a3" name="typo_q7" />
+              <label for="q7a3">By reducing text size</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a common use of italicized text in hierarchy?</p>
+            <form>
+              <input type="radio" id="q8a1" name="typo_q8" />
+              <label for="q8a1">For main headings</label><br />
+              <input type="radio" id="q8a2" name="typo_q8" />
+              <label for="q8a2">For emphasis or quotes</label><br />
+              <input type="radio" id="q8a3" name="typo_q8" />
+              <label for="q8a3">For body text</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Why is consistency important in typographic hierarchy?</p>
+            <form>
+              <input type="radio" id="q9a1" name="typo_q9" />
+              <label for="q9a1">To create visual chaos</label><br />
+              <input type="radio" id="q9a2" name="typo_q9" />
+              <label for="q9a2">To maintain a cohesive design</label><br />
+              <input type="radio" id="q9a3" name="typo_q9" />
+              <label for="q9a3">To reduce text readability</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>How does typographic hierarchy improve user experience?</p>
+            <form>
+              <input type="radio" id="q10a1" name="typo_q10" />
+              <label for="q10a1">By making text harder to read</label><br />
+              <input type="radio" id="q10a2" name="typo_q10" />
+              <label for="q10a2">By guiding the reader through content</label
+              ><br />
+              <input type="radio" id="q10a3" name="typo_q10" />
+              <label for="q10a3">By using random font styles</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="font-pairing" />
+          <label for="font-pairing" class="toggle">
+            Font Pairing <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is font pairing in typography?</p>
+            <form>
+              <input type="radio" id="q1a1" name="typo_q1" />
+              <label for="q1a1">Using multiple font colors</label><br />
+              <input type="radio" id="q1a2" name="typo_q1" />
+              <label for="q1a2">Combining two or more fonts effectively</label
+              ><br />
+              <input type="radio" id="q1a3" name="typo_q1" />
+              <label for="q1a3">Adjusting font sizes</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Why is contrast important in font pairing?</p>
+            <form>
+              <input type="radio" id="q2a1" name="typo_q2" />
+              <label for="q2a1">To make fonts look identical</label><br />
+              <input type="radio" id="q2a2" name="typo_q2" />
+              <label for="q2a2">To differentiate text roles</label><br />
+              <input type="radio" id="q2a3" name="typo_q2" />
+              <label for="q2a3">To reduce readability</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which is a common font pairing strategy?</p>
+            <form>
+              <input type="radio" id="q3a1" name="typo_q3" />
+              <label for="q3a1">Using two similar serif fonts</label><br />
+              <input type="radio" id="q3a2" name="typo_q3" />
+              <label for="q3a2">Combining serif and sans serif fonts</label
+              ><br />
+              <input type="radio" id="q3a3" name="typo_q3" />
+              <label for="q3a3">Using multiple script fonts</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What should you avoid in font pairing?</p>
+            <form>
+              <input type="radio" id="q4a1" name="typo_q4" />
+              <label for="q4a1">Using fonts with similar weights</label><br />
+              <input type="radio" id="q4a2" name="typo_q4" />
+              <label for="q4a2">Using contrasting fonts</label><br />
+              <input type="radio" id="q4a3" name="typo_q4" />
+              <label for="q4a3">Using bold fonts for headings</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Why is it recommended to limit the number of fonts in a design?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="typo_q5" />
+              <label for="q5a1">To create visual complexity</label><br />
+              <input type="radio" id="q5a2" name="typo_q5" />
+              <label for="q5a2">To maintain cohesion and clarity</label><br />
+              <input type="radio" id="q5a3" name="typo_q5" />
+              <label for="q5a3">To reduce font sizes</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which font pairing is best for a modern website?</p>
+            <form>
+              <input type="radio" id="q6a1" name="typo_q6" />
+              <label for="q6a1">Two script fonts</label><br />
+              <input type="radio" id="q6a2" name="typo_q6" />
+              <label for="q6a2">Sans serif for headings, serif for body</label
+              ><br />
+              <input type="radio" id="q6a3" name="typo_q6" />
+              <label for="q6a3">Two serif fonts</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a good font pairing for a formal document?</p>
+            <form>
+              <input type="radio" id="q7a1" name="typo_q7" />
+              <label for="q7a1">Serif for headings, sans serif for body</label
+              ><br />
+              <input type="radio" id="q7a2" name="typo_q7" />
+              <label for="q7a2">Serif for both headings and body</label><br />
+              <input type="radio" id="q7a3" name="typo_q7" />
+              <label for="q7a3">Script for headings, sans serif for body</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>How can font pairing enhance brand identity?</p>
+            <form>
+              <input type="radio" id="q8a1" name="typo_q8" />
+              <label for="q8a1">By using random fonts</label><br />
+              <input type="radio" id="q8a2" name="typo_q8" />
+              <label for="q8a2">By reflecting brand personality</label><br />
+              <input type="radio" id="q8a3" name="typo_q8" />
+              <label for="q8a3">By reducing font sizes</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a key consideration when pairing fonts?</p>
+            <form>
+              <input type="radio" id="q9a1" name="typo_q9" />
+              <label for="q9a1">Using as many fonts as possible</label><br />
+              <input type="radio" id="q9a2" name="typo_q9" />
+              <label for="q9a2">Balancing similarity and contrast</label><br />
+              <input type="radio" id="q9a3" name="typo_q9" />
+              <label for="q9a3">Using identical fonts</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which font pairing is suitable for a playful design?</p>
+            <form>
+              <input type="radio" id="q10a1" name="typo_q10" />
+              <label for="q10a1">Serif and slab serif</label><br />
+              <input type="radio" id="q10a2" name="typo_q10" />
+              <label for="q10a2">Script and sans serif</label><br />
+              <input type="radio" id="q10a3" name="typo_q10" />
+              <label for="q10a3">Two serif fonts</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="typography-design" />
+          <label for="typography-design" class="toggle">
+            Typography in Design <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>How does typography impact user experience in web design?</p>
+            <form>
+              <input type="radio" id="q1a1" name="typo_q1" />
+              <label for="q1a1">By changing image sizes</label><br />
+              <input type="radio" id="q1a2" name="typo_q1" />
+              <label for="q1a2">By improving readability and navigation</label
+              ><br />
+              <input type="radio" id="q1a3" name="typo_q1" />
+              <label for="q1a3">By altering color schemes</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Why is typography important in print design?</p>
+            <form>
+              <input type="radio" id="q2a1" name="typo_q2" />
+              <label for="q2a1">To adjust paper size</label><br />
+              <input type="radio" id="q2a2" name="typo_q2" />
+              <label for="q2a2">To ensure clarity and visual appeal</label
+              ><br />
+              <input type="radio" id="q2a3" name="typo_q2" />
+              <label for="q2a3">To change image resolution</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>How can typography be used in branding?</p>
+            <form>
+              <input type="radio" id="q3a1" name="typo_q3" />
+              <label for="q3a1">To define logo shapes</label><br />
+              <input type="radio" id="q3a2" name="typo_q3" />
+              <label for="q3a2">To convey brand personality</label><br />
+              <input type="radio" id="q3a3" name="typo_q3" />
+              <label for="q3a3">To set color palettes</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a key consideration for typography in mobile design?</p>
+            <form>
+              <input type="radio" id="q4a1" name="typo_q4" />
+              <label for="q4a1">Using complex fonts</label><br />
+              <input type="radio" id="q4a2" name="typo_q4" />
+              <label for="q4a2">Ensuring legibility on small screens</label
+              ><br />
+              <input type="radio" id="q4a3" name="typo_q4" />
+              <label for="q4a3">Using multiple font colors</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>How does typography affect accessibility in design?</p>
+            <form>
+              <input type="radio" id="q5a1" name="typo_q5" />
+              <label for="q5a1">By reducing font sizes</label><br />
+              <input type="radio" id="q5a2" name="typo_q5" />
+              <label for="q5a2">By ensuring readable fonts and contrast</label
+              ><br />
+              <input type="radio" id="q5a3" name="typo_q5" />
+              <label for="q5a3">By using decorative fonts</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the role of typography in advertising?</p>
+            <form>
+              <input type="radio" id="q6a1" name="typo_q6" />
+              <label for="q6a1">To adjust image sizes</label><br />
+              <input type="radio" id="q6a2" name="typo_q6" />
+              <label for="q6a2">To attract attention and convey messages</label
+              ><br />
+              <input type="radio" id="q6a3" name="typo_q6" />
+              <label for="q6a3">To change color schemes</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Why might a designer use bold typography in a poster?</p>
+            <form>
+              <input type="radio" id="q7a1" name="typo_q7" />
+              <label for="q7a1">To reduce visibility</label><br />
+              <input type="radio" id="q7a2" name="typo_q7" />
+              <label for="q7a2">To emphasize key information</label><br />
+              <input type="radio" id="q7a3" name="typo_q7" />
+              <label for="q7a3">To decrease readability</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>How can typography enhance a logo design?</p>
+            <form>
+              <input type="radio" id="q8a1" name="typo_q8" />
+              <label for="q8a1">By changing the logo shape</label><br />
+              <input type="radio" id="q8a2" name="typo_q8" />
+              <label for="q8a2">By reflecting brand identity</label><br />
+              <input type="radio" id="q8a3" name="typo_q8" />
+              <label for="q8a3">By adjusting logo colors</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common typography mistake in design?</p>
+            <form>
+              <input type="radio" id="q9a1" name="typo_q9" />
+              <label for="q9a1">Using consistent fonts</label><br />
+              <input type="radio" id="q9a2" name="typo_q9" />
+              <label for="q9a2">Using too many fonts</label><br />
+              <input type="radio" id="q9a3" name="typo_q9" />
+              <label for="q9a3">Using high-contrast fonts</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>How does typography influence user navigation?</p>
+            <form>
+              <input type="radio" id="q10a1" name="typo_q10" />
+              <label for="q10a1">By changing page layouts</label><br />
+              <input type="radio" id="q10a2" name="typo_q10" />
+              <label for="q10a2">By guiding the eye through hierarchy</label
+              ><br />
+              <input type="radio" id="q10a3" name="typo_q10" />
+              <label for="q10a3">By altering button sizes</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+  </body>
+</html>

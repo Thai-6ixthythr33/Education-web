@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link active" aria-current="page" href="../View/view_all.html">Courses</a>
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="left-panel">
+        <h2 id="lesson-title">Introduction to Machine Learning</h2>
+        <video id="lesson-video" controls playsinline poster="placeholder.jpg">
+          <source src="../../image/ML_Intro.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="right-panel">
+        <div class="lessons">
+          <h3>Video Lessons</h3>
+          <ul id="lesson-list">
+            <li class="active" onclick="changeLesson(0)">Lesson 1: Introduction to Machine Learning</li>
+            <li onclick="changeLesson(1)">Lesson 2: Supervised Learning Fundamentals</li>
+            <li onclick="changeLesson(2)">Lesson 3: Regression Models</li>
+            <li onclick="changeLesson(3)">Lesson 4: Classification Models</li>
+            <li onclick="changeLesson(4)">Lesson 5: Unsupervised Learning Fundamentals</li>
+            <li onclick="changeLesson(5)">Lesson 6: Clustering and Dimensionality Reduction</li>
+          </ul>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress" id="progress-bar" style="width: 16.67%"></div>
+          </div>
+          <span id="progress-text">Lesson 1 of 6</span>
+          <button class="next-button" onclick="nextLesson()">Next</button>
+        </div>
+      </div>
+    </main>
+
+    <section class="faq-section">
+      <h2>Exercise: Machine Learning</h2>
+
+      <div class="wrapper">
+        <input type="checkbox" id="intro-ml" />
+        <label for="intro-ml" class="toggle">
+          Introduction to Machine Learning <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is machine learning?</p>
+          <form>
+            <input type="radio" id="q1a1" name="ml_q1" />
+            <label for="q1a1">Algorithms that learn from data</label><br />
+            <input type="radio" id="q1a2" name="ml_q1" />
+            <label for="q1a2">A programming language</label><br />
+            <input type="radio" id="q1a3" name="ml_q1" />
+            <label for="q1a3">A database system</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a common application of machine learning?</p>
+          <form>
+            <input type="radio" id="q2a1" name="ml_q2" />
+            <label for="q2a1">Image recognition</label><br />
+            <input type="radio" id="q2a2" name="ml_q2" />
+            <label for="q2a2">Web design</label><br />
+            <input type="radio" id="q2a3" name="ml_q2" />
+            <label for="q2a3">Hardware configuration</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What are the main types of machine learning?</p>
+          <form>
+            <input type="radio" id="q3a1" name="ml_q3" />
+            <label for="q3a1">Supervised, unsupervised, and reinforcement learning</label><br />
+            <input type="radio" id="q3a2" name="ml_q3" />
+            <label for="q3a2">Frontend, backend, and full-stack</label><br />
+            <input type="radio" id="q3a3" name="ml_q3" />
+            <label for="q3a3">Relational and non-relational databases</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does a machine learning model predict?</p>
+          <form>
+            <input type="radio" id="q4a1" name="ml_q4" />
+            <label for="q4a1">Outcomes based on input data</label><br />
+            <input type.scheduler</label>
+            <label for="q4a2">User interface layouts</label><br />
+            <input type="radio" id="q4a3" name="ml_q4" />
+            <label for="q4a3">Hardware specifications</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is required to train a machine learning model?</p>
+          <form>
+            <input type="radio" id="q5a1" name="ml_q5" />
+            <label for="q5a1">Labeled dataset</label><br />
+            <input type="radio" id="q5a2" name="ml_q5" />
+            <label for="q5a2">Graphic design software</label><br />
+            <input type="radio" id="q5a3" name="ml_q5" />
+            <label for="q5a3">A web server</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="supervised-learning" />
+        <label for="supervised-learning" class="toggle">
+          Supervised Learning Fundamentals <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is supervised learning?</p>
+          <form>
+            <input type="radio" id="q1a1" name="sl_q1" />
+            <label for="q1a1">Learning from labeled data</label><br />
+            <input type="radio" id="q1a2" name="sl_q1" />
+            <label for="q1a2">Learning without labels</label><br />
+            <input type="radio" id="q1a3" name="sl_q1" />
+            <label for="q1a3">Designing user interfaces</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What are the two main types of supervised learning?</p>
+          <form>
+            <input type="radio" id="q2a1" name="sl_q2" />
+            <label for="q2a1">Regression and classification</label><br />
+            <input type="radio" id="q2a2" name="sl_q2" />
+            <label for="q2a2">Clustering and dimensionality reduction</label><br />
+            <input type="radio" id="q2a3" name="sl_q2" />
+            <label for="q2a3">Frontend and backend development</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does a supervised learning model require?</p>
+          <form>
+            <input type="radio" id="q3a1" name="sl_q3" />
+            <label for="q3a1">Input-output pairs</label><br />
+            <input type="radio" id="q3a2" name="sl_q3" />
+            <label for="q3a2">Unlabeled data</label><br />
+            <input type="radio" id="q3a3" name="sl_q3" />
+            <label for="q3a3">Graphic designs</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is an example of a supervised learning algorithm?</p>
+          <form>
+            <input type="radio" id="q4a1" name="sl_q4" />
+            <label for="q4a1">Linear regression</label><br />
+            <input type="radio" id="q4a2" name="sl_q4" />
+            <label for="q4a2">K-means clustering</label><br />
+            <input type="radio" id="q4a3" name="sl_q4" />
+            <label for="q4a3">Principal component analysis</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What evaluates a supervised learning model?</p>
+          <form>
+            <input type="radio" id="q5a1" name="sl_q5" />
+            <label for="q5a1">Accuracy or error metrics</label><br />
+            <input type="radio" id="q5a2" name="sl_q5" />
+            <label for="q5a2">Visual aesthetics</label><br />
+            <input type="radio" id="q5a3" name="sl_q5" />
+            <label for="q5a3">Code complexity</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="regression-models" />
+        <label for="regression-models" class="toggle">
+          Regression Models <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What do regression models predict?</p>
+          <form>
+            <input type="radio" id="q1a1" name="rm_q1" />
+            <label for="q1a1">Continuous numerical values</label><br />
+            <input type="radio" id="q1a2" name="rm_q1" />
+            <label for="q1a2">Categorical labels</label><br />
+            <input type="radio" id="q1a3" name="rm_q1" />
+            <label for="q1a3">Graphic designs</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is an example of a regression algorithm?</p>
+          <form>
+            <input type="radio" id="q2a1" name="rm_q2" />
+            <label for="q2a1">Linear regression</label><br />
+            <input type="radio" id="q2a2" name="rm_q2" />
+            <label for="q2a2">Decision trees</label><br />
+            <input type="radio" id="q2a3" name="rm_q2" />
+            <label for="q2a3">K-means clustering</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What metric evaluates regression models?</p>
+          <form>
+            <input type="radio" id="q3a1" name="rm_q3" />
+            <label for="q3a1">Mean squared error</label><br />
+            <input type="radio" id="q3a2" name="rm_q3" />
+            <label for="q3a2">Confusion matrix</label><br />
+            <input type="radio" id="q3a3" name="rm_q3" />
+            <label for="q3a3">Silhouette score</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does linear regression assume?</p>
+          <form>
+            <input type="radio" id="q4a1" name="rm_q4" />
+            <label for="q4a1">Linear relationship between variables</label><br />
+            <input type="radio" id="q4a2" name="rm_q4" />
+            <label for="q4a2">Non-linear relationships</label><br />
+            <input type="radio" id="q4a3" name="rm_q4" />
+            <label for="q4a3">No relationships</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is used to prevent overfitting in regression?</p>
+          <form>
+            <input type="radio" id="q5a1" name="rm_q5" />
+            <label for="q5a1">Regularization</label><br />
+            <input type="radio" id="q5a2" name="rm_q5" />
+            <label for="q5a2">Clustering</label><br />
+            <input type="radio" id="q5a3" name="rm_q5" />
+            <label for="q5a3">Dimensionality reduction</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="classification-models" />
+        <label for="classification-models" class="toggle">
+          Classification Models <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What do classification models predict?</p>
+          <form>
+            <input type="radio" id="q1a1" name="cm_q1" />
+            <label for="q1a1">Categorical labels</label><br />
+            <input type="radio" id="q1a2" name="cm_q1" />
+            <label for="q1a2">Continuous values</label><br />
+            <input type="radio" id="q1a3" name="cm_q1" />
+            <label for="q1a3">Graphic patterns</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is an example of a classification algorithm?</p>
+          <form>
+            <input type="radio" id="q2a1" name="cm_q2" />
+            <label for="q2a1">Logistic regression</label><br />
+            <input type="radio" id="q2a2" name="cm_q2" />
+            <label for="q2a2">Linear regression</label><br />
+            <input type="radio" id="q2a3" name="cm_q2" />
+            <label for="q2a3">K-means clustering</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What metric evaluates classification models?</p>
+          <form>
+            <input type="radio" id="q3a1" name="cm_q3" />
+            <label for="q3a1">Accuracy</label><br />
+            <input type="radio" id="q3a2" name="cm_q3" />
+            <label for="q3a2">Mean squared error</label><br />
+            <input type="radio" id="q3a3" name="cm_q3" />
+            <label for="q3a3">Silhouette score</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a confusion matrix used for?</p>
+          <form>
+            <input type="radio" id="q4a1" name="cm_q4" />
+            <label for="q4a1">Evaluating classification performance</label><br />
+            <input type="radio" id="q4a2" name="cm_q4" />
+            <label for="q4a2">Predicting continuous values</label><br />
+            <input type="radio" id="q4a3" name="cm_q4" />
+            <label for="q4a3">Clustering data</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does logistic regression output?</p>
+          <form>
+            <input type="radio" id="q5a1" name="cm_q5" />
+            <label for="q5a1">Probabilities for class membership</label><br />
+            <input type="radio" id="q5a2" name="cm_q5" />
+            <label for="q5a2">Continuous values</label><br />
+            <input type="radio" id="q5a3" name="cm_q5" />
+            <label for="q5a3">Cluster assignments</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="unsupervised-learning" />
+        <label for="unsupervised-learning" class="toggle">
+          Unsupervised Learning Fundamentals <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is unsupervised learning?</p>
+          <form>
+            <input type="radio" id="q1a1" name="ul_q1" />
+            <label for="q1a1">Learning from unlabeled data</label><br />
+            <input type="radio" id="q1a2" name="ul_q1" />
+            <label for="q1a2">Learning from labeled data</label><br />
+            <input type="radio" id="q1a3" name="ul_q1" />
+            <label for="q1a3">Designing user interfaces</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What are the main tasks in unsupervised learning?</p>
+          <form>
+            <input type="radio" id="q2a1" name="ul_q2" />
+            <label for="q2a1">Clustering and dimensionality reduction</label><br />
+            <input type="radio" id="q2a2" name="ul_q2" />
+            <label for="q2a2">Regression and classification</label><br />
+            <input type="radio" id="q2a3" name="ul_q2" />
+            <label for="q2a3">Frontend and backend development</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is an example of unsupervised learning?</p>
+          <form>
+            <input type="radio" id="q3a1" name="ul_q3" />
+            <label for="q3a1">K-means clustering</label><br />
+            <input type="radio" id="q3a2" name="ul_q3" />
+            <label for="q3a2">Logistic regression</label><br />
+            <input type="radio" id="q3a3" name="ul_q3" />
+            <label for="q3a3">Linear regression</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does unsupervised learning identify?</p>
+          <form>
+            <input type="radio" id="q4a1" name="ul_q4" />
+            <label for="q4a1">Patterns or structures in data</label><br />
+            <input type="radio" id="q4a2" name="ul_q4" />
+            <label for="q4a2">Labeled predictions</label><br />
+            <input type="radio" id="q4a3" name="ul_q4" />
+            <label for="q4a3">Graphic designs</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a challenge in unsupervised learning?</p>
+          <form>
+            <input type="radio" id="q5a1" name="ul_q5" />
+            <label for="q5a1">Evaluating model performance</label><br />
+            <input type="radio" id="q5a2" name="ul_q5" />
+            <label for="q5a2">Collecting labeled data</label><br />
+            <input type="radio" id="q5a3" name="ul_q5" />
+            <label for="q5a3">Designing UI layouts</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="clustering" />
+        <label for="clustering" class="toggle">
+          Clustering and Dimensionality Reduction <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is clustering in machine learning?</p>
+          <form>
+            <input type="radio" id="q1a1" name="cl_q1" />
+            <label for="q1a1">Grouping similar data points</label><br />
+            <input type="radio" id="q1a2" name="cl_q1" />
+            <label for="q1a2">Predicting continuous values</label><br />
+            <input type="radio" id="q1a3" name="cl_q1" />
+            <label for="q1a3">Classifying labeled data</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is an example of a clustering algorithm?</p>
+          <form>
+            <input type="radio" id="q2a1" name="cl_q2" />
+            <label for="q2a1">K-means</label><br />
+            <input type="radio" id="q2a2" name="cl_q2" />
+            <label for="q2a2">Logistic regression</label><br />
+            <input type="radio" id="q2a3" name="cl_q2" />
+            <label for="q2a3">Linear regression</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is dimensionality reduction?</p>
+          <form>
+            <input type="radio" id="q3a1" name="cl_q3" />
+            <label for="q3a1">Reducing the number of features</label><br />
+            <input type="radio" id="q3a2" name="cl_q3" />
+            <label for="q3a2">Increasing data points</label><br />
+            <input type="radio" id="q3a3" name="cl_q3" />
+            <label for="q3a3">Predicting labels</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is an example of dimensionality reduction?</p>
+          <form>
+            <input type="radio" id="q4a1" name="cl_q4" />
+            <label for="q4a1">Principal Component Analysis (PCA)</label><br />
+            <input type="radio" id="q4a2" name="cl_q4" />
+            <label for="q4a2">Decision trees</label><br />
+            <input type="radio" id="q4a3" name="cl_q4" />
+            <label for="q4a3">Support vector machines</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a benefit of dimensionality reduction?</p>
+          <form>
+            <input type="radio" id="q5a1" name="cl_q5" />
+            <label for="q5a1">Improved model efficiency</label><br />
+            <input type="radio" id="q5a2" name="cl_q5" />
+            <label for="q5a2">Increased data complexity</label><br />
+            <input type="radio" id="q5a3" name="cl_q5" />
+            <label for="q5a3">Graphic visualization</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+    </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/React_Native.js"></script>
+  </body>
+</html>

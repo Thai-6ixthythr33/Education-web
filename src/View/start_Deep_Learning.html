@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="left-panel">
+        <h2 id="lesson-title">Introduction to Deep Learning</h2>
+        <video id="lesson-video" controls playsinline poster="placeholder.jpg">
+          <source src="../../image/Deep_Learning_Intro.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="right-panel">
+        <div class="lessons">
+          <h3>Video Lessons</h3>
+          <ul id="lesson-list">
+            <li class="active" onclick="changeLesson(0)">
+              Lesson 1: Introduction to Deep Learning
+            </li>
+            <li onclick="changeLesson(1)">Lesson 2: Neural Network Basics</li>
+            <li onclick="changeLesson(2)">
+              Lesson 3: Convolutional Neural Networks
+            </li>
+            <li onclick="changeLesson(3)">
+              Lesson 4: Recurrent Neural Networks
+            </li>
+            <li onclick="changeLesson(4)">
+              Lesson 5: Model Optimization Techniques
+            </li>
+            <li onclick="changeLesson(5)">
+              Lesson 6: Deploying Deep Learning Models
+            </li>
+          </ul>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress" id="progress-bar" style="width: 33%"></div>
+          </div>
+          <span id="progress-text">Lesson 1 of 6</span>
+          <button class="next-button" onclick="nextLesson()">Next</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- FAQ Section starting here -->
+    <section class="faq-section">
+      <h2>Exercises</h2>
+
+      <!-- Lesson 1: Introduction to Deep Learning -->
+      <div class="wrapper">
+        <input type="checkbox" id="intro-dl" />
+        <label for="intro-dl" class="toggle">
+          Introduction to Deep Learning <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is the primary goal of deep learning?</p>
+          <form>
+            <input type="radio" id="q1a1" name="dl_q1" />
+            <label for="q1a1">To process simple linear data</label><br />
+            <input type="radio" id="q1a2" name="dl_q1" />
+            <label for="q1a2"
+              >To model complex patterns using neural networks</label
+            ><br />
+            <input type="radio" id="q1a3" name="dl_q1" />
+            <label for="q1a3">To perform basic statistical analysis</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>
+            Which of the following is a common application of deep learning?
+          </p>
+          <form>
+            <input type="radio" id="q2a1" name="dl_q2" />
+            <label for="q2a1">Image recognition</label><br />
+            <input type="radio" id="q2a2" name="dl_q2" />
+            <label for="q2a2">Sorting algorithms</label><br />
+            <input type="radio" id="q2a3" name="dl_q2" />
+            <label for="q2a3">Database management</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 2: Neural Network Basics -->
+      <div class="wrapper">
+        <input type="checkbox" id="nn-basics" />
+        <label for="nn-basics" class="toggle">
+          Neural Network Basics <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is the basic building block of a neural network?</p>
+          <form>
+            <input type="radio" id="q1a1" name="nn_q1" />
+            <label for="q1a1">Neuron</label><br />
+            <input type="radio" id="q1a2" name="nn_q1" />
+            <label for="q1a2">Cluster</label><br />
+            <input type="radio" id="q1a3" name="nn_q1" />
+            <label for="q1a3">Pixel</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What function combines inputs in a neuron?</p>
+          <form>
+            <input type="radio" id="q2a1" name="nn_q2" />
+            <label for="q2a1">Activation function</label><br />
+            <input type="radio" id="q2a2" name="nn_q2" />
+            <label for="q2a2">Sorting function</label><br />
+            <input type="radio" id="q2a3" name="nn_q2" />
+            <label for="q2a3">Compression function</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 3: Convolutional Neural Networks -->
+      <div class="wrapper">
+        <input type="checkbox" id="cnn" />
+        <label for="cnn" class="toggle">
+          Convolutional Neural Networks <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is the primary use of Convolutional Neural Networks?</p>
+          <form>
+            <input type="radio" id="q1a1" name="cnn_q1" />
+            <label for="q1a1">Processing sequential data</label><br />
+            <input type="radio" id="q1a2" name="cnn_q1" />
+            <label for="q1a2">Image and video processing</label><br />
+            <input type="radio" id="q1a3" name="cnn_q1" />
+            <label for="q1a3">Text generation</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does a convolutional layer do?</p>
+          <form>
+            <input type="radio" id="q2a1" name="cnn_q2" />
+            <label for="q2a1">Applies filters to extract features</label><br />
+            <input type="radio" id="q2a2" name="cnn_q2" />
+            <label for="q2a2">Reduces model complexity</label><br />
+            <input type="radio" id="q2a3" name="cnn_q2" />
+            <label for="q2a3">Increases data dimensionality</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 4: Recurrent Neural Networks -->
+      <div class="wrapper">
+        <input type="checkbox" id="rnn" />
+        <label for="rnn" class="toggle">
+          Recurrent Neural Networks <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What type of data are RNNs best suited for?</p>
+          <form>
+            <input type="radio" id="q1a1" name="rnn_q1" />
+            <label for="q1a1">Sequential data</label><br />
+            <input type="radio" id="q1a2" name="rnn_q1" />
+            <label for="q1a2">Static images</label><br />
+            <input type="radio" id="q1a3" name="rnn_q1" />
+            <label for="q1a3">Unstructured data</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What problem do LSTMs address in RNNs?</p>
+          <form>
+            <input type="radio" id="q2a1" name="rnn_q2" />
+            <label for="q2a1">Vanishing gradient</label><br />
+            <input type="radio" id="q2a2" name="rnn_q2" />
+            <label for="q2a2">Overfitting</label><br />
+            <input type="radio" id="q2a3" name="rnn_q2" />
+            <label for="q2a3">Underfitting</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 5: Model Optimization Techniques -->
+      <div class="wrapper">
+        <input type="checkbox" id="optimization" />
+        <label for="optimization" class="toggle">
+          Model Optimization Techniques <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is the purpose of regularization in deep learning?</p>
+          <form>
+            <input type="radio" id="q1a1" name="opt_q1" />
+            <label for="q1a1">Prevent overfitting</label><br />
+            <input type="radio" id="q1a2" name="opt_q1" />
+            <label for="q1a2">Increase model size</label><br />
+            <input type="radio" id="q1a3" name="opt_q1" />
+            <label for="q1a3">Reduce training time</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>Which optimization algorithm is commonly used in deep learning?</p>
+          <form>
+            <input type="radio" id="q2a1" name="opt_q2" />
+            <label for="q2a1">Adam</label><br />
+            <input type="radio" id="q2a2" name="opt_q2" />
+            <label for="q2a2">Bubble sort</label><br />
+            <input type="radio" id="q2a3" name="opt_q2" />
+            <label for="q2a3">Quick sort</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 6: Deploying Deep Learning Models -->
+      <div class="wrapper">
+        <input type="checkbox" id="deployment" />
+        <label for="deployment" class="toggle">
+          Deploying Deep Learning Models <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is a common framework for deploying deep learning models?</p>
+          <form>
+            <input type="radio" id="q1a1" name="dep_q1" />
+            <label for="q1a1">TensorFlow Serving</label><br />
+            <input type="radio" id="q1a2" name="dep_q1" />
+            <label for="q1a2">MySQL</label><br />
+            <input type="radio" id="q1a3" name="dep_q1" />
+            <label for="q1a3">Excel</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is an advantage of deploying models on the cloud?</p>
+          <form>
+            <input type="radio" id="q2a1" name="dep_q2" />
+            <label for="q2a1">Scalability</label><br />
+            <input type="radio" id="q2a2" name="dep_q2" />
+            <label for="q2a2">Lower accuracy</label><br />
+            <input type="radio" id="q2a3" name="dep_q2" />
+            <label for="q2a3">Slower processing</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Layout & Composition</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/Layout_Intro.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Layout & Composition
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: CSS Box Model</li>
+              <li onclick="changeLesson(2)">Lesson 3: Flexbox Basics</li>
+              <li onclick="changeLesson(3)">Lesson 4: CSS Grid</li>
+              <li onclick="changeLesson(4)">Lesson 5: Responsive Design</li>
+              <li onclick="changeLesson(5)">Lesson 6: Positioning Elements</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="layout-intro" />
+          <label for="layout-intro" class="toggle">
+            Introduction to Layout & Composition
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary purpose of CSS layouts?</p>
+            <form>
+              <input type="radio" id="q1a1" name="layout_q1" />
+              <label for="q1a1">To style text fonts</label><br />
+              <input type="radio" id="q1a2" name="layout_q1" />
+              <label for="q1a2">To arrange elements on a page</label><br />
+              <input type="radio" id="q1a3" name="layout_q1" />
+              <label for="q1a3">To manage server-side data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which CSS property is used to control the spacing between
+              elements?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="layout_q2" />
+              <label for="q2a1">color</label><br />
+              <input type="radio" id="q2a2" name="layout_q2" />
+              <label for="q2a2">margin</label><br />
+              <input type="radio" id="q2a3" name="layout_q2" />
+              <label for="q2a3">font-size</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the term "responsive design" refer to?</p>
+            <form>
+              <input type="radio" id="q3a1" name="layout_q3" />
+              <label for="q3a1">Design that responds to user clicks</label
+              ><br />
+              <input type="radio" id="q3a2" name="layout_q3" />
+              <label for="q3a2"
+                >Design that adapts to different screen sizes</label
+              ><br />
+              <input type="radio" id="q3a3" name="layout_q3" />
+              <label for="q3a3">Design with interactive animations</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which CSS layout model allows for flexible element arrangement?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="layout_q4" />
+              <label for="q4a1">Flexbox</label><br />
+              <input type="radio" id="q4a2" name="layout_q4" />
+              <label for="q4a2">Table</label><br />
+              <input type="radio" id="q4a3" name="layout_q4" />
+              <label for="q4a3">Float</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which CSS property defines an element's stacking order?</p>
+            <form>
+              <input type="radio" id="q5a1" name="layout_q5" />
+              <label for="q5a1">z-index</label><br />
+              <input type="radio" id="q5a2" name="layout_q5" />
+              <label for="q5a2">display</label><br />
+              <input type="radio" id="q5a3" name="layout_q5" />
+              <label for="q5a3">position</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the purpose of the CSS Grid layout?</p>
+            <form>
+              <input type="radio" id="q6a1" name="layout_q6" />
+              <label for="q6a1">To create one-dimensional layouts</label><br />
+              <input type="radio" id="q6a2" name="layout_q6" />
+              <label for="q6a2">To create two-dimensional layouts</label><br />
+              <input type="radio" id="q6a3" name="layout_q6" />
+              <label for="q6a3">To style text alignment</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which CSS property is used to make elements align horizontally in
+              Flexbox?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="layout_q7" />
+              <label for="q7a1">justify-content</label><br />
+              <input type="radio" id="q7a2" name="layout_q7" />
+              <label for="q7a2">align-items</label><br />
+              <input type="radio" id="q7a3" name="layout_q7" />
+              <label for="q7a3">flex-direction</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which CSS unit is relative to the viewport width?</p>
+            <form>
+              <input type="radio" id="q8a1" name="layout_q8" />
+              <label for="q8a1">px</label><br />
+              <input type="radio" id="q8a2" name="layout_q8" />
+              <label for="q8a2">vw</label><br />
+              <input type="radio" id="q8a3" name="layout_q8" />
+              <label for="q8a3">em</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does the CSS `position: absolute` do?</p>
+            <form>
+              <input type="radio" id="q9a1" name="layout_q9" />
+              <label for="q9a1"
+                >Positions an element relative to its parent</label
+              ><br />
+              <input type="radio" id="q9a2" name="layout_q9" />
+              <label for="q9a2">Removes an element from the document flow</label
+              ><br />
+              <input type="radio" id="q9a3" name="layout_q9" />
+              <label for="q9a3">Aligns an element to the center</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which CSS property controls the spacing inside an element?</p>
+            <form>
+              <input type="radio" id="q10a1" name="layout_q10" />
+              <label for="q10a1">padding</label><br />
+              <input type="radio" id="q10a2" name="layout_q10" />
+              <label for="q10a2">margin</label><br />
+              <input type="radio" id="q10a3" name="layout_q10" />
+              <label for="q10a3">border</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="box-model" />
+          <label for="box-model" class="toggle">
+            CSS Box Model <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What are the components of the CSS Box Model?</p>
+            <form>
+              <input type="radio" id="q1a1" name="box_q1" />
+              <label for="q1a1">Content, Padding, Border, Margin</label><br />
+              <input type="radio" id="q1a2" name="box_q1" />
+              <label for="q1a2">Content, Font, Border, Background</label><br />
+              <input type="radio" id="q1a3" name="box_q1" />
+              <label for="q1a3">Text, Padding, Outline, Shadow</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which property controls the space between the content and the
+              border?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="box_q2" />
+              <label for="q2a1">margin</label><br />
+              <input type="radio" id="q2a2" name="box_q2" />
+              <label for="q2a2">padding</label><br />
+              <input type="radio" id="q2a3" name="box_q2" />
+              <label for="q2a3">border</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which CSS property sets the width of the border?</p>
+            <form>
+              <input type="radio" id="q3a1" name="box_q3" />
+              <label for="q3a1">border-width</label><br />
+              <input type="radio" id="q3a2" name="box_q3" />
+              <label for="q3a2">border-style</label><br />
+              <input type="radio" id="q3a3" name="box_q3" />
+              <label for="q3a3">border-color</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>How does `box-sizing: border-box` affect the box model?</p>
+            <form>
+              <input type="radio" id="q4a1" name="box_q4" />
+              <label for="q4a1"
+                >Includes padding and border in the element's width</label
+              ><br />
+              <input type="radio" id="q4a2" name="box_q4" />
+              <label for="q4a2">Excludes padding from the element's width</label
+              ><br />
+              <input type="radio" id="q4a3" name="box_q4" />
+              <label for="q4a3">Ignores the margin</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which property defines the space outside the border?</p>
+            <form>
+              <input type="radio" id="q5a1" name="box_q5" />
+              <label for="q5a1">padding</label><br />
+              <input type="radio" id="q5a2" name="box_q5" />
+              <label for="q5a2">margin</label><br />
+              <input type="radio" id="q5a3" name="box_q5" />
+              <label for="q5a3">border</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the default value of `box-sizing`?</p>
+            <form>
+              <input type="radio" id="q6a1" name="box_q6" />
+              <label for="q6a1">content-box</label><br />
+              <input type="radio" id="q6a2" name="box_q6" />
+              <label for="q6a2">border-box</label><br />
+              <input type="radio" id="q6a3" name="box_q6" />
+              <label for="q6a3">inherit</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which property can be used to set all border properties at once?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="box_q7" />
+              <label for="q7a1">border</label><br />
+              <input type="radio" id="q7a2" name="box_q7" />
+              <label for="q7a2">border-style</label><br />
+              <input type="radio" id="q7a3" name="box_q7" />
+              <label for="q7a3">border-width</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does the `margin: auto` property do?</p>
+            <form>
+              <input type="radio" id="q8a1" name="box_q8" />
+              <label for="q8a1">Centers the element horizontally</label><br />
+              <input type="radio" id="q8a2" name="box_q8" />
+              <label for="q8a2">Increases the margin size</label><br />
+              <input type="radio" id="q8a3" name="box_q8" />
+              <label for="q8a3">Removes the margin</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which property controls the content area's dimensions?</p>
+            <form>
+              <input type="radio" id="q9a1" name="box_q9" />
+              <label for="q9a1">width, height</label><br />
+              <input type="radio" id="q9a2" name="box_q9" />
+              <label for="q9a2">padding, margin</label><br />
+              <input type="radio" id="q9a3" name="box_q9" />
+              <label for="q9a3">border, outline</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What happens when you set a negative margin?</p>
+            <form>
+              <input type="radio" id="q10a1" name="box_q10" />
+              <label for="q10a1">Elements overlap</label><br />
+              <input type="radio" id="q10a2" name="box_q10" />
+              <label for="q10a2">Elements expand</label><br />
+              <input type="radio" id="q10a3" name="box_q10" />
+              <label for="q10a3">Elements disappear</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="flexbox" />
+          <label for="flexbox" class="toggle">
+            Flexbox Basics <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which CSS property enables Flexbox on a container?</p>
+            <form>
+              <input type="radio" id="q1a1" name="flex_q1" />
+              <label for="q1a1">display: flex</label><br />
+              <input type="radio" id="q1a2" name="flex_q1" />
+              <label for="q1a2">flex: auto</label><br />
+              <input type="radio" id="q1a3" name="flex_q1" />
+              <label for="q1a3">position: flex</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which property sets the direction of flex items?</p>
+            <form>
+              <input type="radio" id="q2a1" name="flex_q2" />
+              <label for="q2a1">flex-direction</label><br />
+              <input type="radio" id="q2a2" name="flex_q2" />
+              <label for="q2a2">flex-wrap</label><br />
+              <input type="radio" id="q2a3" name="flex_q2" />
+              <label for="q2a3">justify-content</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does `justify-content: space-between` do?</p>
+            <form>
+              <input type="radio" id="q3a1" name="flex_q3" />
+              <label for="q3a1"
+                >Spreads items evenly with space between them</label
+              ><br />
+              <input type="radio" id="q3a2" name="flex_q3" />
+              <label for="q3a2">Centers all items</label><br />
+              <input type="radio" id="q3a3" name="flex_q3" />
+              <label for="q3a3">Aligns items to the start</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which property aligns flex items along the cross axis?</p>
+            <form>
+              <input type="radio" id="q4a1" name="flex_q4" />
+              <label for="q4a1">align-items</label><br />
+              <input type="radio" id="q4a2" name="flex_q4" />
+              <label for="q4a2">justify-content</label><br />
+              <input type="radio" id="q4a3" name="flex_q4" />
+              <label for="q4a3">flex-flow</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What does `flex-wrap: wrap` allow?</p>
+            <form>
+              <input type="radio" id="q5a1" name="flex_q5" />
+              <label for="q5a1">Items to wrap onto multiple lines</label><br />
+              <input type="radio" id="q5a2" name="flex_q5" />
+              <label for="q5a2">Items to stay on a single line</label><br />
+              <input type="radio" id="q5a3" name="flex_q5" />
+              <label for="q5a3">Items to shrink</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which property controls the size of a flex item?</p>
+            <form>
+              <input type="radio" id="q6a1" name="flex_q6" />
+              <label for="q6a1">flex</label><br />
+              <input type="radio" id="q6a2" name="flex_q6" />
+              <label for="q6a2">width</label><br />
+              <input type="radio" id="q6a3" name="flex_q6" />
+              <label for="q6a3">height</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What does `flex: 1` mean for a flex item?</p>
+            <form>
+              <input type="radio" id="q7a1" name="flex_q7" />
+              <label for="q7a1">It grows to fill available space</label><br />
+              <input type="radio" id="q7a2" name="flex_q7" />
+              <label for="q7a2">It shrinks to fit content</label><br />
+              <input type="radio" id="q7a3" name="flex_q7" />
+              <label for="q7a3">It stays fixed in size</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which property sets the order of a flex item?</p>
+            <form>
+              <input type="radio" id="q8a1" name="flex_q8" />
+              <label for="q8a1">order</label><br />
+              <input type="radio" id="q8a2" name="flex_q8" />
+              <label for="q8a2">z-index</label><br />
+              <input type="radio" id="q8a3" name="flex_q8" />
+              <label for="q8a3">flex-direction</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does `align-self` do?</p>
+            <form>
+              <input type="radio" id="q9a1" name="flex_q9" />
+              <label for="q9a1"
+                >Overrides alignment for a single flex item</label
+              ><br />
+              <input type="radio" id="q9a2" name="flex_q9" />
+              <label for="q9a2">Aligns all flex items</label><br />
+              <input type="radio" id="q9a3" name="flex_q9" />
+              <label for="q9a3">Sets the flex direction</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which value of `flex-direction` arranges items vertically?</p>
+            <form>
+              <input type="radio" id="q10a1" name="flex_q10" />
+              <label for="q10a1">column</label><br />
+              <input type="radio" id="q10a2" name="flex_q10" />
+              <label for="q10a2">row</label><br />
+              <input type="radio" id="q10a3" name="flex_q10" />
+              <label for="q10a3">wrap</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="css-grid" />
+          <label for="css-grid" class="toggle">
+            CSS Grid <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which CSS property enables CSS Grid on a container?</p>
+            <form>
+              <input type="radio" id="q1a1" name="grid_q1" />
+              <label for="q1a1">display: grid</label><br />
+              <input type="radio" id="q1a2" name="grid_q1" />
+              <label for="q1a2">grid: auto</label><br />
+              <input type="radio" id="q1a3" name="grid_q1" />
+              <label for="q1a3">position: grid</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which property defines the number and size of grid columns?</p>
+            <form>
+              <input type="radio" id="q2a1" name="grid_q2" />
+              <label for="q2a1">grid-template-columns</label><br />
+              <input type="radio" id="q2a2" name="grid_q2" />
+              <label for="q2a2">grid-column</label><br />
+              <input type="radio" id="q2a3" name="grid_q2" />
+              <label for="q2a3">grid-gap</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does `grid-gap` do?</p>
+            <form>
+              <input type="radio" id="q3a1" name="grid_q3" />
+              <label for="q3a1">Sets spacing between grid cells</label><br />
+              <input type="radio" id="q3a2" name="grid_q3" />
+              <label for="q3a2">Defines grid columns</label><br />
+              <input type="radio" id="q3a3" name="grid_q3" />
+              <label for="q3a3">Aligns grid items</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which property places an item across multiple grid cells?</p>
+            <form>
+              <input type="radio" id="q4a1" name="grid_q4" />
+              <label for="q4a1">grid-column</label><br />
+              <input type="radio" id="q4a2" name="grid_q4" />
+              <label for="q4a2">grid-template</label><br />
+              <input type="radio" id="q4a3" name="grid_q4" />
+              <label for="q4a3">grid-row</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What does `grid-template-areas` allow you to do?</p>
+            <form>
+              <input type="radio" id="q5a1" name="grid_q5" />
+              <label for="q5a1">Name and arrange grid areas</label><br />
+              <input type="radio" id="q5a2" name="grid_q5" />
+              <label for="q5a2">Set grid item sizes</label><br />
+              <input type="radio" id="q5a3" name="grid_q5" />
+              <label for="q5a3">Align grid tracks</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which unit is commonly used to define flexible grid tracks?</p>
+            <form>
+              <input type="radio" id="q6a1" name="grid_q6" />
+              <label for="q6a1">fr</label><br />
+              <input type="radio" id="q6a2" name="grid_q6" />
+              <label for="q6a2">px</label><br />
+              <input type="radio" id="q6a3" name="grid_q6" />
+              <label for="q6a3">em</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What does `justify-items` do in a grid?</p>
+            <form>
+              <input type="radio" id="q7a1" name="grid_q7" />
+              <label for="q7a1">Aligns items along the inline axis</label><br />
+              <input type="radio" id="q7a2" name="grid_q7" />
+              <label for="q7a2">Aligns items along the block axis</label><br />
+              <input type="radio" id="q7a3" name="grid_q7" />
+              <label for="q7a3">Sets grid track sizes</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does `align-content` do in a grid?</p>
+            <form>
+              <input type="radio" id="q8a1" name="grid_q8" />
+              <label for="q8a1">Aligns the grid along the block axis</label
+              ><br />
+              <input type="radio" id="q8a2" name="grid_q8" />
+              <label for="q8a2">Aligns individual items</label><br />
+              <input type="radio" id="q8a3" name="grid_q8" />
+              <label for="q8a3">Sets column sizes</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is the purpose of `grid-auto-flow`?</p>
+            <form>
+              <input type="radio" id="q9a1" name="grid_q9" />
+              <label for="q9a1"
+                >Controls automatic placement of grid items</label
+              ><br />
+              <input type="radio" id="q9a2" name="grid_q9" />
+              <label for="q9a2">Sets grid item sizes</label><br />
+              <input type="radio" id="q9a3" name="grid_q9" />
+              <label for="q9a3">Defines grid gaps</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does `grid-column: 1 / 3` mean?</p>
+            <form>
+              <input type="radio" id="q10a1" name="grid_q10" />
+              <label for="q10a1">Item spans from column line 1 to 3</label
+              ><br />
+              <input type="radio" id="q10a2" name="grid_q10" />
+              <label for="q10a2">Item spans 3 columns</label><br />
+              <input type="radio" id="q10a3" name="grid_q10" />
+              <label for="q10a3">Item starts at column 3</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="responsive-design" />
+          <label for="responsive-design" class="toggle">
+            Responsive Design <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a key feature of responsive design?</p>
+            <form>
+              <input type="radio" id="q1a1" name="resp_q1" />
+              <label for="q1a1">Adapting to different screen sizes</label><br />
+              <input type="radio" id="q1a2" name="resp_q1" />
+              <label for="q1a2">Using fixed pixel sizes</label><br />
+              <input type="radio" id="q1a3" name="resp_q1" />
+              <label for="q1a3">Disabling animations</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which CSS feature is used to apply styles based on screen size?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="resp_q2" />
+              <label for="q2a1">Media queries</label><br />
+              <input type="radio" id="q2a2" name="resp_q2" />
+              <label for="q2a2">Flexbox</label><br />
+              <input type="radio" id="q2a3" name="resp_q2" />
+              <label for="q2a3">Positioning</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which unit is best for responsive font sizes?</p>
+            <form>
+              <input type="radio" id="q3a1" name="resp_q3" />
+              <label for="q3a1">rem</label><br />
+              <input type="radio" id="q3a2" name="resp_q3" />
+              <label for="q3a2">px</label><br />
+              <input type="radio" id="q3a3" name="resp_q3" />
+              <label for="q3a3">pt</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does the `vw` unit represent?</p>
+            <form>
+              <input type="radio" id="q4a1" name="resp_q4" />
+              <label for="q4a1">Viewport width</label><br />
+              <input type="radio" id="q4a2" name="resp_q4" />
+              <label for="q4a2">Viewport height</label><br />
+              <input type="radio" id="q4a3" name="resp_q4" />
+              <label for="q4a3">Element width</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the purpose of the `meta viewport` tag?</p>
+            <form>
+              <input type="radio" id="q5a1" name="resp_q5" />
+              <label for="q5a1"
+                >Controls viewport scaling on mobile devices</label
+              ><br />
+              <input type="radio" id="q5a2" name="resp_q5" />
+              <label for="q5a2">Sets the page background</label><br />
+              <input type="radio" id="q5a3" name="resp_q5" />
+              <label for="q5a3">Enables animations</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which CSS property helps create fluid layouts?</p>
+            <form>
+              <input type="radio" id="q6a1" name="resp_q6" />
+              <label for="q6a1">width: 100%</label><br />
+              <input type="radio" id="q6a2" name="resp_q6" />
+              <label for="q6a2">width: 500px</label><br />
+              <input type="radio" id="q6a3" name="resp_q6" />
+              <label for="q6a3">width: auto</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a breakpoint in responsive design?</p>
+            <form>
+              <input type="radio" id="q7a1" name="resp_q7" />
+              <label for="q7a1"
+                >A point where styles change based on screen size</label
+              ><br />
+              <input type="radio" id="q7a2" name="resp_q7" />
+              <label for="q7a2">A fixed pixel width</label><br />
+              <input type="radio" id="q7a3" name="resp_q7" />
+              <label for="q7a3">A font size limit</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which CSS unit is relative to the parent element's font size?</p>
+            <form>
+              <input type="radio" id="q8a1" name="resp_q8" />
+              <label for="q8a1">em</label><br />
+              <input type="radio" id="q8a2" name="resp_q8" />
+              <label for="q8a2">px</label><br />
+              <input type="radio" id="q8a3" name="resp_q8" />
+              <label for="q8a3">vw</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does `min-width` in a media query target?</p>
+            <form>
+              <input type="radio" id="q9a1" name="resp_q9" />
+              <label for="q9a1">Screens larger than the specified width</label
+              ><br />
+              <input type="radio" id="q9a2" name="resp_q9" />
+              <label for="q9a2">Screens smaller than the specified width</label
+              ><br />
+              <input type="radio" id="q9a3" name="resp_q9" />
+              <label for="q9a3">Screens of exact width</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which approach prioritizes designing for smaller screens first?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="resp_q10" />
+              <label for="q10a1">Mobile-first</label><br />
+              <input type="radio" id="q10a2" name="resp_q10" />
+              <label for="q10a2">Desktop-first</label><br />
+              <input type="radio" id="q10a3" name="resp_q10" />
+              <label for="q10a3">Tablet-first</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="positioning" />
+          <label for="positioning" class="toggle">
+            Positioning Elements <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which CSS property sets an element's positioning type?</p>
+            <form>
+              <input type="radio" id="q1a1" name="pos_q1" />
+              <label for="q1a1">position</label><br />
+              <input type="radio" id="q1a2" name="pos_q1" />
+              <label for="q1a2">display</label><br />
+              <input type="radio" id="q1a3" name="pos_q1" />
+              <label for="q1a3">float</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does `position: relative` do?</p>
+            <form>
+              <input type="radio" id="q2a1" name="pos_q2" />
+              <label for="q2a1">Positions relative to its normal position</label
+              ><br />
+              <input type="radio" id="q2a2" name="pos_q2" />
+              <label for="q2a2">Removes element from document flow</label><br />
+              <input type="radio" id="q2a3" name="pos_q2" />
+              <label for="q2a3">Fixes element to the viewport</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does `position: absolute` do?</p>
+            <form>
+              <input type="radio" id="q3a1" name="pos_q3" />
+              <label for="q3a1"
+                >Positions relative to nearest positioned ancestor</label
+              ><br />
+              <input type="radio" id="q3a2" name="pos_q3" />
+              <label for="q3a2">Positions relative to the viewport</label><br />
+              <input type="radio" id="q3a3" name="pos_q3" />
+              <label for="q3a3">Keeps element in normal flow</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does `position: fixed` do?</p>
+            <form>
+              <input type="radio" id="q4a1" name="pos_q4" />
+              <label for="q4a1">Fixes element relative to the viewport</label
+              ><br />
+              <input type="radio" id="q4a2" name="pos_q4" />
+              <label for="q4a2">Positions element in normal flow</label><br />
+              <input type="radio" id="q4a3" name="pos_q4" />
+              <label for="q4a3">Aligns element to parent</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which property is used with `position` to set the vertical
+              position?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="pos_q5" />
+              <label for="q5a1">top</label><br />
+              <input type="radio" id="q5a2" name="pos_q5" />
+              <label for="q5a2">margin-top</label><br />
+              <input type="radio" id="q5a3" name="pos_q5" />
+              <label for="q5a3">padding-top</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does `position: sticky` do?</p>
+            <form>
+              <input type="radio" id="q6a1" name="pos_q6" />
+              <label for="q6a1"
+                >Toggles between relative and fixed based on scroll</label
+              ><br />
+              <input type="radio" id="q6a2" name="pos_q6" />
+              <label for="q6a2">Fixes element to the parent</label><br />
+              <input type="radio" id="q6a3" name="pos_q6" />
+              <label for="q6a3">Removes element from flow</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which property controls the stacking order of positioned elements?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="pos_q7" />
+              <label for="q7a1">z-index</label><br />
+              <input type="radio" id="q7a2" name="pos_q7" />
+              <label for="q7a2">order</label><br />
+              <input type="radio" id="q7a3" name="pos_q7" />
+              <label for="q7a3">display</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What happens when two elements have the same `z-index`?</p>
+            <form>
+              <input type="radio" id="q8a1" name="pos_q8" />
+              <label for="q8a1">Later element in HTML appears on top</label
+              ><br />
+              <input type="radio" id="q8a2" name="pos_q8" />
+              <label for="q8a2">First element appears on top</label><br />
+              <input type="radio" id="q8a3" name="pos_q8" />
+              <label for="q8a3">Elements align side by side</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which property is used to position an element horizontally?</p>
+            <form>
+              <input type="radio" id="q9a1" name="pos_q9" />
+              <label for="q9a1">left</label><br />
+              <input type="radio" id="q9a2" name="pos_q9" />
+              <label for="q9a2">margin-left</label><br />
+              <input type="radio" id="q9a3" name="pos_q9" />
+              <label for="q9a3">padding-left</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              What is required for `position: absolute` to work relative to a
+              parent?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="pos_q10" />
+              <label for="q10a1"
+                >Parent must have a position other than static</label
+              ><br />
+              <input type="radio" id="q10a2" name="pos_q10" />
+              <label for="q10a2">Parent must have display: block</label><br />
+              <input type="radio" id="q10a3" name="pos_q10" />
+              <label for="q10a3">Parent must have a fixed width</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Layout_Composition.js"></script>
+  </body>
+</html>

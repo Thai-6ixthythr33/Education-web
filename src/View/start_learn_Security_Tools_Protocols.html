@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Security Tools & Protocols</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source
+              src="../../image/Security_Tools_Protocols_Intro.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Security Tools & Protocols
+              </li>
+              <li onclick="changeLesson(1)">
+                Lesson 2: Firewalls and Packet Filtering
+              </li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: VPNs and Secure Tunneling
+              </li>
+              <li onclick="changeLesson(3)">Lesson 4: SSL/TLS Protocols</li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Intrusion Detection Systems
+              </li>
+              <li onclick="changeLesson(5)">Lesson 6: SIEM Tools</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-security-tools" />
+          <label for="intro-security-tools" class="toggle">
+            Introduction to Security Tools & Protocols
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary purpose of security tools and protocols?</p>
+            <form>
+              <input type="radio" id="q1a1" name="security_q1" />
+              <label for="q1a1">Protecting systems and data from threats</label
+              ><br />
+              <input type="radio" id="q1a2" name="security_q1" />
+              <label for="q1a2">Increasing network speed</label><br />
+              <input type="radio" id="q1a3" name="security_q1" />
+              <label for="q1a3">Compressing data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a firewall used for?</p>
+            <form>
+              <input type="radio" id="q2a1" name="security_q2" />
+              <label for="q2a1">Filtering network traffic</label><br />
+              <input type="radio" id="q2a2" name="security_q2" />
+              <label for="q2a2">Encrypting data</label><br />
+              <input type="radio" id="q2a3" name="security_q2" />
+              <label for="q2a3">Backing up data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does VPN stand for?</p>
+            <form>
+              <input type="radio" id="q3a1" name="security_q3" />
+              <label for="q3a1">Virtual Private Network</label><br />
+              <input type="radio" id="q3a2" name="security_q3" />
+              <label for="q3a2">Virtual Public Network</label><br />
+              <input type="radio" id="q3a3" name="security_q3" />
+              <label for="q3a3">Verified Private Node</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does SSL/TLS primarily ensure?</p>
+            <form>
+              <input type="radio" id="q4a1" name="security_q4" />
+              <label for="q4a1">Secure communication over the internet</label
+              ><br />
+              <input type="radio" id="q4a2" name="security_q4" />
+              <label for="q4a2">Data compression</label><br />
+              <input type="radio" id="q4a3" name="security_q4" />
+              <label for="q4a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the role of an Intrusion Detection System (IDS)?</p>
+            <form>
+              <input type="radio" id="q5a1" name="security_q5" />
+              <label for="q5a1">Monitoring for suspicious activity</label><br />
+              <input type="radio" id="q5a2" name="security_q5" />
+              <label for="q5a2">Increasing data storage</label><br />
+              <input type="radio" id="q5a3" name="security_q5" />
+              <label for="q5a3">Reducing network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does SIEM stand for?</p>
+            <form>
+              <input type="radio" id="q6a1" name="security_q6" />
+              <label for="q6a1">Security Information and Event Management</label
+              ><br />
+              <input type="radio" id="q6a2" name="security_q6" />
+              <label for="q6a2">System Integration and Event Monitoring</label
+              ><br />
+              <input type="radio" id="q6a3" name="security_q6" />
+              <label for="q6a3">Secure Internet and Email Management</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common security protocol for email?</p>
+            <form>
+              <input type="radio" id="q7a1" name="security_q7" />
+              <label for="q7a1">S/MIME</label><br />
+              <input type="radio" id="q7a2" name="security_q7" />
+              <label for="q7a2">HTTP</label><br />
+              <input type="radio" id="q7a3" name="security_q7" />
+              <label for="q7a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a benefit of security tools?</p>
+            <form>
+              <input type="radio" id="q8a1" name="security_q8" />
+              <label for="q8a1">Enhanced protection against cyber threats</label
+              ><br />
+              <input type="radio" id="q8a2" name="security_q8" />
+              <label for="q8a2">Increased network bandwidth</label><br />
+              <input type="radio" id="q8a3" name="security_q8" />
+              <label for="q8a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a challenge of implementing security protocols?</p>
+            <form>
+              <input type="radio" id="q9a1" name="security_q9" />
+              <label for="q9a1">Balancing security and usability</label><br />
+              <input type="radio" id="q9a2" name="security_q9" />
+              <label for="q9a2">Increasing storage capacity</label><br />
+              <input type="radio" id="q9a3" name="security_q9" />
+              <label for="q9a3">Reducing data transfer speed</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for effective security tools?</p>
+            <form>
+              <input type="radio" id="q10a1" name="security_q10" />
+              <label for="q10a1">Regular updates and configuration</label><br />
+              <input type="radio" id="q10a2" name="security_q10" />
+              <label for="q10a2">Data compression</label><br />
+              <input type="radio" id="q10a3" name="security_q10" />
+              <label for="q10a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="firewalls-packet-filtering" />
+          <label for="firewalls-packet-filtering" class="toggle">
+            Firewalls and Packet Filtering <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a firewall?</p>
+            <form>
+              <input type="radio" id="q1a1" name="security_q1" />
+              <label for="q1a1"
+                >A security tool that filters network traffic</label
+              ><br />
+              <input type="radio" id="q1a2" name="security_q1" />
+              <label for="q1a2">A data compression tool</label><br />
+              <input type="radio" id="q1a3" name="security_q1" />
+              <label for="q1a3">A backup system</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is packet filtering?</p>
+            <form>
+              <input type="radio" id="q2a1" name="security_q2" />
+              <label for="q2a1"
+                >Inspecting and controlling network packets</label
+              ><br />
+              <input type="radio" id="q2a2" name="security_q2" />
+              <label for="q2a2">Encrypting network packets</label><br />
+              <input type="radio" id="q2a3" name="security_q2" />
+              <label for="q2a3">Compressing network packets</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common firewall rule based on?</p>
+            <form>
+              <input type="radio" id="q3a1" name="security_q3" />
+              <label for="q3a1">Source and destination IP addresses</label
+              ><br />
+              <input type="radio" id="q3a2" name="security_q3" />
+              <label for="q3a2">Data compression rates</label><br />
+              <input type="radio" id="q3a3" name="security_q3" />
+              <label for="q3a3">Network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a stateful firewall?</p>
+            <form>
+              <input type="radio" id="q4a1" name="security_q4" />
+              <label for="q4a1">Tracks the state of network connections</label
+              ><br />
+              <input type="radio" id="q4a2" name="security_q4" />
+              <label for="q4a2">Encrypts all network traffic</label><br />
+              <input type="radio" id="q4a3" name="security_q4" />
+              <label for="q4a3">Backs up network data</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of firewalls?</p>
+            <form>
+              <input type="radio" id="q5a1" name="security_q5" />
+              <label for="q5a1">Preventing unauthorized access</label><br />
+              <input type="radio" id="q5a2" name="security_q5" />
+              <label for="q5a2">Increasing data storage</label><br />
+              <input type="radio" id="q5a3" name="security_q5" />
+              <label for="q5a3">Reducing network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a limitation of packet filtering?</p>
+            <form>
+              <input type="radio" id="q6a1" name="security_q6" />
+              <label for="q6a1">Limited to header information</label><br />
+              <input type="radio" id="q6a2" name="security_q6" />
+              <label for="q6a2">Increases network speed</label><br />
+              <input type="radio" id="q6a3" name="security_q6" />
+              <label for="q6a3">Compresses data</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a next-generation firewall (NGFW)?</p>
+            <form>
+              <input type="radio" id="q7a1" name="security_q7" />
+              <label for="q7a1">Includes advanced threat detection</label><br />
+              <input type="radio" id="q7a2" name="security_q7" />
+              <label for="q7a2">Only filters packets</label><br />
+              <input type="radio" id="q7a3" name="security_q7" />
+              <label for="q7a3">Backs up data</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a common firewall deployment location?</p>
+            <form>
+              <input type="radio" id="q8a1" name="security_q8" />
+              <label for="q8a1">Network perimeter</label><br />
+              <input type="radio" id="q8a2" name="security_q8" />
+              <label for="q8a2">Data center storage</label><br />
+              <input type="radio" id="q8a3" name="security_q8" />
+              <label for="q8a3">Backup servers</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a firewall access control list (ACL)?</p>
+            <form>
+              <input type="radio" id="q9a1" name="security_q9" />
+              <label for="q9a1">Rules for allowing or denying traffic</label
+              ><br />
+              <input type="radio" id="q9a2" name="security_q9" />
+              <label for="q9a2">List of encrypted packets</label><br />
+              <input type="radio" id="q9a3" name="security_q9" />
+              <label for="q9a3">List of compressed data</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for effective firewalls?</p>
+            <form>
+              <input type="radio" id="q10a1" name="security_q10" />
+              <label for="q10a1">Proper rule configuration</label><br />
+              <input type="radio" id="q10a2" name="security_q10" />
+              <label for="q10a2">Data compression</label><br />
+              <input type="radio" id="q10a3" name="security_q10" />
+              <label for="q10a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="vpns-secure-tunneling" />
+          <label for="vpns-secure-tunneling" class="toggle">
+            VPNs and Secure Tunneling <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a VPN?</p>
+            <form>
+              <input type="radio" id="q1a1" name="security_q1" />
+              <label for="q1a1">A secure connection over the internet</label
+              ><br />
+              <input type="radio" id="q1a2" name="security_q1" />
+              <label for="q1a2">A data compression tool</label><br />
+              <input type="radio" id="q1a2" name="security_q1" />
+              <label for="q1a3">A backup system</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is secure tunneling in a VPN?</p>
+            <form>
+              <input type="radio" id="q2a1" name="security_q2" />
+              <label for="q2a1">Encrypting data through a virtual tunnel</label
+              ><br />
+              <input type="radio" id="q2a2" name="security_q2" />
+              <label for="q2a2">Compressing data</label><br />
+              <input type="radio" id="q2a3" name="security_q2" />
+              <label for="q2a3">Increasing network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common VPN protocol?</p>
+            <form>
+              <input type="radio" id="q3a1" name="security_q3" />
+              <label for="q3a1">OpenVPN</label><br />
+              <input type="radio" id="q3a2" name="security_q3" />
+              <label for="q3a2">HTTP</label><br />
+              <input type="radio" id="q3a3" name="security_q3" />
+              <label for="q3a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is IPsec used for in VPNs?</p>
+            <form>
+              <input type="radio" id="q4a1" name="security_q4" />
+              <label for="q4a1">Securing data transmission</label><br />
+              <input type="radio" id="q4a2" name="security_q4" />
+              <label for="q4a2">Compressing data</label><br />
+              <input type="radio" id="q4a3" name="security_q4" />
+              <label for="q4a3">Backing up data</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of using a VPN?</p>
+            <form>
+              <input type="radio" id="q5a1" name="security_q5" />
+              <label for="q5a1">Protecting data privacy</label><br />
+              <input type="radio" id="q5a2" name="security_q5" />
+              <label for="q5a2">Increasing data storage</label><br />
+              <input type="radio" id="q5a3" name="security_q5" />
+              <label for="q5a3">Reducing network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a common use case for VPNs?</p>
+            <form>
+              <input type="radio" id="q6a1" name="security_q6" />
+              <label for="q6a1">Remote access to corporate networks</label
+              ><br />
+              <input type="radio" id="q6a2" name="security_q6" />
+              <label for="q6a2">Data compression</label><br />
+              <input type="radio" id="q6a3" name="security_q6" />
+              <label for="q6a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a limitation of VPNs?</p>
+            <form>
+              <input type="radio" id="q7a1" name="security_q7" />
+              <label for="q7a1">Potential performance impact</label><br />
+              <input type="radio" id="q7a2" name="security_q7" />
+              <label for="q7a2">Inability to encrypt data</label><br />
+              <input type="radio" id="q7a3" name="security_q7" />
+              <label for="q7a3">Lack of user authentication</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a VPN concentrator?</p>
+            <form>
+              <input type="radio" id="q8a1" name="security_q8" />
+              <label for="q8a1">Device managing multiple VPN connections</label
+              ><br />
+              <input type="radio" id="q8a2" name="security_q8" />
+              <label for="q8a2">Data compression device</label><br />
+              <input type="radio" id="q8a3" name="security_q8" />
+              <label for="q8a3">Backup server</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common VPN encryption standard?</p>
+            <form>
+              <input type="radio" id="q9a1" name="security_q9" />
+              <label for="q9a1">AES</label><br />
+              <input type="radio" id="q9a2" name="security_q9" />
+              <label for="q9a2">HTTP</label><br />
+              <input type="radio" id="q9a3" name="security_q9" />
+              <label for="q9a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for VPN security?</p>
+            <form>
+              <input type="radio" id="q10a1" name="security_q10" />
+              <label for="q10a1">Strong encryption protocols</label><br />
+              <input type="radio" id="q10a2" name="security_q10" />
+              <label for="q10a2">Data compression</label><br />
+              <input type="radio" id="q10a3" name="security_q10" />
+              <label for="q10a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="ssl-tls-protocols" />
+          <label for="ssl-tls-protocols" class="toggle">
+            SSL/TLS Protocols <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does SSL stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="security_q1" />
+              <label for="q1a1">Secure Sockets Layer</label><br />
+              <input type="radio" id="q1a2" name="security_q1" />
+              <label for="q1a2">System Security Layer</label><br />
+              <input type="radio" id="q1a3" name="security_q1" />
+              <label for="q1a3">Standard Security Layer</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does TLS stand for?</p>
+            <form>
+              <input type="radio" id="q2a1" name="security_q2" />
+              <label for="q2a1">Transport Layer Security</label><br />
+              <input type="radio" id="q2a2" name="security_q2" />
+              <label for="q2a2">Transmission Layer Security</label><br />
+              <input type="radio" id="q2a3" name="security_q2" />
+              <label for="q2a3">Terminal Layer Security</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common use of SSL/TLS?</p>
+            <form>
+              <input type="radio" id="q3a1" name="security_q3" />
+              <label for="q3a1">Securing web traffic</label><br />
+              <input type="radio" id="q3a2" name="security_q3" />
+              <label for="q3a2">Compressing web traffic</label><br />
+              <input type="radio" id="q3a3" name="security_q3" />
+              <label for="q3a3">Backing up web data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a digital certificate in SSL/TLS?</p>
+            <form>
+              <input type="radio" id="q4a1" name="security_q4" />
+              <label for="q4a1">Verifies identity of a server</label><br />
+              <input type="radio" id="q4a2" name="security_q4" />
+              <label for="q4a2">Compresses server data</label><br />
+              <input type="radio" id="q4a3" name="security_q4" />
+              <label for="q4a3">Backs up server data</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of SSL/TLS?</p>
+            <form>
+              <input type="radio" id="q5a1" name="security_q5" />
+              <label for="q5a1">Ensuring data confidentiality</label><br />
+              <input type="radio" id="q5a2" name="security_q5" />
+              <label for="q5a2">Increasing data storage</label><br />
+              <input type="radio" id="q5a3" name="security_q5" />
+              <label for="q5a3">Reducing network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a handshake in SSL/TLS?</p>
+            <form>
+              <input type="radio" id="q6a1" name="security_q6" />
+              <label for="q6a1">Negotiating encryption parameters</label><br />
+              <input type="radio" id="q6a2" name="security_q6" />
+              <label for="q6a2">Compressing data</label><br />
+              <input type="radio" id="q6a3" name="security_q6" />
+              <label for="q6a3">Backing up data</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common SSL/TLS encryption algorithm?</p>
+            <form>
+              <input type="radio" id="q7a1" name="security_q7" />
+              <label for="q7a1">AES</label><br />
+              <input type="radio" id="q7a2" name="security_q7" />
+              <label for="q7a2">HTTP</label><br />
+              <input type="radio" id="q7a3" name="security_q7" />
+              <label for="q7a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a limitation of SSL/TLS?</p>
+            <form>
+              <input type="radio" id="q8a1" name="security_q8" />
+              <label for="q8a1">Performance overhead</label><br />
+              <input type="radio" id="q8a2" name="security_q8" />
+              <label for="q8a2">Inability to encrypt data</label><br />
+              <input type="radio" id="q8a3" name="security_q8" />
+              <label for="q8a3">Lack of authentication</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a certificate authority (CA) in SSL/TLS?</p>
+            <form>
+              <input type="radio" id="q9a1" name="security_q9" />
+              <label for="q9a1">Issues digital certificates</label><br />
+              <input type="radio" id="q9a2" name="security_q9" />
+              <label for="q9a2">Compresses certificates</label><br />
+              <input type="radio" id="q9a3" name="security_q9" />
+              <label for="q9a3">Backs up certificates</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for SSL/TLS security?</p>
+            <form>
+              <input type="radio" id="q10a1" name="security_q10" />
+              <label for="q10a1">Up-to-date protocol versions</label><br />
+              <input type="radio" id="q10a2" name="security_q10" />
+              <label for="q10a2">Data compression</label><br />
+              <input type="radio" id="q10a3" name="security_q10" />
+              <label for="q10a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intrusion-detection-systems" />
+          <label for="intrusion-detection-systems" class="toggle">
+            Intrusion Detection Systems <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does IDS stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="security_q1" />
+              <label for="q1a1">Intrusion Detection System</label><br />
+              <input type="radio" id="q1a2" name="security_q1" />
+              <label for="q1a2">Internet Data System</label><br />
+              <input type="radio" id="q1a3" name="security_q1" />
+              <label for="q1a3">Integrated Data Security</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the primary function of an IDS?</p>
+            <form>
+              <input type="radio" id="q2a1" name="security_q2" />
+              <label for="q2a1">Detect and alert on suspicious activity</label
+              ><br />
+              <input type="radio" id="q2a2" name="security_q2" />
+              <label for="q2a2">Encrypt network traffic</label><br />
+              <input type="radio" id="q2a3" name="security_q2" />
+              <label for="q2a3">Compress data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a Network-based IDS (NIDS)?</p>
+            <form>
+              <input type="radio" id="q3a1" name="security_q3" />
+              <label for="q3a1">Monitors network traffic</label><br />
+              <input type="radio" id="q3a2" name="security_q3" />
+              <label for="q3a2">Encrypts host data</label><br />
+              <input type="radio" id="q3a3" name="security_q3" />
+              <label for="q3a3">Backs up network data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a Host-based IDS (HIDS)?</p>
+            <form>
+              <input type="radio" id="q4a1" name="security_q4" />
+              <label for="q4a1">Monitors individual host activity</label><br />
+              <input type="radio" id="q4a2" name="security_q4" />
+              <label for="q4a2">Compresses host data</label><br />
+              <input type="radio" id="q4a3" name="security_q4" />
+              <label for="q4a3">Backs up host data</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common IDS detection method?</p>
+            <form>
+              <input type="radio" id="q5a1" name="security_q5" />
+              <label for="q5a1">Signature-based detection</label><br />
+              <input type="radio" id="q5a2" name="security_q5" />
+              <label for="q5a2">Data compression</label><br />
+              <input type="radio" id="q5a3" name="security_q5" />
+              <label for="q5a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is an Intrusion Prevention System (IPS)?</p>
+            <form>
+              <input type="radio" id="q6a1" name="security_q6" />
+              <label for="q6a1">Blocks detected threats</label><br />
+              <input type="radio" id="q6a2" name="security_q6" />
+              <label for="q6a2">Encrypts detected threats</label><br />
+              <input type="radio" id="q6a3" name="security_q6" />
+              <label for="q6a3">Compresses detected threats</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a benefit of IDS?</p>
+            <form>
+              <input type="radio" id="q7a1" name="security_q7" />
+              <label for="q7a1">Early threat detection</label><br />
+              <input type="radio" id="q7a2" name="security_q7" />
+              <label for="q7a2">Increased data storage</label><br />
+              <input type="radio" id="q7a3" name="security_q7" />
+              <label for="q7a3">Reduced network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge of IDS?</p>
+            <form>
+              <input type="radio" id="q8a1" name="security_q8" />
+              <label for="q8a1">Managing false positives</label><br />
+              <input type="radio" id="q8a2" name="security_q8" />
+              <label for="q8a2">Increasing network speed</label><br />
+              <input type="radio" id="q8a3" name="security_q8" />
+              <label for="q8a3">Compressing data</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does an IDS typically generate?</p>
+            <form>
+              <input type="radio" id="q9a1" name="security_q9" />
+              <label for="q9a1">Security alerts</label><br />
+              <input type="radio" id="q9a2" name="security_q9" />
+              <label for="q9a2">Encrypted packets</label><br />
+              <input type="radio" id="q9a3" name="security_q9" />
+              <label for="q9a3">Compressed data</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for IDS effectiveness?</p>
+            <form>
+              <input type="radio" id="q10a1" name="security_q10" />
+              <label for="q10a1">Regular signature updates</label><br />
+              <input type="radio" id="q10a2" name="security_q10" />
+              <label for="q10a2">Data compression</label><br />
+              <input type="radio" id="q10a3" name="security_q10" />
+              <label for="q10a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="siem-tools" />
+          <label for="siem-tools" class="toggle">
+            SIEM Tools <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does SIEM stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="security_q1" />
+              <label for="q1a1">Security Information and Event Management</label
+              ><br />
+              <input type="radio" id="q1a2" name="security_q1" />
+              <label for="q1a2">System Integration and Event Monitoring</label
+              ><br />
+              <input type="radio" id="q1a3" name="security_q1" />
+              <label for="q1a3">Secure Internet and Email Management</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a primary function of SIEM tools?</p>
+            <form>
+              <input type="radio" id="q2a1" name="security_q2" />
+              <label for="q2a1">Collecting and analyzing security logs</label
+              ><br />
+              <input type="radio" id="q2a2" name="security_q2" />
+              <label for="q2a2">Encrypting network traffic</label><br />
+              <input type="radio" id="q2a3" name="security_q2" />
+              <label for="q2a3">Compressing data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What type of data do SIEM tools collect?</p>
+            <form>
+              <input type="radio" id="q3a1" name="security_q3" />
+              <label for="q3a1">Event logs and alerts</label><br />
+              <input type="radio" id="q3a2" name="security_q3" />
+              <label for="q3a2">Compressed network data</label><br />
+              <input type="radio" id="q3a3" name="security_q3" />
+              <label for="q3a3">Encrypted user data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a benefit of SIEM tools?</p>
+            <form>
+              <input type="radio" id="q4a1" name="security_q4" />
+              <label for="q4a1">Centralized threat visibility</label><br />
+              <input type="radio" id="q4a2" name="security_q4" />
+              <label for="q4a2">Increasing network speed</label><br />
+              <input type="radio" id="q4a3" name="security_q4" />
+              <label for="q4a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common SIEM feature?</p>
+            <form>
+              <input type="radio" id="q5a1" name="security_q5" />
+              <label for="q5a1">Real-time alerting</label><br />
+              <input type="radio" id="q5a2" name="security_q5" />
+              <label for="q5a2">Data compression</label><br />
+              <input type="radio" id="q5a3" name="security_q5" />
+              <label for="q5a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a SIEM correlation rule?</p>
+            <form>
+              <input type="radio" id="q6a1" name="security_q6" />
+              <label for="q6a1">Logic to identify threat patterns</label><br />
+              <input type="radio" id="q6a2" name="security_q6" />
+              <label for="q6a2">Data compression algorithm</label><br />
+              <input type="radio" id="q6a3" name="security_q6" />
+              <label for="q6a3">Network encryption protocol</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a challenge of SIEM implementation?</p>
+            <form>
+              <input type="radio" id="q7a1" name="security_q7" />
+              <label for="q7a1">Managing large data volumes</label><br />
+              <input type="radio" id="q7a2" name="security_q7" />
+              <label for="q7a2">Increasing network speed</label><br />
+              <input type="radio" id="q7a3" name="security_q7" />
+              <label for="q7a3">Compressing data</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a common use case for SIEM?</p>
+            <form>
+              <input type="radio" id="q8a1" name="security_q8" />
+              <label for="q8a1">Incident response</label><br />
+              <input type="radio" id="q8a2" name="security_q8" />
+              <label for="q8a2">Data compression</label><br />
+              <input type="radio" id="q8a3" name="security_q8" />
+              <label for="q8a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What integrates with SIEM for enhanced detection?</p>
+            <form>
+              <input type="radio" id="q9a1" name="security_q9" />
+              <label for="q9a1">Threat intelligence feeds</label><br />
+              <input type="radio" id="q9a2" name="security_q9" />
+              <label for="q9a2">Data compression tools</label><br />
+              <input type="radio" id="q9a3" name="security_q9" />
+              <label for="q9a3">Network accelerators</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for SIEM effectiveness?</p>
+            <form>
+              <input type="radio" id="q10a1" name="security_q10" />
+              <label for="q10a1">Proper log source integration</label><br />
+              <input type="radio" id="q10a2" name="security_q10" />
+              <label for="q10a2">Data compression</label><br />
+              <input type="radio" id="q10a3" name="security_q10" />
+              <label for="q10a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Security_Tools_Protocols.js"></script>
+  </body>
+</html>

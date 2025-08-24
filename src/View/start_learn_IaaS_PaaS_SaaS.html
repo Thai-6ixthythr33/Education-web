@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to IaaS</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to IaaS
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Introduction to PaaS</li>
+              <li onclick="changeLesson(2)">Lesson 3: Introduction to SaaS</li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Comparing IaaS, PaaS, and SaaS
+              </li>
+              <li onclick="changeLesson(4)">Lesson 5: Real-World Use Cases</li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Choosing the Right Cloud Model
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise IaaS, PaaS, SaaS</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-iaas" />
+          <label for="intro-iaas" class="toggle">
+            Introduction to IaaS <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does IaaS stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="iaas_q1" />
+              <label for="q1a1">Internet as a Service</label><br />
+              <input type="radio" id="q1a2" name="iaas_q1" />
+              <label for="q1a2">Infrastructure as a Service</label><br />
+              <input type="radio" id="q1a3" name="iaas_q1" />
+              <label for="q1a3">Information as a Service</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a primary component of IaaS?</p>
+            <form>
+              <input type="radio" id="q2a1" name="iaas_q2" />
+              <label for="q2a1">Virtual machines</label><br />
+              <input type="radio" id="q2a2" name="iaas_q2" />
+              <label for="q2a2">Web applications</label><br />
+              <input type="radio" id="q2a3" name="iaas_q2" />
+              <label for="q2a3">Development frameworks</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which provider is known for IaaS services?</p>
+            <form>
+              <input type="radio" id="q3a1" name="iaas_q3" />
+              <label for="q3a1">Amazon Web Services (AWS)</label><br />
+              <input type="radio" id="q3a2" name="iaas_q3" />
+              <label for="q3a2">Google Docs</label><br />
+              <input type="radio" id="q3a3" name="iaas_q3" />
+              <label for="q3a3">Salesforce</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does IaaS allow users to manage?</p>
+            <form>
+              <input type="radio" id="q4a1" name="iaas_q4" />
+              <label for="q4a1">Operating systems</label><br />
+              <input type="radio" id="q4a2" name="iaas_q4" />
+              <label for="q4a2">Application code</label><br />
+              <input type="radio" id="q4a3" name="iaas_q4" />
+              <label for="q4a3">End-user interfaces</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of IaaS?</p>
+            <form>
+              <input type="radio" id="q5a1" name="iaas_q5" />
+              <label for="q5a1">Scalable infrastructure</label><br />
+              <input type="radio" id="q5a2" name="iaas_q5" />
+              <label for="q5a2">Fixed hardware</label><br />
+              <input type="radio" id="q5a3" name="iaas_q5" />
+              <label for="q5a3">Manual upgrades</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which IaaS feature supports dynamic scaling?</p>
+            <form>
+              <input type="radio" id="q6a1" name="iaas_q6" />
+              <label for="q6a1">Elastic compute</label><br />
+              <input type="radio" id="q6a2" name="iaas_q6" />
+              <label for="q6a2">Static storage</label><br />
+              <input type="radio" id="q6a3" name="iaas_q6" />
+              <label for="q6a3">Fixed bandwidth</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What type of storage is commonly used in IaaS?</p>
+            <form>
+              <input type="radio" id="q7a1" name="iaas_q7" />
+              <label for="q7a1">Block storage</label><br />
+              <input type="radio" id="q7a2" name="iaas_q7" />
+              <label for="q7a2">File storage</label><br />
+              <input type="radio" id="q7a3" name="iaas_q7" />
+              <label for="q7a3">Object storage</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which IaaS component is used for networking?</p>
+            <form>
+              <input type="radio" id="q8a1" name="iaas_q8" />
+              <label for="q8a1">Virtual private cloud</label><br />
+              <input type="radio" id="q8a2" name="iaas_q8" />
+              <label for="q8a2">Public internet</label><br />
+              <input type="radio" id="q8a3" name="iaas_q8" />
+              <label for="q8a3">Local network</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common use case for IaaS?</p>
+            <form>
+              <input type="radio" id="q9a1" name="iaas_q9" />
+              <label for="q9a1">Hosting virtual machines</label><br />
+              <input type="radio" id="q9a2" name="iaas_q9" />
+              <label for="q9a2">Running web applications</label><br />
+              <input type="radio" id="q9a3" name="iaas_q9" />
+              <label for="q9a3">Managing end-user software</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which technology is foundational to IaaS?</p>
+            <form>
+              <input type="radio" id="q10a1" name="iaas_q10" />
+              <label for="q10a1">Virtualization</label><br />
+              <input type="radio" id="q10a2" name="iaas_q10" />
+              <label for="q10a2">Application frameworks</label><br />
+              <input type="radio" id="q10a3" name="iaas_q10" />
+              <label for="q10a3">User interface design</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-paas" />
+          <label for="intro-paas" class="toggle">
+            Introduction to PaaS <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does PaaS stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="paas_q1" />
+              <label for="q1a1">Platform as a Service</label><br />
+              <input type="radio" id="q1a2" name="paas_q1" />
+              <label for="q1a2">Program as a Service</label><br />
+              <input type="radio" id="q1a3" name="paas_q1" />
+              <label for="q1a3">Process as a Service</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does PaaS primarily provide?</p>
+            <form>
+              <input type="radio" id="q2a1" name="paas_q2" />
+              <label for="q2a1">Development environments</label><br />
+              <input type="radio" id="q2a2" name="paas_q2" />
+              <label for="q2a2">Virtual machines</label><br />
+              <input type="radio" id="q2a3" name="paas_q2" />
+              <label for="q2a3">End-user applications</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which provider offers PaaS services?</p>
+            <form>
+              <input type="radio" id="q3a1" name="paas_q3" />
+              <label for="q3a1">Google App Engine</label><br />
+              <input type="radio" id="q3a2" name="paas_q3" />
+              <label for="q3a2">Microsoft Office</label><br />
+              <input type="radio" id="q3a3" name="paas_q3" />
+              <label for="q3a3">Amazon S3</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does PaaS manage for developers?</p>
+            <form>
+              <input type="radio" id="q4a1" name="paas_q4" />
+              <label for="q4a1">Underlying infrastructure</label><br />
+              <input type="radio" id="q4a2" name="paas_q4" />
+              <label for="q4a2">Application interfaces</label><br />
+              <input type="radio" id="q4a3" name="paas_q4" />
+              <label for="q4a3">User data</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of PaaS?</p>
+            <form>
+              <input type="radio" id="q5a1" name="paas_q5" />
+              <label for="q5a1">Faster development</label><br />
+              <input type="radio" id="q5a2" name="paas_q5" />
+              <label for="q5a2">Manual scaling</label><br />
+              <input type="radio" id="q5a3" name="paas_q5" />
+              <label for="q5a3">Fixed platforms</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which PaaS feature supports application deployment?</p>
+            <form>
+              <input type="radio" id="q6a1" name="paas_q6" />
+              <label for="q6a1">Managed runtime</label><br />
+              <input type="radio" id="q6a2" name="paas_q6" />
+              <label for="q6a2">Physical servers</label><br />
+              <input type="radio" id="q6a3" name="paas_q6" />
+              <label for="q6a3">User interfaces</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What type of tools does PaaS provide?</p>
+            <form>
+              <input type="radio" id="q7a1" name="paas_q7" />
+              <label for="q7a1">Development frameworks</label><br />
+              <input type="radio" id="q7a2" name="paas_q7" />
+              <label for="q7a2">Virtual machines</label><br />
+              <input type="radio" id="q7a3" name="paas_q7" />
+              <label for="q7a3">End-user software</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which PaaS component supports scalability?</p>
+            <form>
+              <input type="radio" id="q8a1" name="paas_q8" />
+              <label for="q8a1">Auto-scaling</label><br />
+              <input type="radio" id="q8a2" name="paas_q8" />
+              <label for="q8a2">Manual upgrades</label><br />
+              <input type="radio" id="q8a3" name="paas_q8" />
+              <label for="q8a3">Fixed resources</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common use case for PaaS?</p>
+            <form>
+              <input type="radio" id="q9a1" name="paas_q9" />
+              <label for="q9a1">Building web applications</label><br />
+              <input type="radio" id="q9a2" name="paas_q9" />
+              <label for="q9a2">Managing virtual machines</label><br />
+              <input type="radio" id="q9a3" name="paas_q9" />
+              <label for="q9a3">Running end-user software</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which PaaS feature simplifies updates?</p>
+            <form>
+              <input type="radio" id="q10a1" name="paas_q10" />
+              <label for="q10a1">Managed services</label><br />
+              <input type="radio" id="q10a2" name="paas_q10" />
+              <label for="q10a2">Manual patching</label><br />
+              <input type="radio" id="q10a3" name="paas_q10" />
+              <label for="q10a3">User-managed servers</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-saas" />
+          <label for="intro-saas" class="toggle">
+            Introduction to SaaS <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does SaaS stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="saas_q1" />
+              <label for="q1a1">System as a Service</label><br />
+              <input type="radio" id="q1a2" name="saas_q1" />
+              <label for="q1a2">Software as a Service</label><br />
+              <input type="radio" id="q1a3" name="saas_q1" />
+              <label for="q1a3">Storage as a Service</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does SaaS primarily deliver?</p>
+            <form>
+              <input type="radio" id="q2a1" name="saas_q2" />
+              <label for="q2a1">Software applications</label><br />
+              <input type="radio" id="q2a2" name="saas_q2" />
+              <label for="q2a2">Virtual machines</label><br />
+              <input type="radio" id="q2a3" name="saas_q2" />
+              <label for="q2a3">Development platforms</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which is an example of a SaaS application?</p>
+            <form>
+              <input type="radio" id="q3a1" name="saas_q3" />
+              <label for="q3a1">Google Docs</label><br />
+              <input type="radio" id="q3a2" name="saas_q3" />
+              <label for="q3a2">Amazon EC2</label><br />
+              <input type="radio" id="q3a3" name="saas_q3" />
+              <label for="q3a3">Heroku</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does SaaS manage for users?</p>
+            <form>
+              <input type="radio" id="q4a1" name="saas_q4" />
+              <label for="q4a1">Application and infrastructure</label><br />
+              <input type="radio" id="q4a2" name="saas_q4" />
+              <label for="q4a2">Operating systems</label><br />
+              <input type="radio" id="q4a3" name="saas_q4" />
+              <label for="q4a3">Development tools</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of SaaS?</p>
+            <form>
+              <input type="radio" id="q5a1" name="saas_q5" />
+              <label for="q5a1">Ease of access</label><br />
+              <input type="radio" id="q5a2" name="saas_q5" />
+              <label for="q5a2">Complex maintenance</label><br />
+              <input type="radio" id="q5a3" name="saas_q5" />
+              <label for="q5a3">Manual updates</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>How is SaaS typically accessed?</p>
+            <form>
+              <input type="radio" id="q6a1" name="saas_q6" />
+              <label for="q6a1">Web browser</label><br />
+              <input type="radio" id="q6a2" name="saas_q6" />
+              <label for="q6a2">Local installation</label><br />
+              <input type="radio" id="q6a3" name="saas_q6" />
+              <label for="q6a3">Virtual machines</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What type of software is common in SaaS?</p>
+            <form>
+              <input type="radio" id="q7a1" name="saas_q7" />
+              <label for="q7a1">Productivity tools</label><br />
+              <input type="radio" id="q7a2" name="saas_q7" />
+              <label for="q7a2">Operating systems</label><br />
+              <input type="radio" id="q7a3" name="saas_q7" />
+              <label for="q7a3">Development frameworks</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which SaaS feature supports user collaboration?</p>
+            <form>
+              <input type="radio" id="q8a1" name="saas_q8" />
+              <label for="q8a1">Cloud-based sharing</label><br />
+              <input type="radio" id="q8a2" name="saas_q8" />
+              <label for="q8a2">Local storage</label><br />
+              <input type="radio" id="q8a3" name="saas_q8" />
+              <label for="q8a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common use case for SaaS?</p>
+            <form>
+              <input type="radio" id="q9a1" name="saas_q9" />
+              <label for="q9a1">Email services</label><br />
+              <input type="radio" id="q9a2" name="saas_q9" />
+              <label for="q9a2">Server hosting</label><br />
+              <input type="radio" id="q9a3" name="saas_q9" />
+              <label for="q9a3">Application development</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which SaaS feature simplifies maintenance?</p>
+            <form>
+              <input type="radio" id="q10a1" name="saas_q10" />
+              <label for="q10a1">Automatic updates</label><br />
+              <input type="radio" id="q10a2" name="saas_q10" />
+              <label for="q10a2">Manual patches</label><br />
+              <input type="radio" id="q10a3" name="saas_q10" />
+              <label for="q10a3">User-managed servers</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="compare-service-models" />
+          <label for="compare-service-models" class="toggle">
+            Comparing <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which model offers the most control over infrastructure?</p>
+            <form>
+              <input type="radio" id="q1a1" name="compare_q1" />
+              <label for="q1a1">IaaS</label><br />
+              <input type="radio" id="q1a2" name="compare_q1" />
+              <label for="q1a2">PaaS</label><br />
+              <input type="radio" id="q1a3" name="compare_q1" />
+              <label for="q1a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which model requires the least technical expertise?</p>
+            <form>
+              <input type="radio" id="q2a1" name="compare_q2" />
+              <label for="q2a1">SaaS</label><br />
+              <input type="radio" id="q2a2" name="compare_q2" />
+              <label for="q2a2">PaaS</label><br />
+              <input type="radio" id="q2a3" name="compare_q2" />
+              <label for="q2a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which model is best for custom application development?</p>
+            <form>
+              <input type="radio" id="q3a1" name="compare_q3" />
+              <label for="q3a1">PaaS</label><br />
+              <input type="radio" id="q3a2" name="compare_q3" />
+              <label for="q3a2">SaaS</label><br />
+              <input type="radio" id="q3a3" name="compare_q3" />
+              <label for="q3a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which model is most suitable for end-user applications?</p>
+            <form>
+              <input type="radio" id="q4a1" name="compare_q4" />
+              <label for="q4a1">SaaS</label><br />
+              <input type="radio" id="q4a2" name="compare_q4" />
+              <label for="q4a2">PaaS</label><br />
+              <input type="radio" id="q4a3" name="compare_q4" />
+              <label for="q4a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which model manages the operating system for users?</p>
+            <form>
+              <input type="radio" id="q5a1" name="compare_q5" />
+              <label for="q5a1">SaaS</label><br />
+              <input type="radio" id="q5a2" name="compare_q5" />
+              <label for="q5a2">PaaS</label><br />
+              <input type="radio" id="q5a3" name="compare_q5" />
+              <label for="q5a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which model is most cost-effective for infrastructure?</p>
+            <form>
+              <input type="radio" id="q6a1" name="compare_q6" />
+              <label for="q6a1">IaaS</label><br />
+              <input type="radio" id="q6a2" name="compare_q6" />
+              <label for="q6a2">PaaS</label><br />
+              <input type="radio" id="q6a3" name="compare_q6" />
+              <label for="q6a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which model abstracts the most infrastructure details?</p>
+            <form>
+              <input type="radio" id="q7a1" name="compare_q7" />
+              <label for="q7a1">SaaS</label><br />
+              <input type="radio" id="q7a2" name="compare_q7" />
+              <label for="q7a2">PaaS</label><br />
+              <input type="radio" id="q7a3" name="compare_q7" />
+              <label for="q7a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which model is best for hosting virtual machines?</p>
+            <form>
+              <input type="radio" id="q8a1" name="compare_q8" />
+              <label for="q8a1">IaaS</label><br />
+              <input type="radio" id="q8a2" name="compare_q8" />
+              <label for="q8a2">PaaS</label><br />
+              <input type="radio" id="q8a3" name="compare_q8" />
+              <label for="q8a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which model supports rapid application deployment?</p>
+            <form>
+              <input type="radio" id="q9a1" name="compare_q9" />
+              <label for="q9a1">PaaS</label><br />
+              <input type="radio" id="q9a2" name="compare_q9" />
+              <label for="q9a2">SaaS</label><br />
+              <input type="radio" id="q9a3" name="compare_q9" />
+              <label for="q9a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which model is most user-friendly for non-technical users?</p>
+            <form>
+              <input type="radio" id="q10a1" name="compare_q10" />
+              <label for="q10a1">SaaS</label><br />
+              <input type="radio" id="q10a2" name="compare_q10" />
+              <label for="q10a2">PaaS</label><br />
+              <input type="radio" id="q10a3" name="compare_q10" />
+              <label for="q10a3">IaaS</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="use-cases" />
+          <label for="use-cases" class="toggle">
+            Real-World Use Cases <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which model is used for hosting a company's email service?</p>
+            <form>
+              <input type="radio" id="q1a1" name="use_q1" />
+              <label for="q1a1">SaaS</label><br />
+              <input type="radio" id="q1a2" name="use_q1" />
+              <label for="q1a2">PaaS</label><br />
+              <input type="radio" id="q1a3" name="use_q1" />
+              <label for="q1a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which model supports a startup building a web app?</p>
+            <form>
+              <input type="radio" id="q2a1" name="use_q2" />
+              <label for="q2a1">PaaS</label><br />
+              <input type="radio" id="q2a2" name="use_q2" />
+              <label for="q2a2">SaaS</label><br />
+              <input type="radio" id="q2a3" name="use_q2" />
+              <label for="q2a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which model is used for running virtual servers for testing?</p>
+            <form>
+              <input type="radio" id="q3a1" name="use_q3" />
+              <label for="q3a1">IaaS</label><br />
+              <input type="radio" id="q3a2" name="use_q3" />
+              <label for="q3a2">PaaS</label><br />
+              <input type="radio" id="q3a3" name="use_q3" />
+              <label for="q3a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which model supports a CRM system for sales teams?</p>
+            <form>
+              <input type="radio" id="q4a1" name="use_q4" />
+              <label for="q4a1">SaaS</label><br />
+              <input type="radio" id="q4a2" name="use_q4" />
+              <label for="q4a2">PaaS</label><br />
+              <input type="radio" id="q4a3" name="use_q4" />
+              <label for="q4a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which model is used for deploying a custom database?</p>
+            <form>
+              <input type="radio" id="q5a1" name="use_q5" />
+              <label for="q5a1">IaaS</label><br />
+              <input type="radio" id="q5a2" name="use_q5" />
+              <label for="q5a2">PaaS</label><br />
+              <input type="radio" id="q5a3" name="use_q5" />
+              <label for="q5a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which model supports a collaborative document editing tool?</p>
+            <form>
+              <input type="radio" id="q6a1" name="use_q6" />
+              <label for="q6a1">SaaS</label><br />
+              <input type="radio" id="q6a2" name="use_q6" />
+              <label for="q6a2">PaaS</label><br />
+              <input type="radio" id="q6a3" name="use_q6" />
+              <label for="q6a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which model is used for hosting a machine learning platform?</p>
+            <form>
+              <input type="radio" id="q7a1" name="use_q7" />
+              <label for="q7a1">PaaS</label><br />
+              <input type="radio" id="q7a2" name="use_q7" />
+              <label for="q7a2">SaaS</label><br />
+              <input type="radio" id="q7a3" name="use_q7" />
+              <label for="q7a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which model supports a company's backup storage system?</p>
+            <form>
+              <input type="radio" id="q8a1" name="use_q8" />
+              <label for="q8a1">IaaS</label><br />
+              <input type="radio" id="q8a2" name="use_q8" />
+              <label for="q8a2">PaaS</label><br />
+              <input type="radio" id="q8a3" name="use_q8" />
+              <label for="q8a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which model is used for a video conferencing tool?</p>
+            <form>
+              <input type="radio" id="q9a1" name="use_q9" />
+              <label for="q9a1">SaaS</label><br />
+              <input type="radio" id="q9a2" name="use_q9" />
+              <label for="q9a2">PaaS</label><br />
+              <input type="radio" id="q9a3" name="use_q9" />
+              <label for="q9a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which model supports a mobile app backend?</p>
+            <form>
+              <input type="radio" id="q10a1" name="use_q10" />
+              <label for="q10a1">PaaS</label><br />
+              <input type="radio" id="q10a2" name="use_q10" />
+              <label for="q10a2">SaaS</label><br />
+              <input type="radio" id="q10a3" name="use_q10" />
+              <label for="q10a3">IaaS</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="choose-model" />
+          <label for="choose-model" class="toggle">
+            Choosing the Right Cloud Model <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What factor is key when choosing a cloud model?</p>
+            <form>
+              <input type="radio" id="q1a1" name="choose_q1" />
+              <label for="q1a1">Business requirements</label><br />
+              <input type="radio" id="q1a2" name="choose_q1" />
+              <label for="q1a2">Hardware availability</label><br />
+              <input type="radio" id="q1a3" name="choose_q1" />
+              <label for="q1a3">Local storage</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which model is best for minimal management?</p>
+            <form>
+              <input type="radio" id="q2a1" name="choose_q2" />
+              <label for="q2a1">SaaS</label><br />
+              <input type="radio" id="q2a2" name="choose_q2" />
+              <label for="q2a2">PaaS</label><br />
+              <input type="radio" id="q2a3" name="choose_q2" />
+              <label for="q2a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which model is best for infrastructure control?</p>
+            <form>
+              <input type="radio" id="q3a1" name="choose_q3" />
+              <label for="q3a1">IaaS</label><br />
+              <input type="radio" id="q3a2" name="choose_q3" />
+              <label for="q3a2">PaaS</label><br />
+              <input type="radio" id="q3a3" name="choose_q3" />
+              <label for="q3a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which model is best for rapid development?</p>
+            <form>
+              <input type="radio" id="q4a1" name="choose_q4" />
+              <label for="q4a1">PaaS</label><br />
+              <input type="radio" id="q4a2" name="choose_q4" />
+              <label for="q4a2">SaaS</label><br />
+              <input type="radio" id="q4a3" name="choose_q4" />
+              <label for="q4a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What should be considered for cost in cloud models?</p>
+            <form>
+              <input type="radio" id="q5a1" name="choose_q5" />
+              <label for="q5a1">Pay-as-you-go pricing</label><br />
+              <input type="radio" id="q5a2" name="choose_q5" />
+              <label for="q5a2">Fixed hardware costs</label><br />
+              <input type="radio" id="q5a3" name="choose_q5" />
+              <label for="q5a3">Local maintenance</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which model is best for non-technical users?</p>
+            <form>
+              <input type="radio" id="q6a1" name="choose_q6" />
+              <label for="q6a1">SaaS</label><br />
+              <input type="radio" id="q6a2" name="choose_q6" />
+              <label for="q6a2">PaaS</label><br />
+              <input type="radio" id="q6a3" name="choose_q6" />
+              <label for="q6a3">IaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a key factor for scalability?</p>
+            <form>
+              <input type="radio" id="q7a1" name="choose_q7" />
+              <label for="q7a1">Elastic resources</label><br />
+              <input type="radio" id="q7a2" name="choose_q7" />
+              <label for="q7a2">Fixed capacity</label><br />
+              <input type="radio" id="q7a3" name="choose_q7" />
+              <label for="q7a3">Manual upgrades</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which model is best for legacy system migration?</p>
+            <form>
+              <input type="radio" id="q8a1" name="choose_q8" />
+              <label for="q8a1">IaaS</label><br />
+              <input type="radio" id="q8a2" name="choose_q8" />
+              <label for="q8a2">PaaS</label><br />
+              <input type="radio" id="q8a3" name="choose_q8" />
+              <label for="q8a3">SaaS</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What should be evaluated for security in cloud models?</p>
+            <form>
+              <input type="radio" id="q9a1" name="choose_q9" />
+              <label for="q9a1">Shared responsibility model</label><br />
+              <input type="radio" id="q9a2" name="choose_q9" />
+              <label for="q9a2">Local firewalls</label><br />
+              <input type="radio" id="q9a3" name="choose_q9" />
+              <label for="q9a3">Physical access</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which model is best for a startup with limited resources?</p>
+            <form>
+              <input type="radio" id="q10a1" name="choose_q10" />
+              <label for="q10a1">PaaS</label><br />
+              <input type="radio" id="q10a2" name="choose_q10" />
+              <label for="q10a2">SaaS</label><br />
+              <input type="radio" id="q10a3" name="choose_q10" />
+              <label for="q10a3">IaaS</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/IaaS_PaaS_SaaS.js"></script>
+  </body>
+</html>

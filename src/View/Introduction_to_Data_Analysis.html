@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/learn_style.css" rel="stylesheet" />
+         <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  </head>
+  </head>
+  <body>
+   <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a class="nav-link" href="../View/index.html">Home</a>
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Data Analysis</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source
+              src="../../image/Data_Analysis_Intro.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Data Analysis
+              </li>
+          
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 16%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <a href="../View/Data_Collection.html">
+              <button class="next-button" onclick="nextLesson()">Next</button>
+            </a>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+            <div class="wrapper">
+          <input type="checkbox" id="intro-data" />
+          <label for="intro-data" class="toggle">
+            Introduction to Data Analysis <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary goal of data analysis?</p>
+            <form>
+              <input type="radio" id="q1a1" name="data_q1" />
+              <label for="q1a1">To collect as much data as possible</label
+              ><br />
+              <input type="radio" id="q1a2" name="data_q1" />
+              <label for="q1a2">To extract meaningful insights from data</label
+              ><br />
+              <input type="radio" id="q1a3" name="data_q1" />
+              <label for="q1a3">To create complex algorithms</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is NOT a step in the data analysis process?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="data_q2" />
+              <label for="q2a1">Data cleaning</label><br />
+              <input type="radio" id="q2a2" name="data_q2" />
+              <label for="q2a2">Data visualization</label><br />
+              <input type="radio" id="q2a3" name="data_q2" />
+              <label for="q2a3">Data fabrication</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the purpose of exploratory data analysis (EDA)?</p>
+            <form>
+              <input type="radio" id="q3a1" name="data_q3" />
+              <label for="q3a1"
+                >To summarize the main characteristics of data</label
+              ><br />
+              <input type="radio" id="q3a2" name="data_q3" />
+              <label for="q3a2">To build predictive models</label><br />
+              <input type="radio" id="q3a3" name="data_q3" />
+              <label for="q3a3">To collect new data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which tool is commonly used for data analysis?</p>
+            <form>
+              <input type="radio" id="q4a1" name="data_q4" />
+              <label for="q4a1">Python</label><br />
+              <input type="radio" id="q4a2" name="data_q4" />
+              <label for="q4a2">Photoshop</label><br />
+              <input type="radio" id="q4a3" name="data_q4" />
+              <label for="q4a3">Microsoft Word</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the purpose of data cleaning?</p>
+            <form>
+              <input type="radio" id="q5a1" name="data_q5" />
+              <label for="q5a1">To make data more visually appealing</label
+              ><br />
+              <input type="radio" id="q5a2" name="data_q5" />
+              <label for="q5a2">To remove or correct inaccurate data</label
+              ><br />
+              <input type="radio" id="q5a3" name="data_q5" />
+              <label for="q5a3">To reduce the size of data</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which of these is a common data analysis library in Python?</p>
+            <form>
+              <input type="radio" id="q6a1" name="data_q6" />
+              <label for="q6a1">Pandas</label><br />
+              <input type="radio" id="q6a2" name="data_q6" />
+              <label for="q6a2">Django</label><br />
+              <input type="radio" id="q6a3" name="data_q6" />
+              <label for="q6a3">Flask</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the purpose of data visualization?</p>
+            <form>
+              <input type="radio" id="q7a1" name="data_q7" />
+              <label for="q7a1">To make data analysis more difficult</label
+              ><br />
+              <input type="radio" id="q7a2" name="data_q7" />
+              <label for="q7a2"
+                >To communicate information clearly through graphical
+                representation</label
+              ><br />
+              <input type="radio" id="q7a3" name="data_q7" />
+              <label for="q7a3">To store data more efficiently</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which of these is NOT a type of data analysis?</p>
+            <form>
+              <input type="radio" id="q8a1" name="data_q8" />
+              <label for="q8a1">Descriptive analysis</label><br />
+              <input type="radio" id="q8a2" name="data_q8" />
+              <label for="q8a2">Predictive analysis</label><br />
+              <input type="radio" id="q8a3" name="data_q8" />
+              <label for="q8a3">Imaginary analysis</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does SQL stand for in data analysis?</p>
+            <form>
+              <input type="radio" id="q9a1" name="data_q9" />
+              <label for="q9a1">Structured Query Language</label><br />
+              <input type="radio" id="q9a2" name="data_q9" />
+              <label for="q9a2">Simple Question Language</label><br />
+              <input type="radio" id="q9a3" name="data_q9" />
+              <label for="q9a3">Statistical Quality Level</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the first step in any data analysis project?</p>
+            <form>
+              <input type="radio" id="q10a1" name="data_q10" />
+              <label for="q10a1">Defining the problem or question</label><br />
+              <input type="radio" id="q10a2" name="data_q10" />
+              <label for="q10a2">Collecting all available data</label><br />
+              <input type="radio" id="q10a3" name="data_q10" />
+              <label for="q10a3">Creating visualizations</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+      </section>
+    </div>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  </body>
+</html>

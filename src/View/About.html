@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f9fafb;
+        color: #1e293b;
+        line-height: 1.8;
+        overflow-x: hidden;
+        font-size: clamp(16px, 2.5vw, 18px); /* Responsive base font size */
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateX(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+          box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+        }
+        50% {
+          transform: scale(1.02);
+          box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+        }
+      }
+
+      @keyframes imageScale {
+        from {
+          transform: scale(1);
+        }
+        to {
+          transform: scale(1.05);
+        }
+      }
+      .navbar {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        padding: clamp(1rem, 2vw, 1.2rem) 3rem !important;
+        background: #ffffff !important;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      }
+
+      .container-fluid {
+        padding: 0 !important;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .navbar-brand {
+        font-size: clamp(1.5rem, 3vw, 1.7rem) !important;
+        font-weight: 700 !important;
+        color: #10b981 !important;
+        animation: fadeIn 1s ease-out;
+      }
+
+      .navbar-toggler {
+        border: none !important;
+        padding: 0.5rem !important;
+        margin-left: 0.5rem;
+      }
+
+      .navbar-collapse {
+        flex-grow: 0 !important;
+      }
+
+      .navbar-nav {
+        display: flex !important;
+        gap: clamp(1rem, 2vw, 1.5rem) !important;
+        align-items: center;
+      }
+
+      .navbar-nav .nav-link {
+        text-decoration: none !important;
+        color: #1e293b !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+        transition: color 0.3s ease;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #10b981 !important;
+      }
+
+      .navbar-nav .login-btn {
+        background: #10b981 !important;
+        color: #ffffff !important;
+        padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+        border-radius: 0.4rem !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+        text-decoration: none !important;
+        transition: background 0.3s ease;
+      }
+
+      .navbar-nav .login-btn:hover {
+        background: #059669 !important;
+      }
+
+      /* Hero Section and other styles remain unchanged */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: clamp(2rem, 5vw, 4rem) 3rem;
+        background: linear-gradient(135deg, #ecfdf5 0%, #e0e7ff 100%);
+      }
+
+      /* [Rest of your existing styles for hero, features, popular-courses, about, contact, footer remain unchanged] */
+
+      /* Responsive Design */
+      @media (min-width: 1200px) {
+        .hero-content {
+          max-width: 40%;
+        }
+        .hero-image img {
+          max-width: 600px;
+        }
+        .course-grid {
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .features {
+          gap: 2rem;
+        }
+        .feature {
+          max-width: 350px;
+        }
+      }
+
+      @media (max-width: 991px) {
+        .navbar {
+          padding: clamp(0.8rem, 2vw, 1rem) 2rem !important;
+        }
+
+        .container-fluid {
+          flex-wrap: nowrap !important;
+          align-items: center;
+        }
+
+        .navbar-brand {
+          flex-grow: 0;
+        }
+
+        .navbar-toggler {
+          margin-left: 0.5rem;
+        }
+
+        .navbar-collapse {
+          background: #ffffff;
+          padding: 0.5rem 1rem;
+          border-radius: 0.5rem;
+          position: absolute;
+          top: 100%;
+          right: 2rem; /* Aligns menu under toggle button */
+          left: auto;
+          width: auto; /* Compact menu width */
+          max-width: 200px; /* Limits menu width for better alignment */
+          z-index: 1000;
+        }
+
+        .navbar-nav {
+          flex-direction: column !important;
+          gap: 0.6rem !important;
+          align-items: flex-start !important;
+          padding: 0.5rem 0;
+        }
+
+        .navbar-nav .nav-link {
+          font-size: clamp(0.95rem, 1.8vw, 1rem) !important;
+          padding: 0.4rem 0 !important;
+        }
+
+        .navbar-nav .login-btn {
+          width: fit-content;
+          padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+          font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+        }
+
+        .hero {
+          flex-direction: column;
+          text-align: center;
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+
+        /* [Rest of your existing media query styles remain unchanged] */
+      }
+
+      @media (max-width: 480px) {
+        .navbar-brand {
+          font-size: clamp(1.3rem, 3vw, 1.5rem) !important;
+        }
+
+        .navbar-toggler {
+          padding: 0.4rem !important;
+        }
+
+        .navbar-collapse {
+          right: 1rem; /* Adjust for smaller screens */
+          max-width: 160px; /* Smaller menu width */
+        }
+
+        .navbar-nav .nav-link {
+          font-size: clamp(0.85rem, 1.6vw, 0.9rem) !important;
+        }
+
+        .navbar-nav .login-btn {
+          padding: clamp(0.15rem, 0.4vw, 0.25rem) clamp(0.4rem, 0.8vw, 0.6rem) !important;
+          font-size: clamp(0.7rem, 1vw, 0.75rem) !important;
+        }
+
+        /* [Rest of your existing media query styles remain unchanged] */
+      }
+
+      .navbar-nav .nav-link {
+        text-decoration: none !important;
+        color: #1e293b !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+        transition: color 0.3s ease, transform 0.3s ease;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #10b981 !important;
+        transform: scale(1.1);
+      }
+
+      .navbar-nav .signup-btn {
+        background: #10b981 !important;
+        text-decoration: none !important;
+        color: #ffffff !important;
+        padding: clamp(0.3rem, 1vw, 0.1rem) clamp(1rem, 2vw, 1.3rem) !important;
+        border-radius: 0.5rem !important;
+        font-weight: 600 !important;
+        transition: background 0.3s ease, transform 0.3s ease;
+        animation: pulse 2s infinite ease-in-out;
+      }
+
+      .navbar-nav .signup-btn:hover {
+        background: #059669 !important;
+        transform: scale(1.05);
+        animation: none;
+      }
+
+      /* Hero Section */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 3vw, 3rem);
+        background: linear-gradient(135deg, #ecfdf5 0%, #e0e7ff 100%);
+        flex-wrap: wrap; /* Allows stacking on smaller screens */
+        gap: clamp(1rem, 2vw, 2rem);
+      }
+
+      .hero-content {
+        flex: 1;
+        max-width: 50%;
+        animation: fadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+      }
+
+      .hero-content h1 {
+        font-size: clamp(2rem, 4vw, 2.8rem);
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 1.2rem;
+      }
+
+      .hero-content p {
+        font-size: clamp(1rem, 2vw, 1.1rem);
+        color: #475569;
+        margin-bottom: 1.8rem;
+      }
+
+      .contact-btn {
+        background: #1e3a8a;
+        color: #ffffff;
+        padding: clamp(0.6rem, 1.5vw, 0.7rem) clamp(1.5rem, 2vw, 1.8rem);
+        text-decoration: none;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        transition: background 0.3s ease, transform 0.3s ease;
+        animation: pulse 2s infinite ease-in-out;
+      }
+
+      .contact-btn:hover {
+        background: #1e40af;
+        transform: scale(1.05);
+        animation: none;
+      }
+
+      .hero-image img {
+        flex: 1;
+        max-width: 100%;
+        width: clamp(300px, 45vw, 500px);
+        height: auto;
+        border-radius: 1rem;
+        animation: fadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+      }
+
+      /* About Section */
+      .about {
+        padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 3vw, 3rem);
+        background: #ffffff;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .about h2 {
+        font-size: clamp(1.6rem, 3vw, 1.8rem);
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 1rem;
+        text-align: center;
+      }
+
+      .about-content {
+        max-width: clamp(600px, 80vw, 800px);
+        margin: 0 auto;
+      }
+
+      .about-content p {
+        color: #475569;
+        font-size: clamp(0.9rem, 1.5vw, 1rem);
+        margin-bottom: 1.5rem;
+      }
+
+      .mission-vision {
+        display: flex;
+        justify-content: space-between;
+        gap: clamp(1rem, 2vw, 2rem);
+        margin-top: 2rem;
+        flex-wrap: wrap; /* Ensures mission/vision stack on smaller screens */
+      }
+
+      .mission,
+      .vision {
+        flex: 1;
+        padding: clamp(1rem, 2vw, 1.5rem);
+        background: #f9fafb;
+        border-radius: 0.75rem;
+        border: 1px solid #e5e7eb;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        animation: slideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+        min-width: clamp(250px, 40vw, 300px); /* Prevents overly narrow boxes */
+      }
+
+      .mission {
+        animation-delay: 0.2s;
+      }
+
+      .vision {
+        animation-delay: 0.4s;
+      }
+
+      .mission:hover,
+      .vision:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+      }
+
+      .mission h3,
+      .vision h3 {
+        font-size: clamp(1.2rem, 2vw, 1.4rem);
+        font-weight: 600;
+        color: #1e293b;
+        margin-bottom: 0.7rem;
+      }
+
+      .mission p,
+      .vision p {
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem);
+        color: #475569;
+      }
+
+      /* Footer */
+      .footer {
+        padding: clamp(1.5rem, 3vw, 2rem) clamp(1.5rem, 3vw, 3rem);
+        background: #1e3a8a;
+        color: #ffffff;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: clamp(0.8rem, 1.5vw, 0.85rem);
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .footer-links a {
+        margin-left: clamp(0.8rem, 1.5vw, 1.2rem);
+        color: #dbeafe;
+        text-decoration: none;
+        transition: color 0.3s ease, transform 0.3s ease;
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+        transform: scale(1.1);
+      }
+
+      /* Responsive Design */
+      /* Large screens */
+      @media (min-width: 1200px) {
+        .hero-content {
+          max-width: 45%; /* Narrower for wide screens */
+        }
+
+        .hero-image img {
+          max-width: 600px; /* Larger image for wide screens */
+        }
+
+        .about-content {
+          max-width: 1000px; /* Wider content area */
+        }
+
+        .mission-vision {
+          gap: 3rem; /* More spacing for larger screens */
+        }
+
+        .mission,
+        .vision {
+          min-width: 350px; /* Slightly larger boxes */
+        }
+      }
+
+      /* Medium screens (tablets) */
+      @media (max-width: 1024px) {
+        .hero-content {
+          max-width: 60%; /* Slightly wider for tablets */
+        }
+
+        .hero-image img {
+          max-width: 450px; /* Smaller image for tablets */
+        }
+
+        .mission-vision {
+          gap: 1.5rem;
+        }
+      }
+
+      /* Small screens (mobile) */
+      @media (max-width: 768px) {
+        .navbar {
+          padding: clamp(0.8rem, 2vw, 1rem) 2rem;
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        .nav-links {
+          gap: 1rem;
+          justify-content: center;
+        }
+
+        .hero {
+          flex-direction: column;
+          text-align: center;
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+
+        .hero-content {
+          max-width: 100%;
+          margin-bottom: 2rem;
+        }
+
+        .hero-content h1 {
+          font-size: clamp(1.8rem, 4vw, 2.2rem);
+        }
+
+        .hero-image img {
+          width: 100%;
+          max-width: 400px;
+        }
+
+        .about {
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+
+        .mission-vision {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        .mission,
+        .vision {
+          max-width: 100%;
+        }
+
+        .footer {
+          padding: clamp(1.5rem, 3vw, 2rem) 2rem;
+        }
+      }
+
+      /* Extra small screens */
+      @media (max-width: 480px) {
+        .logo {
+          font-size: clamp(1.3rem, 3vw, 1.5rem);
+        }
+
+        .nav-links a {
+          font-size: clamp(0.85rem, 2vw, 0.9rem);
+        }
+
+        .signup-btn {
+          padding: clamp(0.3rem, 1vw, 0.4rem) clamp(0.8rem, 2vw, 1rem);
+        }
+
+        .hero-content h1 {
+          font-size: clamp(1.6rem, 4vw, 1.8rem);
+        }
+
+        .hero-content p {
+          font-size: clamp(0.9rem, 2vw, 1rem);
+        }
+
+        .contact-btn {
+          padding: clamp(0.5rem, 1.5vw, 0.6rem) clamp(1.2rem, 2vw, 1.5rem);
+        }
+
+        .mission,
+        .vision {
+          min-width: 100%; /* Full width on small screens */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+            <a class="signup-btn" href="../View/login.html">Log in</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>About Online Education</h1>
+        <p>
+          Discover our story, mission, and vision. We're here to empower
+          learners worldwide with accessible, high-quality education.
+        </p>
+        <a href="Contact.html" class="contact-btn">Get in Touch</a>
+      </div>
+      <div class="hero-image">
+        <img src="../../image/About.svg" alt="About Illustration" />
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>Our Story</h2>
+      <div class="about-content">
+        <p>
+          Founded in 2020, Online Education was born out of a passion for making
+          learning accessible to everyone, everywhere. Our team of educators,
+          technologists, and innovators came together to create a platform that
+          breaks down barriers to education, offering flexible, expert-led
+          courses that empower individuals to achieve their personal and
+          professional goals.
+        </p>
+        <p>
+          We believe that education is the key to unlocking potential. Whether
+          you're looking to upskill, explore a new field, or earn a
+          certification, our diverse range of courses is designed to fit your
+          schedule and learning style. From technology to design, our platform
+          connects you with industry experts who bring real-world experience to
+          every lesson.
+        </p>
+        <div class="mission-vision">
+          <div class="mission">
+            <h3>Our Mission</h3>
+            <p>
+              To provide high-quality, accessible education that empowers
+              learners to achieve their dreams and transform their lives.
+            </p>
+          </div>
+          <div class="vision">
+            <h3>Our Vision</h3>
+            <p>
+              To create a global learning community where knowledge is shared
+              freely, and opportunities are limitless.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-bottom">
+        <p>© 2025 Online Education, All rights reserved.</p>
+        <nav class="footer-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Contact Us</a>
+          <a href="#">FAQ</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

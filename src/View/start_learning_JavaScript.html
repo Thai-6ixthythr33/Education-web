@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+ <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+ <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to JavaScript</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to JavaScript
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: JavaScript Where to?</li>
+              <li onclick="changeLesson(2)">Lesson 3: JavaScript Output</li>
+              <li onclick="changeLesson(3)">Lesson 4: JavaScript Statements</li>
+              <li onclick="changeLesson(4)">Lesson 5: JavaScript Syntax</li>
+              <li onclick="changeLesson(5)">Lesson : JavaScript Comments</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-js" />
+          <label for="intro-js" class="toggle">
+            Introduction to JavaScript
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              What is the correct syntax for referring to an external script
+              called "script.js"?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="js_q1" />
+              <label for="q1a1">&lt;script href="script.js"&gt;</label><br />
+              <input type="radio" id="q1a2" name="js_q1" />
+              <label for="q1a2">&lt;script src="script.js"&gt;</label><br />
+              <input type="radio" id="q1a3" name="js_q1" />
+              <label for="q1a3">&lt;script ref="script.js"&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>How do you write "Hello World" in an alert box?</p>
+            <form>
+              <input type="radio" id="q2a1" name="js_q2" />
+              <label for="q2a1">alertBox("Hello World");</label><br />
+              <input type="radio" id="q2a2" name="js_q2" />
+              <label for="q2a2">msgBox("Hello World");</label><br />
+              <input type="radio" id="q2a3" name="js_q2" />
+              <label for="q2a3">alert("Hello World");</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which operator is used to assign a value to a variable?</p>
+            <form>
+              <input type="radio" id="q3a1" name="js_q3" />
+              <label for="q3a1">-</label><br />
+              <input type="radio" id="q3a2" name="js_q3" />
+              <label for="q3a2">*</label><br />
+              <input type="radio" id="q3a3" name="js_q3" />
+              <label for="q3a3">=</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the correct way to create a function in JavaScript?</p>
+            <form>
+              <input type="radio" id="q4a1" name="js_q4" />
+              <label for="q4a1">function myFunction()</label><br />
+              <input type="radio" id="q4a2" name="js_q4" />
+              <label for="q4a2">create function myFunction()</label><br />
+              <input type="radio" id="q4a3" name="js_q4" />
+              <label for="q4a3">function:myFunction()</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>How do you call a function named "myFunction"?</p>
+            <form>
+              <input type="radio" id="q5a1" name="js_q5" />
+              <label for="q5a1">call myFunction()</label><br />
+              <input type="radio" id="q5a2" name="js_q5" />
+              <label for="q5a2">myFunction()</label><br />
+              <input type="radio" id="q5a3" name="js_q5" />
+              <label for="q5a3">call function myFunction</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>How do you create a variable in JavaScript?</p>
+            <form>
+              <input type="radio" id="q6a1" name="js_q6" />
+              <label for="q6a1">var myVar;</label><br />
+              <input type="radio" id="q6a2" name="js_q6" />
+              <label for="q6a2">int myVar;</label><br />
+              <input type="radio" id="q6a3" name="js_q6" />
+              <label for="q6a3">let = myVar;</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which event occurs when the user clicks on an HTML element?</p>
+            <form>
+              <input type="radio" id="q7a1" name="js_q7" />
+              <label for="q7a1">onmouseover</label><br />
+              <input type="radio" id="q7a2" name="js_q7" />
+              <label for="q7a2">onchange</label><br />
+              <input type="radio" id="q7a3" name="js_q7" />
+              <label for="q7a3">onclick</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does the "typeof" operator do in JavaScript?</p>
+            <form>
+              <input type="radio" id="q8a1" name="js_q8" />
+              <label for="q8a1">Changes variable type</label><br />
+              <input type="radio" id="q8a2" name="js_q8" />
+              <label for="q8a2">Returns the data type of a variable</label
+              ><br />
+              <input type="radio" id="q8a3" name="js_q8" />
+              <label for="q8a3">Declares a function</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which symbol is used for comments in JavaScript?</p>
+            <form>
+              <input type="radio" id="q9a1" name="js_q9" />
+              <label for="q9a1">#</label><br />
+              <input type="radio" id="q9a2" name="js_q9" />
+              <label for="q9a2">//</label><br />
+              <input type="radio" id="q9a3" name="js_q9" />
+              <label for="q9a3">&lt;!-- --&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which of the following is a correct if statement in JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="js_q10" />
+              <label for="q10a1">if i == 5 then</label><br />
+              <input type="radio" id="q10a2" name="js_q10" />
+              <label for="q10a2">if i = 5</label><br />
+              <input type="radio" id="q10a3" name="js_q10" />
+              <label for="q10a3">if (i == 5)</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+        <div class="wrapper">
+          <input type="checkbox" id="where-to-js" />
+          <label for="where-to-js" class="toggle">
+            JavaScript Where To?
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Questions -->
+          <div class="content">
+            <p>
+              Where is the correct place to insert a JavaScript script in an
+              HTML document?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="js_q1" />
+              <label for="q1a1">In the &lt;head&gt; section only</label><br />
+              <input type="radio" id="q1a2" name="js_q1" />
+              <label for="q1a2">In the &lt;body&gt; section only</label><br />
+              <input type="radio" id="q1a3" name="js_q1" />
+              <label for="q1a3"
+                >Both the &lt;head&gt; and &lt;body&gt; sections are
+                correct</label
+              >
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              What is the advantage of placing JavaScript at the bottom of the
+              HTML body?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="js_q2" />
+              <label for="q2a1">It loads the script faster</label><br />
+              <input type="radio" id="q2a2" name="js_q2" />
+              <label for="q2a2"
+                >It ensures the HTML is loaded before the script runs</label
+              ><br />
+              <input type="radio" id="q2a3" name="js_q2" />
+              <label for="q2a3">It prevents script errors</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>How can you link an external JavaScript file to an HTML page?</p>
+            <form>
+              <input type="radio" id="q3a1" name="js_q3" />
+              <label for="q3a1">&lt;script link="script.js"&gt;</label><br />
+              <input type="radio" id="q3a2" name="js_q3" />
+              <label for="q3a2">&lt;script href="script.js"&gt;</label><br />
+              <input type="radio" id="q3a3" name="js_q3" />
+              <label for="q3a3">&lt;script src="script.js"&gt;</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              Does an external JavaScript file need the &lt;script&gt; tag
+              inside it?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="js_q4" />
+              <label for="q4a1">Yes</label><br />
+              <input type="radio" id="q4a2" name="js_q4" />
+              <label for="q4a2">No</label><br />
+              <input type="radio" id="q4a3" name="js_q4" />
+              <label for="q4a3">Only if placed in the &lt;head&gt;</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>What happens if the JavaScript file path is incorrect?</p>
+            <form>
+              <input type="radio" id="q5a1" name="js_q5" />
+              <label for="q5a1">The script runs anyway</label><br />
+              <input type="radio" id="q5a2" name="js_q5" />
+              <label for="q5a2">The page displays an error message</label><br />
+              <input type="radio" id="q5a3" name="js_q5" />
+              <label for="q5a3">The script does not run</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              Which tag is used to embed JavaScript code directly into an HTML
+              page?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="js_q6" />
+              <label for="q6a1">&lt;javascript&gt;</label><br />
+              <input type="radio" id="q6a2" name="js_q6" />
+              <label for="q6a2">&lt;script&gt;</label><br />
+              <input type="radio" id="q6a3" name="js_q6" />
+              <label for="q6a3">&lt;js&gt;</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              Is it possible to have multiple &lt;script&gt; tags in a single
+              HTML file?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="js_q7" />
+              <label for="q7a1">Yes</label><br />
+              <input type="radio" id="q7a2" name="js_q7" />
+              <label for="q7a2">No</label><br />
+              <input type="radio" id="q7a3" name="js_q7" />
+              <label for="q7a3">Only in the &lt;head&gt;</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>What file extension is typically used for JavaScript files?</p>
+            <form>
+              <input type="radio" id="q8a1" name="js_q8" />
+              <label for="q8a1">.java</label><br />
+              <input type="radio" id="q8a2" name="js_q8" />
+              <label for="q8a2">.js</label><br />
+              <input type="radio" id="q8a3" name="js_q8" />
+              <label for="q8a3">.javascript</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              What is a common use of placing scripts in the &lt;head&gt;
+              section?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="js_q9" />
+              <label for="q9a1"
+                >For scripts that must run before page content is
+                rendered</label
+              ><br />
+              <input type="radio" id="q9a2" name="js_q9" />
+              <label for="q9a2">To improve layout</label><br />
+              <input type="radio" id="q9a3" name="js_q9" />
+              <label for="q9a3">To speed up video loading</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              Can JavaScript be used in both the &lt;head&gt; and &lt;body&gt;
+              sections?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="js_q10" />
+              <label for="q10a1">Yes</label><br />
+              <input type="radio" id="q10a2" name="js_q10" />
+              <label for="q10a2">No</label><br />
+              <input type="radio" id="q10a3" name="js_q10" />
+              <label for="q10a3">Only in body</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+        <div class="wrapper">
+          <input type="checkbox" id="js-output" />
+          <label for="js-output" class="toggle">
+            JavaScript Output
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Questions -->
+          <div class="content">
+            <p>
+              Which method writes a message directly into the HTML document?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="js_q1" />
+              <label for="q1a1">console.log()</label><br />
+              <input type="radio" id="q1a2" name="js_q1" />
+              <label for="q1a2">document.write()</label><br />
+              <input type="radio" id="q1a3" name="js_q1" />
+              <label for="q1a3">alert()</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>What does console.log() do?</p>
+            <form>
+              <input type="radio" id="q2a1" name="js_q2" />
+              <label for="q2a1">Displays a message box to the user</label><br />
+              <input type="radio" id="q2a2" name="js_q2" />
+              <label for="q2a2">Writes output to the browser console</label
+              ><br />
+              <input type="radio" id="q2a3" name="js_q2" />
+              <label for="q2a3">Adds content to the page</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>Which method is commonly used to show an alert popup?</p>
+            <form>
+              <input type="radio" id="q3a1" name="js_q3" />
+              <label for="q3a1">alert()</label><br />
+              <input type="radio" id="q3a2" name="js_q3" />
+              <label for="q3a2">prompt()</label><br />
+              <input type="radio" id="q3a3" name="js_q3" />
+              <label for="q3a3">confirm()</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              What happens if you use document.write() after the page is loaded?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="js_q4" />
+              <label for="q4a1">It appends to the page</label><br />
+              <input type="radio" id="q4a2" name="js_q4" />
+              <label for="q4a2">It replaces the entire document</label><br />
+              <input type="radio" id="q4a3" name="js_q4" />
+              <label for="q4a3">It does nothing</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>Which is best for debugging JavaScript code?</p>
+            <form>
+              <input type="radio" id="q5a1" name="js_q5" />
+              <label for="q5a1">document.write()</label><br />
+              <input type="radio" id="q5a2" name="js_q5" />
+              <label for="q5a2">alert()</label><br />
+              <input type="radio" id="q5a3" name="js_q5" />
+              <label for="q5a3">console.log()</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>How can you display dynamic content in an HTML element?</p>
+            <form>
+              <input type="radio" id="q6a1" name="js_q6" />
+              <label for="q6a1">element.innerHTML = "text"</label><br />
+              <input type="radio" id="q6a2" name="js_q6" />
+              <label for="q6a2">alert("text")</label><br />
+              <input type="radio" id="q6a3" name="js_q6" />
+              <label for="q6a3">print("text")</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>
+              What output will this line generate? console.log("Hello World")
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="js_q7" />
+              <label for="q7a1">A pop-up window</label><br />
+              <input type="radio" id="q7a2" name="js_q7" />
+              <label for="q7a2">Text on the webpage</label><br />
+              <input type="radio" id="q7a3" name="js_q7" />
+              <label for="q7a3">Text in the browser console</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>What is the purpose of alert() in JavaScript?</p>
+            <form>
+              <input type="radio" id="q8a1" name="js_q8" />
+              <label for="q8a1">To open a console window</label><br />
+              <input type="radio" id="q8a2" name="js_q8" />
+              <label for="q8a2">To write to the document</label><br />
+              <input type="radio" id="q8a3" name="js_q8" />
+              <label for="q8a3">To display a message box</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>Which of the following is not a JavaScript output method?</p>
+            <form>
+              <input type="radio" id="q9a1" name="js_q9" />
+              <label for="q9a1">alert()</label><br />
+              <input type="radio" id="q9a2" name="js_q9" />
+              <label for="q9a2">console.write()</label><br />
+              <input type="radio" id="q9a3" name="js_q9" />
+              <label for="q9a3">document.write()</label>
+            </form>
+          </div>
+
+          <div class="content">
+            <p>Which output method is safest for production web apps?</p>
+            <form>
+              <input type="radio" id="q10a1" name="js_q10" />
+              <label for="q10a1">alert()</label><br />
+              <input type="radio" id="q10a2" name="js_q10" />
+              <label for="q10a2">console.log()</label><br />
+              <input type="radio" id="q10a3" name="js_q10" />
+              <label for="q10a3">document.write()</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="js-statements" />
+          <label for="js-statements" class="toggle">
+            JavaScript Statements
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which of the following is a correct JavaScript statement?</p>
+            <form>
+              <input type="radio" id="q1a1" name="js_q1" />
+              <label for="q1a1">let x = 10;</label><br />
+              <input type="radio" id="q1a2" name="js_q1" />
+              <label for="q1a2">let 10 = x;</label><br />
+              <input type="radio" id="q1a3" name="js_q1" />
+              <label for="q1a3">x = 10</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which keyword is used to declare a variable in JavaScript?</p>
+            <form>
+              <input type="radio" id="q2a1" name="js_q2" />
+              <label for="q2a1">var</label><br />
+              <input type="radio" id="q2a2" name="js_q2" />
+              <label for="q2a2">let</label><br />
+              <input type="radio" id="q2a3" name="js_q2" />
+              <label for="q2a3">const</label><br />
+              <input type="radio" id="q2a4" name="js_q2" />
+              <label for="q2a4">All of the above</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              What is the result of the following JavaScript code:
+              <code>console.log(5 + 5);</code>
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="js_q3" />
+              <label for="q3a1">10</label><br />
+              <input type="radio" id="q3a2" name="js_q3" />
+              <label for="q3a2">55</label><br />
+              <input type="radio" id="q3a3" name="js_q3" />
+              <label for="q3a3">Error</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which of the following will declare a constant in JavaScript?</p>
+            <form>
+              <input type="radio" id="q4a1" name="js_q4" />
+              <label for="q4a1">const a = 5;</label><br />
+              <input type="radio" id="q4a2" name="js_q4" />
+              <label for="q4a2">let a = 5;</label><br />
+              <input type="radio" id="q4a3" name="js_q4" />
+              <label for="q4a3">var a = 5;</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which method is used to output content to the browser console?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="js_q5" />
+              <label for="q5a1">alert()</label><br />
+              <input type="radio" id="q5a2" name="js_q5" />
+              <label for="q5a2">log()</label><br />
+              <input type="radio" id="q5a3" name="js_q5" />
+              <label for="q5a3">console.log()</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              What does the following JavaScript code do:
+              <code>let x = 3;</code>
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="js_q6" />
+              <label for="q6a1">Assigns the value 3 to the variable x</label
+              ><br />
+              <input type="radio" id="q6a2" name="js_q6" />
+              <label for="q6a2">Creates a function named x</label><br />
+              <input type="radio" id="q6a3" name="js_q6" />
+              <label for="q6a3">Throws an error</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the correct way to write an array in JavaScript?</p>
+            <form>
+              <input type="radio" id="q7a1" name="js_q7" />
+              <label for="q7a1">[1, 2, 3]</label><br />
+              <input type="radio" id="q7a2" name="js_q7" />
+              <label for="q7a2">1, 2, 3</label><br />
+              <input type="radio" id="q7a3" name="js_q7" />
+              <label for="q7a3">{1, 2, 3}</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              What is the output of the following code:
+              <code>console.log(2 + '2');</code>
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="js_q8" />
+              <label for="q8a1">4</label><br />
+              <input type="radio" id="q8a2" name="js_q8" />
+              <label for="q8a2">22</label><br />
+              <input type="radio" id="q8a3" name="js_q8" />
+              <label for="q8a3">Error</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+        <div class="wrapper">
+          <input type="checkbox" id="js-syntax" />
+          <label for="js-syntax" class="toggle">
+            JavaScript Syntax
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which of the following is a correct JavaScript syntax to output
+              "Hello World"?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="js_q1" />
+              <label for="q1a1">console.log("Hello World");</label><br />
+              <input type="radio" id="q1a2" name="js_q1" />
+              <label for="q1a2">echo("Hello World");</label><br />
+              <input type="radio" id="q1a3" name="js_q1" />
+              <label for="q1a3">print("Hello World");</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the correct way to declare a function in JavaScript?</p>
+            <form>
+              <input type="radio" id="q2a1" name="js_q2" />
+              <label for="q2a1">function myFunction() {}</label><br />
+              <input type="radio" id="q2a2" name="js_q2" />
+              <label for="q2a2">function = myFunction() {}</label><br />
+              <input type="radio" id="q2a3" name="js_q2" />
+              <label for="q2a3">def myFunction() {}</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct way to write a conditional
+              statement in JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="js_q3" />
+              <label for="q3a1">if (x > 10) {}</label><br />
+              <input type="radio" id="q3a2" name="js_q3" />
+              <label for="q3a2">if x > 10 {}</label><br />
+              <input type="radio" id="q3a3" name="js_q3" />
+              <label for="q3a3">if x > 10 then {}</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>How do you create a single-line comment in JavaScript?</p>
+            <form>
+              <input type="radio" id="q4a1" name="js_q4" />
+              <label for="q4a1">// This is a comment</label><br />
+              <input type="radio" id="q4a2" name="js_q4" />
+              <label for="q4a2">/* This is a comment */</label><br />
+              <input type="radio" id="q4a3" name="js_q4" />
+              <label for="q4a3"># This is a comment</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct way to write a loop in
+              JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="js_q5" />
+              <label for="q5a1">for (let i = 0; i < 10; i++) {}</label><br />
+              <input type="radio" id="q5a2" name="js_q5" />
+              <label for="q5a2">loop (i = 0; i < 10; i++) {}</label><br />
+              <input type="radio" id="q5a3" name="js_q5" />
+              <label for="q5a3">for i = 0; i < 10; i++ {}</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following is used to define a block of code in
+              JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="js_q6" />
+              <label for="q6a1">Curly Braces { }</label><br />
+              <input type="radio" id="q6a2" name="js_q6" />
+              <label for="q6a2">Square Brackets [ ]</label><br />
+              <input type="radio" id="q6a3" name="js_q6" />
+              <label for="q6a3">Parentheses ( )</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              What is the output of this JavaScript code:
+              <code>console.log(10 + "5");</code>
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="js_q7" />
+              <label for="q7a1">105</label><br />
+              <input type="radio" id="q7a2" name="js_q7" />
+              <label for="q7a2">15</label><br />
+              <input type="radio" id="q7a3" name="js_q7" />
+              <label for="q7a3">Error</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+        <div class="wrapper">
+          <input type="checkbox" id="js-comments" />
+          <label for="js-comments" class="toggle">
+            JavaScript Comments
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct way to write a single-line
+              comment in JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="js_q1" />
+              <label for="q1a1">// This is a comment</label><br />
+              <input type="radio" id="q1a2" name="js_q1" />
+              <label for="q1a2">/* This is a comment */</label><br />
+              <input type="radio" id="q1a3" name="js_q1" />
+              <label for="q1a3"># This is a comment</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>How do you write a multi-line comment in JavaScript?</p>
+            <form>
+              <input type="radio" id="q2a1" name="js_q2" />
+              <label for="q2a1">/* This is a comment */</label><br />
+              <input type="radio" id="q2a2" name="js_q2" />
+              <label for="q2a2">// This is a comment</label><br />
+              <input type="radio" id="q2a3" name="js_q2" />
+              <label for="q2a3">## This is a comment</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the purpose of a comment in JavaScript?</p>
+            <form>
+              <input type="radio" id="q3a1" name="js_q3" />
+              <label for="q3a1">To add notes or explanations in the code</label
+              ><br />
+              <input type="radio" id="q3a2" name="js_q3" />
+              <label for="q3a2">To execute code</label><br />
+              <input type="radio" id="q3a3" name="js_q3" />
+              <label for="q3a3">To make the code run faster</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct syntax for a block comment
+              in JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="js_q4" />
+              <label for="q4a1">/* This is a block comment */</label><br />
+              <input type="radio" id="q4a2" name="js_q4" />
+              <label for="q4a2">// This is a block comment</label><br />
+              <input type="radio" id="q4a3" name="js_q4" />
+              <label for="q4a3">## This is a block comment</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is used to add a comment about the function
+              or method in JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="js_q5" />
+              <label for="q5a1">Documentation comment (/**/)</label><br />
+              <input type="radio" id="q5a2" name="js_q5" />
+              <label for="q5a2">// Comment</label><br />
+              <input type="radio" id="q5a3" name="js_q5" />
+              <label for="q5a3"># Comment</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              What will happen if we use a comment incorrectly (e.g., missing
+              closing tag)?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="js_q6" />
+              <label for="q6a1">It will cause an error in the code.</label
+              ><br />
+              <input type="radio" id="q6a2" name="js_q6" />
+              <label for="q6a2"
+                >The code will ignore the comment and run normally.</label
+              ><br />
+              <input type="radio" id="q6a3" name="js_q6" />
+              <label for="q6a3"
+                >The browser will show the comment in the console.</label
+              >
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+     <script src="../Javascript/start_learn_javascript.js"></script>
+  </body>
+  </body>
+</html>

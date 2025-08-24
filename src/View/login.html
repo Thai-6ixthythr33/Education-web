@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login/SignUp UI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Fira Code", monospace;
+        background: linear-gradient(-45deg, #1f1c2c, #928dab, #1f4037, #99f2c8);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        color: #f2f2f2;
+        overflow-x: hidden;
+      }
+
+      @keyframes gradientBG {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      .container {
+        background: rgba(30, 30, 50, 0.85);
+        border-radius: 16px;
+        box-shadow: 0 10px 40px rgba(0, 255, 200, 0.2);
+        width: 850px;
+        max-width: 95%;
+        min-height: 500px;
+        display: flex;
+        position: relative;
+        overflow: hidden;
+        backdrop-filter: blur(10px);
+        animation: fadeIn 1s ease;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: scale(0.95);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      .form-container {
+        position: absolute;
+        top: 0;
+        height: 100%;
+        transition: all 0.6s ease-in-out;
+        width: 50%;
+      }
+
+      .sign-in-container {
+        left: 0;
+        z-index: 2;
+        opacity: 1;
+      }
+
+      .sign-up-container {
+        left: 0;
+        z-index: 1;
+        opacity: 0;
+      }
+
+      .container.right-panel-active .sign-in-container {
+        transform: translateX(100%);
+        opacity: 0;
+        z-index: 1;
+      }
+
+      .container.right-panel-active .sign-up-container {
+        transform: translateX(100%);
+        opacity: 1;
+        z-index: 5;
+      }
+
+      form {
+        background: transparent;
+        display: flex;
+        flex-direction: column;
+        padding: 0 50px;
+        height: 100%;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+
+      input {
+        background-color: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        padding: 12px 15px;
+        margin: 10px 0;
+        width: 100%;
+        color: #ffffff;
+        transition: all 0.3s ease;
+      }
+
+      input:focus {
+        outline: none;
+        background-color: rgba(255, 255, 255, 0.12);
+        border-color: #00ffc3;
+      }
+
+      button {
+        border-radius: 30px;
+        border: none;
+        background-color: #00ffc3;
+        color: #000;
+        font-size: 14px;
+        font-weight: bold;
+        padding: 12px 40px;
+        margin-top: 15px;
+        transition: all 0.4s ease;
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+
+      button:hover {
+        background-color: #00dab0;
+        box-shadow: 0 0 15px #00ffc3;
+      }
+
+      .ghost {
+        background-color: transparent;
+        border: 2px solid #00ffc3;
+        color: #00ffc3;
+      }
+
+      .overlay-container {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 50%;
+        height: 100%;
+        overflow: hidden;
+        transition: all 0.6s ease-in-out;
+        z-index: 100;
+      }
+
+      .container.right-panel-active .overlay-container {
+        transform: translateX(-100%);
+      }
+
+      .overlay {
+        background: linear-gradient(135deg, #00ffc3, #005f47);
+        color: #1e1e2f;
+        position: relative;
+        left: -100%;
+        height: 100%;
+        width: 200%;
+        transform: translateX(0);
+        transition: all 0.6s ease-in-out;
+      }
+
+      .container.right-panel-active .overlay {
+        transform: translateX(50%);
+      }
+
+      .overlay-panel {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0 40px;
+        text-align: center;
+        top: 0;
+        height: 100%;
+        width: 50%;
+        transition: all 0.6s ease-in-out;
+      }
+
+      .overlay-left {
+        transform: translateX(-20%);
+      }
+
+      .container.right-panel-active .overlay-left {
+        transform: translateX(0);
+      }
+
+      .overlay-right {
+        right: 0;
+        transform: translateX(0);
+      }
+
+      .container.right-panel-active .overlay-right {
+        transform: translateX(20%);
+      }
+
+      h1 {
+        font-weight: 600;
+        margin-bottom: 10px;
+        font-size: 26px;
+        color: #00ffc3;
+      }
+
+      p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 20px 0 30px;
+        color: #e0e0e0;
+      }
+
+      a {
+        font-size: 12px;
+        color: #00ffc3;
+        text-decoration: none;
+        margin-top: 10px;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .container {
+          width: 100%;
+          min-height: auto;
+          height: auto;
+          flex-direction: column;
+          padding: 0;
+          border-radius: 0;
+          box-shadow: none;
+          max-width: 100%;
+        }
+
+        .form-container {
+          position: relative;
+          width: 100%;
+          height: auto;
+          min-height: 300px;
+          top: auto;
+          transform: none !important;
+          opacity: 1 !important;
+          background: rgba(30, 30, 50, 0.85);
+        }
+
+        .sign-in-container {
+          display: block;
+        }
+
+        .sign-up-container {
+          display: none;
+        }
+
+        .container.right-panel-active .sign-in-container {
+          display: none;
+        }
+
+        .container.right-panel-active .sign-up-container {
+          display: block;
+        }
+
+        .overlay-container {
+          position: relative;
+          width: 100%;
+          height: auto;
+          min-height: 150px;
+          left: 0;
+          top: auto;
+          transform: none !important;
+          background: linear-gradient(135deg, #00ffc3, #005f47);
+        }
+
+        .overlay {
+          width: 100%;
+          height: auto;
+          left: 0;
+          top: auto;
+          transform: none !important;
+          background: transparent;
+        }
+
+        .overlay-panel {
+          width: 100%;
+          height: auto;
+          position: relative;
+          transform: none !important;
+          padding: 20px;
+          background: transparent;
+        }
+
+        .overlay-left {
+          display: none;
+        }
+
+        .overlay-right {
+          display: block;
+        }
+
+        .container.right-panel-active .overlay-left {
+          display: block;
+        }
+
+        .container.right-panel-active .overlay-right {
+          display: none;
+        }
+
+        form {
+          padding: 20px 30px;
+          min-height: 300px;
+        }
+
+        h1 {
+          font-size: 22px;
+        }
+
+        p {
+          font-size: 12px;
+          margin: 15px 0;
+          color: #1e1e2f;
+        }
+
+        button {
+          padding: 10px 30px;
+          font-size: 12px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .form-container {
+          min-height: 250px;
+        }
+
+        form {
+          padding: 15px 20px;
+        }
+
+        input {
+          padding: 10px 12px;
+        }
+
+        h1 {
+          font-size: 20px;
+        }
+
+        p {
+          font-size: 11px;
+          margin: 10px 0;
+        }
+
+        button {
+          padding: 8px 25px;
+          font-size: 11px;
+        }
+
+        .overlay-container {
+          min-height: 120px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container" id="container">
+      <div class="form-container sign-up-container">
+        <form action="../View/index.html">
+          <h1>Create Account</h1>
+          <input type="email" placeholder="Email" />
+          <input type="password" placeholder="Password" />
+          <button>SIGN UP</button>
+        </form>
+      </div>
+
+      <div class="form-container sign-in-container">
+        <form action="../View/index.html">
+          <h1>Sign in to your Account</h1>
+          <input type="email" placeholder="Email" />
+          <input type="password" placeholder="Password" />
+          <a href="#">Forgot your password?</a>
+          <button>SIGN IN</button>
+        </form>
+      </div>
+
+      <div class="overlay-container">
+        <div class="overlay">
+          <div class="overlay-panel overlay-left">
+            <h1>Hello, Developer!</h1>
+            <p>
+              Already have an Account? <br />Enter your account and start your
+              journey with us
+            </p>
+            <button class="ghost" id="signIn">SIGN IN</button>
+          </div>
+          <div class="overlay-panel overlay-right">
+            <h1>Welcome Back!</h1>
+            <p>To keep coding with us, sign in with your personal info</p>
+            <button class="ghost" id="signUp">SIGN UP</button>
+            <p>No account? Please Sign up here</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const signUpBtn = document.getElementById("signUp");
+      const signInBtn = document.getElementById("signIn");
+      const container = document.getElementById("container");
+
+      const togglePanel = (addClass) => {
+        if (addClass) {
+          container.classList.add("right-panel-active");
+        } else {
+          container.classList.remove("right-panel-active");
+        }
+      };
+
+      signUpBtn.addEventListener("click", () => togglePanel(true));
+      signUpBtn.addEventListener("touchstart", (e) => {
+        e.preventDefault();
+        togglePanel(true);
+      });
+
+      signInBtn.addEventListener("click", () => togglePanel(false));
+      signInBtn.addEventListener("touchstart", (e) => {
+        e.preventDefault();
+        togglePanel(false);
+      });
+    </script>
+  </body>
+</html>

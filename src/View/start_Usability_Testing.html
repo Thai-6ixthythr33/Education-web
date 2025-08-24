@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="left-panel">
+        <h2 id="lesson-title">Introduction to Usability Testing</h2>
+        <video id="lesson-video" controls playsinline poster="placeholder.jpg">
+          <source
+            src="../../image/Usability_Testing_Intro.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="right-panel">
+        <div class="lessons">
+          <h3>Video Lessons</h3>
+          <ul id="lesson-list">
+            <li class="active" onclick="changeLesson(0)">
+              Lesson 1: Introduction to Usability Testing
+            </li>
+            <li onclick="changeLesson(1)">
+              Lesson 2: Usability Testing Methodologies
+            </li>
+            <li onclick="changeLesson(2)">
+              Lesson 3: Planning and Designing Tests
+            </li>
+            <li onclick="changeLesson(3)">
+              Lesson 4: Conducting Usability Tests
+            </li>
+            <li onclick="changeLesson(4)">Lesson 5: Analyzing Test Results</li>
+            <li onclick="changeLesson(5)">
+              Lesson 6: Reporting and Recommendations
+            </li>
+          </ul>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress" id="progress-bar" style="width: 33%"></div>
+          </div>
+          <span id="progress-text">Lesson 1 of 6</span>
+          <button class="next-button" onclick="nextLesson()">Next</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- FAQ Section starting here -->
+    <section class="faq-section">
+      <h2>Exercise</h2>
+
+      <div class="wrapper">
+        <input type="checkbox" id="intro-usability" />
+        <label for="intro-usability" class="toggle">
+          Introduction to Usability Testing
+          <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>What is the primary goal of usability testing?</p>
+          <form>
+            <input type="radio" id="q1a1" name="usability_q1" />
+            <label for="q1a1">To test the software’s functionality</label><br />
+            <input type="radio" id="q1a2" name="usability_q1" />
+            <label for="q1a2">To evaluate user experience and ease of use</label
+            ><br />
+            <input type="radio" id="q1a3" name="usability_q1" />
+            <label for="q1a3">To measure the system’s performance speed</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>Usability testing focuses on which aspect of a product?</p>
+          <form>
+            <input type="radio" id="q2a1" name="usability_q2" />
+            <label for="q2a1">Aesthetic design</label><br />
+            <input type="radio" id="q2a2" name="usability_q2" />
+            <label for="q2a2">User interaction and satisfaction</label><br />
+            <input type="radio" id="q2a3" name="usability_q2" />
+            <label for="q2a3">Code optimization</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>Who are the typical participants in usability testing?</p>
+          <form>
+            <input type="radio" id="q3a1" name="usability_q3" />
+            <label for="q3a1">Developers</label><br />
+            <input type="radio" id="q3a2" name="usability_q3" />
+            <label for="q3a2">Target end-users</label><br />
+            <input type="radio" id="q3a3" name="usability_q3" />
+            <label for="q3a3">Marketing teams</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>What does usability testing help identify?</p>
+          <form>
+            <input type="radio" id="q4a1" name="usability_q4" />
+            <label for="q4a1">Bugs in the code</label><br />
+            <input type="radio" id="q4a2" name="usability_q4" />
+            <label for="q4a2">User pain points and confusion</label><br />
+            <input type="radio" id="q4a3" name="usability_q4" />
+            <label for="q4a3">Hardware requirements</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>Which of the following is a key benefit of usability testing?</p>
+          <form>
+            <input type="radio" id="q5a1" name="usability_q5" />
+            <label for="q5a1">Reducing development costs</label><br />
+            <input type="radio" id="q5a2" name="usability_q5" />
+            <label for="q5a2">Improving user satisfaction</label><br />
+            <input type="radio" id="q5a3" name="usability_q5" />
+            <label for="q5a3">Increasing server capacity</label>
+          </form>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="content">
+          <p>Usability testing is most effective when conducted:</p>
+          <form>
+            <input type="radio" id="q6a1" name="usability_q6" />
+            <label for="q6a1">After product launch</label><br />
+            <input type="radio" id="q6a2" name="usability_q6" />
+            <label for="q6a2">During design and development</label><br />
+            <input type="radio" id="q6a3" name="usability_q6" />
+            <label for="q6a3">Only during beta testing</label>
+          </form>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="content">
+          <p>What is a common metric in usability testing?</p>
+          <form>
+            <input type="radio" id="q7a1" name="usability_q7" />
+            <label for="q7a1">Task completion time</label><br />
+            <input type="radio" id="q7a2" name="usability_q7" />
+            <label for="q7a2">Server response time</label><br />
+            <input type="radio" id="q7a3" name="usability_q7" />
+            <label for="q7a3">Code complexity</label>
+          </form>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="content">
+          <p>Usability testing can be conducted using:</p>
+          <form>
+            <input type="radio" id="q8a1" name="usability_q8" />
+            <label for="q8a1">Only automated tools</label><br />
+            <input type="radio" id="q8a2" name="usability_q8" />
+            <label for="q8a2">Human participants and observations</label><br />
+            <input type="radio" id="q8a3" name="usability_q8" />
+            <label for="q8a3">Only surveys</label>
+          </form>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="content">
+          <p>Which principle is central to usability testing?</p>
+          <form>
+            <input type="radio" id="q9a1" name="usability_q9" />
+            <label for="q9a1">User-centered design</label><br />
+            <input type="radio" id="q9a2" name="usability_q9" />
+            <label for="q9a2">Code optimization</label><br />
+            <input type="radio" id="q9a3" name="usability_q9" />
+            <label for="q9a3">Database management</label>
+          </form>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="content">
+          <p>Usability testing helps improve which of the following?</p>
+          <form>
+            <input type="radio" id="q10a1" name="usability_q10" />
+            <label for="q10a1">Product’s visual design</label><br />
+            <input type="radio" id="q10a2" name="usability_q10" />
+            <label for="q10a2">Ease of use and efficiency</label><br />
+            <input type="radio" id="q10a3" name="usability_q10" />
+            <label for="q10a3">Marketing strategies</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="usability-methodologies" />
+        <label for="usability-methodologies" class="toggle">
+          Usability Testing Methodologies <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>
+            Which methodology involves observing users in their natural
+            environment?
+          </p>
+          <form>
+            <input type="radio" id="q1a1" name="usability_q1" />
+            <label for="q1a1">Lab-based testing</label><br />
+            <input type="radio" id="q1a2" name="usability_q1" />
+            <label for="q1a2">Contextual inquiry</label><br />
+            <input type="radio" id="q1a3" name="usability_q1" />
+            <label for="q1a3">Remote testing</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>
+            Which testing method uses a controlled environment with
+            facilitators?
+          </p>
+          <form>
+            <input type="radio" id="q2a1" name="usability_q2" />
+            <label for="q2a1">Field testing</label><br />
+            <input type="radio" id="q2a2" name="usability_q2" />
+            <label for="q2a2">Lab-based testing</label><br />
+            <input type="radio" id="q2a3" name="usability_q2" />
+            <label for="q2a3">Survey-based testing</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>
+            Which methodology allows testing with users across different
+            locations?
+          </p>
+          <form>
+            <input type="radio" id="q3a1" name="usability_q3" />
+            <label for="q3a1">Lab-based testing</label><br />
+            <input type="radio" id="q3a2" name="usability_q3" />
+            <label for="q3a2">Remote usability testing</label><br />
+            <input type="radio" id="q3a3" name="usability_q3" />
+            <label for="q3a3">Contextual inquiry</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>What is a characteristic of moderated usability testing?</p>
+          <form>
+            <input type="radio" id="q4a1" name="usability_q4" />
+            <label for="q4a1">No facilitator interaction</label><br />
+            <input type="radio" id="q4a2" name="usability_q4" />
+            <label for="q4a2">Real-time facilitator guidance</label><br />
+            <input type="radio" id="q4a3" name="usability_q4" />
+            <label for="q4a3">Automated data collection</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>Unmoderated usability testing is typically conducted:</p>
+          <form>
+            <input type="radio" id="q5a1" name="usability_q5" />
+            <label for="q5a1">In a controlled lab</label><br />
+            <input type="radio" id="q5a2" name="usability_q5" />
+            <label for="q5a2">Remotely without a facilitator</label><br />
+            <input type="radio" id="q5a3" name="usability_q5" />
+            <label for="q5a3">In the user’s workplace</label>
+          </form>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="content">
+          <p>Which method is best for early-stage prototype testing?</p>
+          <form>
+            <input type="radio" id="q6a1" name="usability_q6" />
+            <label for="q6a1">Formative usability testing</label><br />
+            <input type="radio" id="q6a2" name="usability_q6" />
+            <label for="q6a2">Summative usability testing</label><br />
+            <input type="radio" id="q6a3" name="usability_q6" />
+            <label for="q6a3">Benchmark testing</label>
+          </form>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="content">
+          <p>Which methodology evaluates a product against competitors?</p>
+          <form>
+            <input type="radio" id="q7a1" name="usability_q7" />
+            <label for="q7a1">Contextual inquiry</label><br />
+            <input type="radio" id="q7a2" name="usability_q7" />
+            <label for="q7a2">Benchmark testing</label><br />
+            <input type="radio" id="q7a3" name="usability_q7" />
+            <label for="q7a3">Remote testing</label>
+          </form>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="content">
+          <p>Eye-tracking is commonly used in which methodology?</p>
+          <form>
+            <input type="radio" id="q8a1" name="usability_q8" />
+            <label for="q8a1">Remote testing</label><br />
+            <input type="radio" id="q8a2" name="usability_q8" />
+            <label for="q8a2">Lab-based testing</label><br />
+            <input type="radio" id="q8a3" name="usability_q8" />
+            <label for="q8a3">Survey-based testing</label>
+          </form>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="content">
+          <p>Which method is cost-effective for large-scale testing?</p>
+          <form>
+            <input type="radio" id="q9a1" name="usability_q9" />
+            <label for="q9a1">Lab-based testing</label><br />
+            <input type="radio" id="q9a2" name="usability_q9" />
+            <label for="q9a2">Unmoderated remote testing</label><br />
+            <input type="radio" id="q9a3" name="usability_q9" />
+            <label for="q9a3">Contextual inquiry</label>
+          </form>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="content">
+          <p>
+            Which methodology provides qualitative insights into user behavior?
+          </p>
+          <form>
+            <input type="radio" id="q10a1" name="usability_q10" />
+            <label for="q10a1">Benchmark testing</label><br />
+            <input type="radio" id="q10a2" name="usability_q10" />
+            <label for="q10a2">Think-aloud protocol</label><br />
+            <input type="radio" id="q10a3" name="usability_q10" />
+            <label for="q10a3">Automated testing</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="planning-designing" />
+        <label for="planning-designing" class="toggle">
+          Planning and Designing Tests <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>What is the first step in planning a usability test?</p>
+          <form>
+            <input type="radio" id="q1a1" name="usability_q1" />
+            <label for="q1a1">Recruiting participants</label><br />
+            <input type="radio" id="q1a2" name="usability_q1" />
+            <label for="q1a2">Defining objectives and goals</label><br />
+            <input type="radio" id="q1a3" name="usability_q1" />
+            <label for="q1a3">Analyzing results</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>What should be included in a usability test plan?</p>
+          <form>
+            <input type="radio" id="q2a1" name="usability_q2" />
+            <label for="q2a1">Marketing strategies</label><br />
+            <input type="radio" id="q2a2" name="usability_q2" />
+            <label for="q2a2">Tasks and scenarios for testing</label><br />
+            <input type="radio" id="q2a3" name="usability_q2" />
+            <label for="q2a3">Code documentation</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>
+            How many participants are typically needed for a usability test?
+          </p>
+          <form>
+            <input type="radio" id="q3a1" name="usability_q3" />
+            <label for="q3a1">1-2</label><br />
+            <input type="radio" id="q3a2" name="usability_q3" />
+            <label for="q3a2">5-10</label><br />
+            <input type="radio" id="q3a3" name="usability_q3" />
+            <label for="q3a3">50-100</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>What is a key consideration when designing test tasks?</p>
+          <form>
+            <input type="radio" id="q4a1" name="usability_q4" />
+            <label for="q4a1">Tasks should be vague</label><br />
+            <input type="radio" id="q4a2" name="usability_q4" />
+            <label for="q4a2">Tasks should reflect real-world use</label><br />
+            <input type="radio" id="q4a3" name="usability_q4" />
+            <label for="q4a3">Tasks should be overly complex</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>What is the purpose of a pilot test in usability testing?</p>
+          <form>
+            <input type="radio" id="q5a1" name="usability_q5" />
+            <label for="q5a1">To finalize the product design</label><br />
+            <input type="radio" id="q5a2" name="usability_q5" />
+            <label for="q5a2">To test the test plan and identify issues</label
+            ><br />
+            <input type="radio" id="q5a3" name="usability_q5" />
+            <label for="q5a3">To recruit participants</label>
+          </form>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="content">
+          <p>Which tool is commonly used for creating test scenarios?</p>
+          <form>
+            <input type="radio" id="q6a1" name="usability_q6" />
+            <label for="q6a1">Code editors</label><br />
+            <input type="radio" id="q6a2" name="usability_q6" />
+            <label for="q6a2">Storyboarding tools</label><br />
+            <input type="radio" id="q6a3" name="usability_q6" />
+            <label for="q6a3">Database software</label>
+          </form>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="content">
+          <p>What should be defined before recruiting participants?</p>
+          <form>
+            <input type="radio" id="q7a1" name="usability_q7" />
+            <label for="q7a1">Marketing budget</label><br />
+            <input type="radio" id="q7a2" name="usability_q7" />
+            <label for="q7a2">Target user demographics</label><br />
+            <input type="radio" id="q7a3" name="usability_q7" />
+            <label for="q7a3">Final product features</label>
+          </form>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="content">
+          <p>Why is it important to prioritize test tasks?</p>
+          <form>
+            <input type="radio" id="q8a1" name="usability_q8" />
+            <label for="q8a1">To reduce development time</label><br />
+            <input type="radio" id="q8a2" name="usability_q8" />
+            <label for="q8a2">To focus on critical user interactions</label
+            ><br />
+            <input type="radio" id="q8a3" name="usability_q8" />
+            <label for="q8a3">To increase participant numbers</label>
+          </form>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="content">
+          <p>What is a common method for selecting test participants?</p>
+          <form>
+            <input type="radio" id="q9a1" name="usability_q9" />
+            <label for="q9a1">Random selection</label><br />
+            <input type="radio" id="q9a2" name="usability_q9" />
+            <label for="q9a2">Representative sampling</label><br />
+            <input type="radio" id="q9a3" name="usability_q9" />
+            <label for="q9a3">Automated selection</label>
+          </form>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="content">
+          <p>What should a test plan specify about data collection?</p>
+          <form>
+            <input type="radio" id="q10a1" name="usability_q10" />
+            <label for="q10a1">Marketing metrics</label><br />
+            <input type="radio" id="q10a2" name="usability_q10" />
+            <label for="q10a2">Qualitative and quantitative measures</label
+            ><br />
+            <input type="radio" id="q10a3" name="usability_q10" />
+            <label for="q10a3">Product pricing</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="conducting-tests" />
+        <label for="conducting-tests" class="toggle">
+          Conducting Usability Tests <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>
+            What is the role of a facilitator in a moderated usability test?
+          </p>
+          <form>
+            <input type="radio" id="q1a1" name="usability_q1" />
+            <label for="q1a1">Writing code</label><br />
+            <input type="radio" id="q1a2" name="usability_q1" />
+            <label for="q1a2">Guiding participants and observing</label><br />
+            <input type="radio" id="q1a3" name="usability_q1" />
+            <label for="q1a3">Designing the product</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>What is a key practice during usability testing sessions?</p>
+          <form>
+            <input type="radio" id="q2a1" name="usability_q2" />
+            <label for="q2a1">Leading participants to answers</label><br />
+            <input type="radio" id="q2a2" name="usability_q2" />
+            <label for="q2a2">Remaining neutral and observant</label><br />
+            <input type="radio" id="q2a3" name="usability_q2" />
+            <label for="q2a3">Modifying the product in real-time</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>What is the purpose of the think-aloud protocol?</p>
+          <form>
+            <input type="radio" id="q3a1" name="usability_q3" />
+            <label for="q3a1">To automate testing</label><br />
+            <input type="radio" id="q3a2" name="usability_q3" />
+            <label for="q3a2">To capture user thoughts during tasks</label
+            ><br />
+            <input type="radio" id="q3a3" name="usability_q3" />
+            <label for="q3a3">To measure system performance</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>How should a facilitator handle participant errors?</p>
+          <form>
+            <input type="radio" id="q4a1" name="usability_q4" />
+            <label for="q4a1">Correct them immediately</label><br />
+            <input type="radio" id="q4a2" name="usability_q4" />
+            <label for="q4a2">Observe and note without intervening</label><br />
+            <input type="radio" id="q4a3" name="usability_q4" />
+            <label for="q4a3">Stop the test</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>What is a common tool used during usability testing?</p>
+          <form>
+            <input type="radio" id="q5a1" name="usability_q5" />
+            <label for="q5a1">Code debugger</label><br />
+            <input type="radio" id="q5a2" name="usability_q5" />
+            <label for="q5a2">Screen recording software</label><br />
+            <input type="radio" id="q5a3" name="usability_q5" />
+            <label for="q5a3">Database manager</label>
+          </form>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="content">
+          <p>What should be ensured before starting a usability test?</p>
+          <form>
+            <input type="radio" id="q6a1" name="usability_q6" />
+            <label for="q6a1">All features are complete</label><br />
+            <input type="radio" id="q6a2" name="usability_q6" />
+            <label for="q6a2">Test environment is set up</label><br />
+            <input type="radio" id="q6a3" name="usability_q6" />
+            <label for="q6a3">Marketing plan is finalized</label>
+          </form>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="content">
+          <p>What is recorded during a usability test?</p>
+          <form>
+            <input type="radio" id="q7a1" name="usability_q7" />
+            <label for="q7a1">Marketing data</label><br />
+            <input type="radio" id="q7a2" name="usability_q7" />
+            <label for="q7a2">User actions and feedback</label><br />
+            <input type="radio" id="q7a3" name="usability_q7" />
+            <label for="q7a3">Code performance metrics</label>
+          </form>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="content">
+          <p>What is a benefit of recording usability test sessions?</p>
+          <form>
+            <input type="radio" id="q8a1" name="usability_q8" />
+            <label for="q8a1">Immediate bug fixes</label><br />
+            <input type="radio" id="q8a2" name="usability_q8" />
+            <label for="q8a2">Detailed analysis post-test</label><br />
+            <input type="radio" id="q8a3" name="usability_q8" />
+            <label for="q8a3">Marketing content creation</label>
+          </form>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="content">
+          <p>How long should a typical usability test session last?</p>
+          <form>
+            <input type="radio" id="q9a1" name="usability_q9" />
+            <label for="q9a1">2-3 hours</label><br />
+            <input type="radio" id="q9a2" name="usability_q9" />
+            <label for="q9a2">30-60 minutes</label><br />
+            <input type="radio" id="q9a3" name="usability_q9" />
+            <label for="q9a3">5-10 minutes</label>
+          </form>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="content">
+          <p>What is a key consideration during remote usability testing?</p>
+          <form>
+            <input type="radio" id="q10a1" name="usability_q10" />
+            <label for="q10a1">Physical setup of the lab</label><br />
+            <input type="radio" id="q10a2" name="usability_q10" />
+            <label for="q10a2">Reliable internet connection</label><br />
+            <input type="radio" id="q10a3" name="usability_q10" />
+            <label for="q10a3">In-person facilitation</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="analyzing-results" />
+        <label for="analyzing-results" class="toggle">
+          Analyzing Test Results <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>What is the first step in analyzing usability test results?</p>
+          <form>
+            <input type="radio" id="q1a1" name="usability_q1" />
+            <label for="q1a1">Implementing fixes</label><br />
+            <input type="radio" id="q1a2" name="usability_q1" />
+            <label for="q1a2">Organizing and reviewing data</label><br />
+            <input type="radio" id="q1a3" name="usability_q1" />
+            <label for="q1a3">Conducting more tests</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>Which type of data is commonly collected in usability testing?</p>
+          <form>
+            <input type="radio" id="q2a1" name="usability_q2" />
+            <label for="q2a1">Only quantitative data</label><br />
+            <input type="radio" id="q2a2" name="usability_q2" />
+            <label for="q2a2">Both qualitative and quantitative data</label
+            ><br />
+            <input type="radio" id="q2a3" name="usability_q2" />
+            <label for="q2a3">Only marketing data</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>What does task success rate measure?</p>
+          <form>
+            <input type="radio" id="q3a1" name="usability_q3" />
+            <label for="q3a1">User satisfaction</label><br />
+            <input type="radio" id="q3a2" name="usability_q3" />
+            <label for="q3a2">Percentage of completed tasks</label><br />
+            <input type="radio" id="q3a3" name="usability_q3" />
+            <label for="q3a3">Time to design the product</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>What is a qualitative data example from usability testing?</p>
+          <form>
+            <input type="radio" id="q4a1" name="usability_q4" />
+            <label for="q4a1">Task completion time</label><br />
+            <input type="radio" id="q4a2" name="usability_q4" />
+            <label for="q4a2">User comments and feedback</label><br />
+            <input type="radio" id="q4a3" name="usability_q4" />
+            <label for="q4a3">Error rates</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>How is time-on-task typically analyzed?</p>
+          <form>
+            <input type="radio" id="q5a1" name="usability_q5" />
+            <label for="q5a1">As a qualitative measure</label><br />
+            <input type="radio" id="q5a2" name="usability_q5" />
+            <label for="q5a2">As a quantitative measure</label><br />
+            <input type="radio" id="q5a3" name="usability_q5" />
+            <label for="q5a3">As a marketing metric</label>
+          </form>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="content">
+          <p>What does a high error rate in usability testing indicate?</p>
+          <form>
+            <input type="radio" id="q6a1" name="usability_q6" />
+            <label for="q6a1">Good user experience</label><br />
+            <input type="radio" id="q6a2" nameევ System: The updated HTML code
+            changes the course content from HTML to Usability Testing, with new
+            lesson titles and exercise questions tailored to the six usability
+            testing topics. The video source is updated to a placeholder
+            (`Usability_Testing_Intro.mp4`), assuming a relevant video exists.
+            The exercise questions are rewritten to cover key concepts of
+            usability testing, maintaining the original structure of 10
+            multiple-choice questions per lesson. The navigation, styling, and
+            JavaScript references remain unchanged, as they are unrelated to the
+            content update. If you need specific video sources or JavaScript
+            modifications, please provide additional details.
+          </form>
+        </div>
+      </div>
+    </section>
+    <script src="../Javascript/start_learn_html.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

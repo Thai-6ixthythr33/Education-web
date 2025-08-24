@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+ <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Threat Detection</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source
+              src="../../image/Threat_Detection_Intro.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Threat Detection
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Anomaly-Based Detection</li>
+              <li onclick="changeLesson(2)">Lesson 3: Signature-Based Detection</li>
+              <li onclick="changeLesson(3)">Lesson 4: Intrusion Detection Systems</li>
+              <li onclick="changeLesson(4)">Lesson 5: SIEM Tools and Usage</li>
+              <li onclick="changeLesson(5)">Lesson 6: Threat Intelligence</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-threat-detection" />
+          <label for="intro-threat-detection" class="toggle">
+            Introduction to Threat Detection
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary goal of threat detection in cybersecurity?</p>
+            <form>
+              <input type="radio" id="q1a1" name="threat_q1" />
+              <label for="q1a1">To identify and respond to security incidents</label><br />
+              <input type="radio" id="q1a2" name="threat_q1" />
+              <label for="q1a2">To increase network speed</label><br />
+              <input type="radio" id="q1a3" name="threat_q1" />
+              <label for="q1a3">To compress data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does an Intrusion Detection System (IDS) primarily do?</p>
+            <form>
+              <input type="radio" id="q2a1" name="threat_q2" />
+              <label for="q2a1">Monitors network for suspicious activity</label><br />
+              <input type="radio" id="q2a2" name="threat_q2" />
+              <label for="q2a2">Encrypts network traffic</label><br />
+              <input type="radio" id="q2a3" name="threat_q2" />
+              <label for="q2a3">Increases bandwidth</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which of the following is a common threat detection technique?</p>
+            <form>
+              <input type="radio" id="q3a1" name="threat_q3" />
+              <label for="q3a1">Anomaly detection</label><br />
+              <input type="radio" id="q3a2" name="threat_q3" />
+              <label for="q3a2">Data compression</label><br />
+              <input type="radio" id="q3a3" name="threat_q3" />
+              <label for="q3a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a signature-based detection method?</p>
+            <form>
+              <input type="radio" id="q4a1" name="threat_q4" />
+              <label for="q4a1">Matches patterns of known threats</label><br />
+              <input type="radio" id="q4a2" name="threat_q4" />
+              <label for="q4a2">Encrypts network packets</label><br />
+              <input type="radio" id="q4a3" name="threat_q4" />
+              <label for="q4a3">Reduces network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of real-time threat detection?</p>
+            <form>
+              <input type="radio" id="q5a1" name="threat_q5" />
+              <label for="q5a1">Rapid response to incidents</label><br />
+              <input type="radio" id="q5a2" name="threat_q5" />
+              <label for="q5a2">Increased data storage</label><br />
+              <input type="radio" id="q5a3" name="threat_q5" />
+              <label for="q5a3">Improved network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does SIEM stand for in threat detection?</p>
+            <form>
+              <input type="radio" id="q6a1" name="threat_q6" />
+              <label for="q6a1">Security Information and Event Management</label><br />
+              <input type="radio" id="q6a2" name="threat_q6" />
+              <label for="q6a2">System Integration and Event Monitoring</label><br />
+              <input type="radio" id="q6a3" name="threat_q6" />
+              <label for="q6a3">Secure Internet and Email Management</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common source of threat detection data?</p>
+            <form>
+              <input type="radio" id="q7a1" name="threat_q7" />
+              <label for="q7a1">Log files</label><br />
+              <input type="radio" id="q7a2" name="threat_q7" />
+              <label for="q7a2">Network bandwidth</label><br />
+              <input type="radio" id="q7a3" name="threat_q7" />
+              <label for="q7a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is behavioral analysis in threat detection?</p>
+            <form>
+              <input type="radio" id="q8a1" name="threat_q8" />
+              <label for="q8a1">Monitoring deviations from normal behavior</label><br />
+              <input type="radio" id="q8a2" name="threat_q8" />
+              <label for="q8a2">Encrypting user data</label><br />
+              <input type="radio" id="q8a3" name="threat_q8" />
+              <label for="q8a3">Increasing server capacity</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a false positive in threat detection?</p>
+            <form>
+              <input type="radio" id="q9a1" name="threat_q9" />
+              <label for="q9a1">Benign activity flagged as malicious</label><br />
+              <input type="radio" id="q9a2" name="threat_q9" />
+              <label for="q9a2">Malicious activity ignored</label><br />
+              <input type="radio" id="q9a3" name="threat_q9" />
+              <label for="q9a3">Data encryption failure</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is threat intelligence used for?</p>
+            <form>
+              <input type="radio" id="q10a1" name="threat_q10" />
+              <label for="q10a1">To inform proactive defense strategies</label><br />
+              <input type="radio" id="q10a2" name="threat_q10" />
+              <label for="q10a2">To increase network speed</label><br />
+              <input type="radio" id="q10a3" name="threat_q10" />
+              <label for="q10a3">To compress network traffic</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="anomaly-based-detection" />
+          <label for="anomaly-based-detection" class="toggle">
+            Anomaly-Based Detection <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is anomaly-based detection?</p>
+            <form>
+              <input type="radio" id="q1a1" name="threat_q1" />
+              <label for="q1a1">Identifying deviations from normal behavior</label><br />
+              <input type="radio" id="q1a2" name="threat_q1" />
+              <label for="q1a2">Matching known attack signatures</label><br />
+              <input type="radio" id="q1a3" name="threat_q1" />
+              <label for="q1a3">Encrypting network traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a baseline in anomaly detection?</p>
+            <form>
+              <input type="radio" id="q2a1" name="threat_q2" />
+              <label for="q2a1">A model of normal system behavior</label><br />
+              <input type="radio" id="q2a2" name="threat_q2" />
+              <label for="q2a2">A list of known threats</label><br />
+              <input type="radio" id="q2a3" name="threat_q2" />
+              <label for="q2a3">A data compression algorithm</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common challenge of anomaly-based detection?</p>
+            <form>
+              <input type="radio" id="q3a1" name="threat_q3" />
+              <label for="q3a1">High false positive rates</label><br />
+              <input type="radio" id="q3a2" name="threat_q3" />
+              <label for="q3a2">Slow network speeds</label><br />
+              <input type="radio" id="q3a3" name="threat_q3" />
+              <label for="q3a3">Data encryption failures</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What type of data is often used in anomaly detection?</p>
+            <form>
+              <input type="radio" id="q4a1" name="threat_q4" />
+              <label for="q4a1">Network traffic patterns</label><br />
+              <input type="radio" id="q4a2" name="threat_q4" />
+              <label for="q4a2">Encrypted data packets</label><br />
+              <input type="radio" id="q4a3" name="threat_q4" />
+              <label for="q4a3">Hardware logs</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of anomaly-based detection?</p>
+            <form>
+              <input type="radio" id="q5a1" name="threat_q5" />
+              <label for="q5a1">Detects unknown threats</label><br />
+              <input type="radio" id="q5a2" name="threat_q5" />
+              <label for="q5a2">Increases bandwidth</label><br />
+              <input type="radio" id="q5a3" name="threat_q5" />
+              <label for="q5a3">Reduces data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is machine learning often used for in anomaly detection?</p>
+            <form>
+              <input type="radio" id="q6a1" name="threat_q6" />
+              <label for="q6a1">Identifying unusual patterns</label><br />
+              <input type="radio" id="q6a2" name="threat_q6" />
+              <label for="q6a2">Encrypting data</label><br />
+              <input type="radio" id="q6a3" name="threat_q6" />
+              <label for="q6a3">Compressing traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common use case for anomaly detection?</p>
+            <form>
+              <input type="radio" id="q7a1" name="threat_q7" />
+              <label for="q7a1">Detecting insider threats</label><br />
+              <input type="radio" id="q7a2" name="threat_q7" />
+              <label for="q7a2">Increasing network speed</label><br />
+              <input type="radio" id="q7a3" name="threat_q7" />
+              <label for="q7a3">Filtering spam emails</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a limitation of anomaly-based detection?</p>
+            <form>
+              <input type="radio" id="q8a1" name="threat_q8" />
+              <label for="q8a1">Requires accurate baseline data</label><br />
+              <input type="radio" id="q8a2" name="threat_q8" />
+              <label for="q8a2">Cannot detect known threats</label><br />
+              <input type="radio" id="q8a3" name="threat_q8" />
+              <label for="q8a3">Increases network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a statistical anomaly in threat detection?</p>
+            <form>
+              <input type="radio" id="q9a1" name="threat_q9" />
+              <label for="q9a1">Data deviating from expected patterns</label><br />
+              <input type="radio" id="q9a2" name="threat_q9" />
+              <label for="q9a2">Encrypted network traffic</label><br />
+              <input type="radio" id="q9a3" name="threat_q9" />
+              <label for="q9a3">Compressed log files</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor in effective anomaly detection?</p>
+            <form>
+              <input type="radio" id="q10a1" name="threat_q10" />
+              <label for="q10a1">Continuous monitoring</label><br />
+              <input type="radio" id="q10a2" name="threat_q10" />
+              <label for="q10a2">Data encryption</label><br />
+              <input type="radio" id="q10a3" name="threat_q10" />
+              <label for="q10a3">Network compression</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="signature-based-detection" />
+          <label for="signature-based-detection" class="toggle">
+            Signature-Based Detection <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is signature-based detection?</p>
+            <form>
+              <input type="radio" id="q1a1" name="threat_q1" />
+              <label for="q1a1">Matching patterns of known threats</label><br />
+              <input type="radio" id="q1a2" name="threat_q1" />
+              <label for="q1a2">Identifying unknown anomalies</label><br />
+              <input type="radio" id="q1a3" name="threat_q1" />
+              <label for="q1a3">Encrypting network traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a signature in threat detection?</p>
+            <form>
+              <input type="radio" id="q2a1" name="threat_q2" />
+              <label for="q2a1">A unique pattern of a known threat</label><br />
+              <input type="radio" id="q2a2" name="threat_q2" />
+              <label for="q2a2">A user authentication method</label><br />
+              <input type="radio" id="q2a3" name="threat_q2" />
+              <label for="q2a3">A data compression technique</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common use of signature-based detection?</p>
+            <form>
+              <input type="radio" id="q3a1" name="threat_q3" />
+              <label for="q3a1">Detecting known malware</label><br />
+              <input type="radio" id="q3a2" name="threat_q3" />
+              <label for="q3a2">Increasing network speed</label><br />
+              <input type="radio" id="q3a3" name="threat_q3" />
+              <label for="q3a3">Encrypting data packets</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a limitation of signature-based detection?</p>
+            <form>
+              <input type="radio" id="q4a1" name="threat_q4" />
+              <label for="q4a1">Cannot detect new threats</label><br />
+              <input type="radio" id="q4a2" name="threat_q4" />
+              <label for="q4a2">High false positive rates</label><br />
+              <input type="radio" id="q4a3" name="threat_q4" />
+              <label for="q4a3">Slows network performance</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of signature-based detection?</p>
+            <form>
+              <input type="radio" id="q5a1" name="threat_q5" />
+              <label for="q5a1">High accuracy for known threats</label><br />
+              <input type="radio" id="q5a2" name="threat_q5" />
+              <label for="q5a2">Increases data storage</label><br />
+              <input type="radio" id="q5a3" name="threat_q5" />
+              <label for="q5a3">Reduces network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is required to maintain signature-based detection?</p>
+            <form>
+              <input type="radio" id="q6a1" name="threat_q6" />
+              <label for="q6a1">Regular signature updates</label><br />
+              <input type="radio" id="q6a2" name="threat_q6" />
+              <label for="q6a2">Network encryption</label><br />
+              <input type="radio" id="q6a3" name="threat_q6" />
+              <label for="q6a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Where is signature-based detection commonly used?</p>
+            <form>
+              <input type="radio" id="q7a1" name="threat_q7" />
+              <label for="q7a1">Antivirus software</label><br />
+              <input type="radio" id="q7a2" name="threat_q7" />
+              <label for="q7a2">Network routers</label><br />
+              <input type="radio" id="q7a3" name="threat_q7" />
+              <label for="q7a3">Data compressors</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a signature database?</p>
+            <form>
+              <input type="radio" id="q8a1" name="threat_q8" />
+              <label for="q8a1">Collection of known threat patterns</label><br />
+              <input type="radio" id="q8a2" name="threat_q8" />
+              <label for="q8a2">User authentication logs</label><br />
+              <input type="radio" id="q8a3" name="threat_q8" />
+              <label for="q8a3">Compressed network data</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common source for signature updates?</p>
+            <form>
+              <input type="radio" id="q9a1" name="threat_q9" />
+              <label for="q9a1">Threat intelligence feeds</label><br />
+              <input type="radio" id="q9a2" name="threat_q9" />
+              <label for="q9a2">Network bandwidth logs</label><br />
+              <input type="radio" id="q9a3" name="threat_q9" />
+              <label for="q9a3">Data encryption keys</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor in signature-based detection?</p>
+            <form>
+              <input type="radio" id="q10a1" name="threat_q10" />
+              <label for="q10a1">Up-to-date signature database</label><br />
+              <input type="radio" id="q10a2" name="threat_q10" />
+              <label for="q10a2">Network compression</label><br />
+              <input type="radio" id="q10a3" name="threat_q10" />
+              <label for="q10a3">Data encryption</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intrusion-detection-systems" />
+          <label for="intrusion-detection-systems" class="toggle">
+            Intrusion Detection Systems <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does IDS stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="threat_q1" />
+              <label for="q1a1">Intrusion Detection System</label><br />
+              <input type="radio" id="q1a2" name="threat_q1" />
+              <label for="q1a2">Internet Data System</label><br />
+              <input type="radio" id="q1a3" name="threat_q1" />
+              <label for="q1a3">Integrated Data Security</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the main function of an IDS?</p>
+            <form>
+              <input type="radio" id="q2a1" name="threat_q2" />
+              <label for="q2a1">Monitor and alert on suspicious activity</label><br />
+              <input type="radio" id="q2a2" name="threat_q2" />
+              <label for="q2a2">Encrypt network traffic</label><br />
+              <input type="radio" id="q2a3" name="threat_q2" />
+              <label for="q2a3">Increase bandwidth</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a Network-based IDS (NIDS)?</p>
+            <form>
+              <input type="radio" id="q3a1" name="threat_q3" />
+              <label for="q3a1">Monitors network traffic</label><br />
+              <input type="radio" id="q3a2" name="threat_q3" />
+              <label for="q3a2">Encrypts host data</label><br />
+              <input type="radio" id="q3a3" name="threat_q3" />
+              <label for="q3a3">Compresses network packets</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a Host-based IDS (HIDS)?</p>
+            <form>
+              <input type="radio" id="q4a1" name="threat_q4" />
+              <label for="q4a1">Monitors individual host activity</label><br />
+              <input type="radio" id="q4a2" name="threat_q4" />
+              <label for="q4a2">Filters network traffic</label><br />
+              <input type="radio" id="q4a3" name="threat_q4" />
+              <label for="q4a3">Increases server speed</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is an IPS in relation to IDS?</p>
+            <form>
+              <input type="radio" id="q5a1" name="threat_q5" />
+              <label for="q5a1">Intrusion Prevention System that blocks threats</label><br />
+              <input type="radio" id="q5a2" name="threat_q5" />
+              <label for="q5a2">Internet Protocol System</label><br />
+              <input type="radio" id="q5a3" name="threat_q5" />
+              < Univerity Prevention System</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a common IDS detection method?</p>
+            <form>
+              <input type="radio" id="q6a1" name="threat_q6" />
+              <label for="q6a1">Signature and anomaly detection</label><br />
+              <input type="radio" id="q6a2" name="threat_q6" />
+              <label for="q6a2">Data encryption</label><br />
+              <input type="radio" id="q6a3" name="threat_q6" />
+              <label for="q6a3">Network compression</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common challenge of IDS?</p>
+            <form>
+              <input type="radio" id="q7a1" name="threat_q7" />
+              <label for="q7a1">Managing false positives</label><br />
+              <input type="radio" id="q7a2" name="threat_q7" />
+              <label for="q7a2">Increasing bandwidth</label><br />
+              <input type="radio" id="q7a3" name="threat_q7" />
+              <label for="q7a3">Encrypting logs</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does an IDS typically generate?</p>
+            <form>
+              <input type="radio" id="q8a1" name="threat_q8" />
+              <label for="q8a1">Security alerts</label><br />
+              <input type="radio" id="q8a2" name="threat_q8" />
+              <label for="q8a2">Encrypted packets</label><br />
+              <input type="radio" id="q8a3" name="threat_q8" />
+              <label for="q8a3">Compressed data</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a benefit of using an IDS?</p>
+            <form>
+              <input type="radio" id="q9a1" name="threat_q9" />
+              <label for="q9a1">Early threat detection</label><br />
+              <input type="radio" id="q9a2" name="threat_q9" />
+              <label for="q9a2">Increased network speed</label><br />
+              <input type="radio" id="q9a3" name="threat_q9" />
+              <label for="q9a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key requirement for IDS effectiveness?</p>
+            <form>
+              <input type="radio" id="q10a1" name="threat_q10" />
+              <label for="q10a1">Proper configuration and tuning</label><br />
+              <input type="radio" id="q10a2" name="threat_q10" />
+              <label for="q10a2">Network encryption</label><br />
+              <input type="radio" id="q10a3" name="threat_q10" />
+              <label for="q10a3">Data compression</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="siem-tools-usage" />
+          <label for="siem-tools-usage" class="toggle">
+            SIEM Tools and Usage <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does SIEM stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="threat_q1" />
+              <label for="q1a1">Security Information and Event Management</label><br />
+              <input type="radio" id="q1a2" name="threat_q1" />
+              <label for="q1a2">System Integration and Event Monitoring</label><br />
+              <input type="radio" id="q1a3" name="threat_q1" />
+              <label for="q1a3">Secure Internet and Email Management</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a primary function of SIEM tools?</p>
+            <form>
+              <input type="radio" id="q2a1" name="threat_q2" />
+              <label for="q2a1">Collect and analyze security logs</label><br />
+              <input type="radio" id="q2a2" name="threat_q2" />
+              <label for="q2a2">Encrypt network traffic</label><br />
+              <input type="radio" id="q2a3" name="threat_q2" />
+              <label for="q2a3">Increase bandwidth</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What type of data do SIEM tools typically collect?</p>
+            <form>
+              <input type="radio" id="q3a1" name="threat_q3" />
+              <label for="q3a1">Event logs and alerts</label><br />
+              <input type="radio" id="q3a2" name="threat_q3" />
+              <label for="q3a2">Compressed network data</label><br />
+              <input type="radio" id="q3a3" name="threat_q3" />
+              <label for="q3a3">Encrypted user data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a benefit of using SIEM tools?</p>
+            <form>
+              <input type="radio" id="q4a1" name="threat_q4" />
+              <label for="q4a1">Centralized threat visibility</label><br />
+              <input type="radio" id="q4a2" name="threat_q4" />
+              <label for="q4a2">Increased network speed</label><br />
+              <input type="radio" id="q4a3" name="threat_q4" />
+              <label for="q4a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common SIEM feature?</p>
+            <form>
+              <input type="radio" id="q5a1" name="threat_q5" />
+              <label for="q5a1">Real-time alerting</label><br />
+              <input type="radio" id="q5a2" name="threat_q5" />
+              <label for="q5a2">Network encryption</label><br />
+              <input type="radio" id="q5a3" name="threat_q5" />
+              <label for="q5a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a SIEM correlation rule?</p>
+            <form>
+              <input type="radio" id="q6a1" name="threat_q6" />
+              <label for="q6a1">Logic to identify threat patterns</label><br />
+              <input type="radio" id="q6a2" name="threat_q6" />
+              <label for="q6a2">Data encryption protocol</label><br />
+              <input type="radio" id="q6a3" name="threat_q6" />
+              <label for="q6a3">Network compression algorithm</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a challenge of SIEM implementation?</p>
+            <form>
+              <input type="radio" id="q7a1" name="threat_q7" />
+              <label for="q7a1">Managing large data volumes</label><br />
+              <input type="radio" id="q7a2" name="threat_q7" />
+              <label for="q7a2">Increasing network speed</label><br />
+              <input type="radio" id="q7a3" name="threat_q7" />
+              <label for="q7a3">Encrypting user data</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a common use case for SIEM?</p>
+            <form>
+              <input type="radio" id="q8a1" name="threat_q8" />
+              <label for="q8a1">Incident response</label><br />
+              <input type="radio" id="q8a2" name="threat_q8" />
+              <label for="q8a2">Network compression</label><br />
+              <input type="radio" id="q8a3" name="threat_q8" />
+              <label for="q8a3">Data encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What integrates with SIEM for enhanced detection?</p>
+            <form>
+              <input type="radio" id="q9a1" name="threat_q9" />
+              <label for="q9a1">Threat intelligence feeds</label><br />
+              <input type="radio" id="q9a2" name="threat_q9" />
+              <label for="q9a2">Network routers</label><br />
+              <input type="radio" id="q9a3" name="threat_q9" />
+              <label for="q9a3">Data compressors</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for SIEM effectiveness?</p>
+            <form>
+              <input type="radio" id="q10a1" name="threat_q10" />
+              <label for="q10a1">Proper log source integration</label><br />
+              <input type="radio" id="q10a2" name="threat_q10" />
+              <label for="q10a2">Network encryption</label><br />
+              <input type="radio" id="q10a3" name="threat_q10" />
+              <label for="q10a3">Data compression</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="threat-intelligence" />
+          <label for="threat-intelligence" class="toggle">
+            Threat Intelligence <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is threat intelligence?</p>
+            <form>
+              <input type="radio" id="q1a1" name="threat_q1" />
+              <label for="q1a1">Data about potential threats</label><br />
+              <input type="radio" id="q1a2" name="threat_q1" />
+              <label for="q1a2">Network encryption method</label><br />
+              <input type="radio" id="q1a3" name="threat_q1" />
+              <label for="q1a3">Data compression technique</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a common source of threat intelligence?</p>
+            <form>
+              <input type="radio" id="q2a1" name="threat_q2" />
+              <label for="q2a1">Security vendor feeds</label><br />
+              <input type="radio" id="q2a2" name="threat_q2" />
+              <label for="q2a2">Network bandwidth logs</label><br />
+              <input type="radio" id="q2a3" name="threat_q2" />
+              <label for="q2a3">Compressed data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is tactical threat intelligence?</p>
+            <form>
+              <input type="radio" id="q3a1" name="threat_q3" />
+              <label for="q3a1">Details on specific attack methods</label><br />
+              <input type="radio" id="q3a2" name="threat_q3" />
+              <label for="q3a2">Network speed optimization</label><br />
+              <input type="radio" id="q3a3" name="threat_q3" />
+              <label for="q3a3">Data encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is strategic threat intelligence?</p>
+            <form>
+              <input type="radio" id="q4a1" name="threat_q4" />
+              <label for="q4a1">High-level threat trends and risks</label><br />
+              <input type="radio" id="q4a2" name="threat_q4" />
+              <label for="q4a2">Network compression techniques</label><br />
+              <input type="radio" id="q4a3" name="threat_q4" />
+              <label for="q4a3">User authentication methods</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of threat intelligence?</p>
+            <form>
+              <input type="radio" id="q5a1" name="threat_q5" />
+              <label for="q5a1">Proactive threat prevention</label><br />
+              <input type="radio" id="q5a2" name="threat_q5" />
+              <label for="q5a2">Increased network speed</label><br />
+              <input type="radio" id="q5a3" name="threat_q5" />
+              <label for="q5a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is an Indicator of Compromise (IOC)?</p>
+            <form>
+              <input type="radio" id="q6a1" name="threat_q6" />
+              <label for="q6a1">Evidence of a security breach</label><br />
+              <input type="radio" id="q6a2" name="threat_q6" />
+              <label for="q6a2">Network encryption key</label><br />
+              <input type="radio" id="q6a3" name="threat_q6" />
+              <label for="q6a3">Data compression algorithm</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common use of threat intelligence?</p>
+            <form>
+              <input type="radio" id="q7a1" name="threat_q7" />
+              <label for="q7a1">Enhancing SIEM rules</label><br />
+              <input type="radio" id="q7a2" name="threat_q7" />
+              <label for="q7a2">Increasing bandwidth</label><br />
+              <input type="radio" id="q7a3" name="threat_q7" />
+              <label for="q7a3">Encrypting logs</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge of using threat intelligence?</p>
+            <form>
+              <input type="radio" id="q8a1" name="threat_q8" />
+              <label for="q8a1">Filtering relevant data</label><br />
+              <input type="radio" id="q8a2" name="threat_q8" />
+              <label for="q8a2">Increasing network speed</label><br />
+              <input type="radio" id="q8a3" name="threat_q8" />
+              <label for="q8a3">Compressing data</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is an example of an IOC?</p>
+            <form>
+              <input type="radio" id="q9a1" name="threat_q9" />
+              <label for="q9a1">Malicious IP address</label><br />
+              <input type="radio" id="q9a2" name="threat_q9" />
+              <label for="q9a2">Network bandwidth log</label><br />
+              <input type="radio" id="q9a3" name="threat_q9" />
+              <label for="q9a3">Encrypted user data</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for effective threat intelligence?</p>
+            <form>
+              <input type="radio" id="q10a1" name="threat_q10" />
+              <label for="q10a1">Timely and accurate data</label><br />
+              <input type="radio" id="q10a2" name="threat_q10" />
+              <label for="q10a2">Network compression</label><br />
+              <input type="radio" id="q10a3" name="threat_q10" />
+              <label for="q10a3">Data encryption</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Threat_Detection.js"></script>
+  </body>
+</html>

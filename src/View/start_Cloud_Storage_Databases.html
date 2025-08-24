@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Cloud Storage</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Cloud Storage
+              </li>
+              <li onclick="changeLesson(1)">
+                Lesson 2: Object, File, and Block Storage
+              </li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Introduction to Cloud Databases
+              </li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: SQL vs NoSQL in the Cloud
+              </li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Data Security & Backup Strategies
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Data Integration & Migration
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: Cloud Storage & Databases</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-cloud-storage" />
+          <label for="intro-cloud-storage" class="toggle">
+            Introduction to Cloud Storage <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is cloud storage?</p>
+            <form>
+              <input type="radio" id="q1a1" name="storage_q1" />
+              <label for="q1a1">Data stored on remote servers</label><br />
+              <input type="radio" id="q1a2" name="storage_q1" />
+              <label for="q1a2">Data on local drives</label><br />
+              <input type="radio" id="q1a3" name="storage_q1" />
+              <label for="q1a3">Data on user devices</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a benefit of cloud storage?</p>
+            <form>
+              <input type="radio" id="q2a1" name="storage_q2" />
+              <label for="q2a1">Scalability</label><br />
+              <input type="radio" id="q2a2" name="storage_q2" />
+              <label for="q2a2">Fixed capacity</label><br />
+              <input type="radio" id="q2a3" name="storage_q2" />
+              <label for="q2a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which is a common cloud storage provider?</p>
+            <form>
+              <input type="radio" id="q3a1" name="storage_q3" />
+              <label for="q3a1">Amazon S3</label><br />
+              <input type="radio" id="q3a2" name="storage_q3" />
+              <label for="q3a2">Microsoft Word</label><br />
+              <input type="radio" id="q3a3" name="storage_q3" />
+              <label for="q3a3">Trello</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does cloud storage enable?</p>
+            <form>
+              <input type="radio" id="q4a1" name="storage_q4" />
+              <label for="q4a1">Remote access</label><br />
+              <input type="radio" id="q4a2" name="storage_q4" />
+              <label for="q4a2">Local restrictions</label><br />
+              <input type="radio" id="q4a3" name="storage_q4" />
+              <label for="q4a3">Manual transfers</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a feature of cloud storage?</p>
+            <form>
+              <input type="radio" id="q5a1" name="storage_q5" />
+              <label for="q5a1">Data redundancy</label><br />
+              <input type="radio" id="q5a2" name="storage_q5" />
+              <label for="q5a2">Single copy</label><br />
+              <input type="radio" id="q5a3" name="storage_q5" />
+              <label for="q5a3">Local storage</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What supports cloud storage scalability?</p>
+            <form>
+              <input type="radio" id="q6a1" name="storage_q6" />
+              <label for="q6a1">Elastic storage</label><br />
+              <input type="radio" id="q6a2" name="storage_q6" />
+              <label for="q6a2">Fixed disks</label><br />
+              <input type="radio" id="q6a3" name="storage_q6" />
+              <label for="q6a3">Manual upgrades</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a cost model for cloud storage?</p>
+            <form>
+              <input type="radio" id="q7a1" name="storage_q7" />
+              <label for="q7a1">Pay-as-you-go</label><br />
+              <input type="radio" id="q7a2" name="storage_q7" />
+              <label for="q7a2">Fixed hardware</label><br />
+              <input type="radio" id="q7a3" name="storage_q7" />
+              <label for="q7a3">Local maintenance</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a security feature of cloud storage?</p>
+            <form>
+              <input type="radio" id="q8a1" name="storage_q8" />
+              <label for="q8a1">Encryption</label><br />
+              <input type="radio" id="q8a2" name="storage_q8" />
+              <label for="q8a2">Open access</label><br />
+              <input type="radio" id="q8a3" name="storage_q8" />
+              <label for="q8a3">Public keys</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a use case for cloud storage?</p>
+            <form>
+              <input type="radio" id="q9a1" name="storage_q9" />
+              <label for="q9a1">Backup and recovery</label><br />
+              <input type="radio" id="q9a2" name="storage_q9" />
+              <label for="q9a2">Local hosting</label><br />
+              <input type="radio" id="q9a3" name="storage_q9" />
+              <label for="q9a3">Manual updates</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What technology supports cloud storage?</p>
+            <form>
+              <input type="radio" id="q10a1" name="storage_q10" />
+              <label for="q10a1">Distributed systems</label><br />
+              <input type="radio" id="q10a2" name="storage_q10" />
+              <label for="q10a2">Local drives</label><br />
+              <input type="radio" id="q10a3" name="storage_q10" />
+              <label for="q10a3">Manual backups</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="storage-options" />
+          <label for="storage-options" class="toggle">
+            Object, File, and Block Storage
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is object storage used for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="options_q1" />
+              <label for="q1a1">Unstructured data</label><br />
+              <input type="radio" id="q1a2" name="options_q1" />
+              <label for="q1a2">Relational data</label><br />
+              <input type="radio" id="q1a3" name="options_q1" />
+              <label for="q1a3">Local files</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is an example of object storage?</p>
+            <form>
+              <input type="radio" id="q2a1" name="options_q2" />
+              <label for="q2a1">Amazon S3</label><br />
+              <input type="radio" id="q2a2" name="options_q2" />
+              <label for="q2a2">MySQL</label><br />
+              <input type="radio" id="q2a3" name="options_q2" />
+              <label for="q2a3">Oracle</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is file storage used for?</p>
+            <form>
+              <input type="radio" id="q3a1" name="options_q3" />
+              <label for="q3a1">Hierarchical data</label><br />
+              <input type="radio" id="q3a2" name="options_q3" />
+              <label for="q3a2">Structured data</label><br />
+              <input type="radio" id="q3a3" name="options_q3" />
+              <label for="q3a3">Key-value data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is an example of file storage?</p>
+            <form>
+              <input type="radio" id="q4a1" name="options_q4" />
+              <label for="q4a1">Amazon EFS</label><br />
+              <input type="radio" id="q4a2" name="options_q4" />
+              <label for="q4a2">MongoDB</label><br />
+              <input type="radio" id="q4a3" name="options_q4" />
+              <label for="q4a3">Redis</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is block storage used for?</p>
+            <form>
+              <input type="radio" id="q5a1" name="options_q5" />
+              <label for="q5a1">High-performance apps</label><br />
+              <input type="radio" id="q5a2" name="options_q5" />
+              <label for="q5a2">Unstructured data</label><br />
+              <input type="radio" id="q5a3" name="options_q5" />
+              <label for="q5a3">Document data</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is an example of block storage?</p>
+            <form>
+              <input type="radio" id="q6a1" name="options_q6" />
+              <label for="q6a1">Amazon EBS</label><br />
+              <input type="radio" id="q6a2" name="options_q6" />
+              <label for="q6a2">DynamoDB</label><br />
+              <input type="radio" id="q6a3" name="options_q6" />
+              <label for="q6a3">Cassandra</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which storage type is best for backups?</p>
+            <form>
+              <input type="radio" id="q7a1" name="options_q7" />
+              <label for="q7a1">Object storage</label><br />
+              <input type="radio" id="q7a2" name="options_q7" />
+              <label for="q7a2">File storage</label><br />
+              <input type="radio" id="q7a3" name="options_q7" />
+              <label for="q7a3">Block storage</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which storage type is best for databases?</p>
+            <form>
+              <input type="radio" id="q8a1" name="options_q8" />
+              <label for="q8a1">Block storage</label><br />
+              <input type="radio" id="q8a2" name="options_q8" />
+              <label for="q8a2">Object storage</label><br />
+              <input type="radio" id="q8a3" name="options_q8" />
+              <label for="q8a3">File storage</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which storage type is best for shared files?</p>
+            <form>
+              <input type="radio" id="q9a1" name="options_q9" />
+              <label for="q9a1">File storage</label><br />
+              <input type="radio" id="q9a2" name="options_q9" />
+              <label for="q9a2">Object storage</label><br />
+              <input type="radio" id="q9a3" name="options_q9" />
+              <label for="q9a3">Block storage</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a feature of object storage?</p>
+            <form>
+              <input type="radio" id="q10a1" name="options_q10" />
+              <label for="q10a1">Metadata tagging</label><br />
+              <input type="radio" id="q10a2" name="options_q10" />
+              <label for="q10a2">Relational queries</label><br />
+              <input type="radio" id="q10a3" name="options_q10" />
+              <label for="q10a3">Local access</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-cloud-databases" />
+          <label for="intro-cloud-databases" class="toggle">
+            Introduction to Cloud Databases
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a cloud database?</p>
+            <form>
+              <input type="radio" id="q1a1" name="db_q1" />
+              <label for="q1a1">Database hosted on cloud</label><br />
+              <input type="radio" id="q1a2" name="db_q1" />
+              <label for="q1a2">Local database</label><br />
+              <input type="radio" id="q1a3" name="db_q1" />
+              <label for="q1a3">User device database</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a benefit of cloud databases?</p>
+            <form>
+              <input type="radio" id="q2a1" name="db_q2" />
+              <label for="q2a1">Managed services</label><br />
+              <input type="radio" id="q2a2" name="db_q2" />
+              <label for="q2a2">Manual updates</label><br />
+              <input type="radio" id="q2a3" name="db_q2" />
+              <label for="q2a3">Local storage</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which is a cloud database service?</p>
+            <form>
+              <input type="radio" id="q3a1" name="db_q3" />
+              <label for="q3a1">Amazon RDS</label><br />
+              <input type="radio" id="q3a2" name="db_q3" />
+              <label for="q3a2">Google Docs</label><br />
+              <input type="radio" id="q3a3" name="db_q3" />
+              <label for="q3a3">Slack</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does a cloud database provide?</p>
+            <form>
+              <input type="radio" id="q4a1" name="db_q4" />
+              <label for="q4a1">Scalable storage</label><br />
+              <input type="radio" id="q4a2" name="db_q4" />
+              <label for="q4a2">Fixed capacity</label><br />
+              <input type="radio" id="q4a3" name="db_q4" />
+              <label for="q4a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a feature of cloud databases?</p>
+            <form>
+              <input type="radio" id="q5a1" name="db_q5" />
+              <label for="q5a1">Auto-scaling</label><br />
+              <input type="radio" id="q5a2" name="db_q5" />
+              <label for="q5a2">Local access</label><br />
+              <input type="radio" id="q5a3" name="db_q5" />
+              <label for="q5a3">Manual upgrades</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What supports cloud database reliability?</p>
+            <form>
+              <input type="radio" id="q6a1" name="db_q6" />
+              <label for="q6a1">Replication</label><br />
+              <input type="radio" id="q6a2" name="db_q6" />
+              <label for="q6a2">Single copy</label><br />
+              <input type="radio" id="q6a3" name="db_q6" />
+              <label for="q6a3">Local drives</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a security feature of cloud databases?</p>
+            <form>
+              <input type="radio" id="q7a1" name="db_q7" />
+              <label for="q7a1">Access controls</label><br />
+              <input type="radio" id="q7a2" name="db_q7" />
+              <label for="q7a2">Open access</label><br />
+              <input type="radio" id="q7a3" name="db_q7" />
+              <label for="q7a3">Public keys</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a use case for cloud databases?</p>
+            <form>
+              <input type="radio" id="q8a1" name="db_q8" />
+              <label for="q8a1">Web applications</label><br />
+              <input type="radio" id="q8a2" name="db_q8" />
+              <label for="q8a2">Local backups</label><br />
+              <input type="radio" id="q8a3" name="db_q8" />
+              <label for="q8a3">Manual updates</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What supports cloud database performance?</p>
+            <form>
+              <input type="radio" id="q9a1" name="db_q9" />
+              <label for="q9a1">Indexing</label><br />
+              <input type="radio" id="q9a2" name="db_q9" />
+              <label for="q9a2">Local storage</label><br />
+              <input type="radio" id="q9a3" name="db_q9" />
+              <label for="q9a3">Manual queries</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a cost model for cloud databases?</p>
+            <form>
+              <input type="radio" id="q10a1" name="db_q10" />
+              <label for="q10a1">Pay-per-use</label><br />
+              <input type="radio" id="q10a2" name="db_q10" />
+              <label for="q10a2">Fixed hardware</label><br />
+              <input type="radio" id="q10a3" name="db_q10" />
+              <label for="q10a3">Local maintenance</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="sql-vs-nosql" />
+          <label for="sql-vs-nosql" class="toggle">
+            SQL vs NoSQL in the Cloud <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a feature of SQL databases?</p>
+            <form>
+              <input type="radio" id="q1a1" name="sql_q1" />
+              <label for="q1a1">Structured data</label><br />
+              <input type="radio" id="q1a2" name="sql_q1" />
+              <label for="q1a2">Unstructured data</label><br />
+              <input type="radio" id="q1a3" name="sql_q1" />
+              <label for="q1a3">Key-value data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is an example of a SQL database?</p>
+            <form>
+              <input type="radio" id="q2a1" name="sql_q2" />
+              <label for="q2a1">PostgreSQL</label><br />
+              <input type="radio" id="q2a2" name="sql_q2" />
+              <label for="q2a2">MongoDB</label><br />
+              <input type="radio" id="q2a3" name="sql_q2" />
+              <label for="q2a3">DynamoDB</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a feature of NoSQL databases?</p>
+            <form>
+              <input type="radio" id="q3a1" name="sql_q3" />
+              <label for="q3a1">Flexible schemas</label><br />
+              <input type="radio" id="q3a2" name="sql_q3" />
+              <label for="q3a2">Fixed schemas</label><br />
+              <input type="radio" id="q3a3" name="sql_q3" />
+              <label for="q3a3">Relational tables</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is an example of a NoSQL database?</p>
+            <form>
+              <input type="radio" id="q4a1" name="sql_q4" />
+              <label for="q4a1">MongoDB</label><br />
+              <input type="radio" id="q4a2" name="sql_q4" />
+              <label for="q4a2">MySQL</label><br />
+              <input type="radio" id="q4a3" name="sql_q4" />
+              <label for="q4a3">Oracle</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which is best for structured data?</p>
+            <form>
+              <input type="radio" id="q5a1" name="sql_q5" />
+              <label for="q5a1">SQL</label><br />
+              <input type="radio" id="q5a2" name="sql_q5" />
+              <label for="q5a2">NoSQL</label><br />
+              <input type="radio" id="q5a3" name="sql_q5" />
+              <label for="q5a3">File storage</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which is best for unstructured data?</p>
+            <form>
+              <input type="radio" id="q6a1" name="sql_q6" />
+              <label for="q6a1">NoSQL</label><br />
+              <input type="radio" id="q6a2" name="sql_q6" />
+              <label for="q6a2">SQL</label><br />
+              <input type="radio" id="q6a3" name="sql_q6" />
+              <label for="q6a3">Block storage</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a SQL database use case?</p>
+            <form>
+              <input type="radio" id="q7a1" name="sql_q7" />
+              <label for="q7a1">Financial systems</label><br />
+              <input type="radio" id="q7a2" name="sql_q7" />
+              <label for="q7a2">Social media</label><br />
+              <input type="radio" id="q7a3" name="sql_q7" />
+              <label for="q7a3">IoT data</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a NoSQL database use case?</p>
+            <form>
+              <input type="radio" id="q8a1" name="sql_q8" />
+              <label for="q8a1">Real-time analytics</label><br />
+              <input type="radio" id="q8a2" name="sql_q8" />
+              <label for="q8a2">Static reports</label><br />
+              <input type="radio" id="q8a3" name="sql_q8" />
+              <label for="q8a3">Local backups</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which supports complex queries better?</p>
+            <form>
+              <input type="radio" id="q9a1" name="sql_q9" />
+              <label for="q9a1">SQL</label><br />
+              <input type="radio" id="q9a2" name="sql_q9" />
+              <label for="q9a2">NoSQL</label><br />
+              <input type="radio" id="q9a3" name="sql_q9" />
+              <label for="q9a3">File storage</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which scales horizontally better?</p>
+            <form>
+              <input type="radio" id="q10a1" name="sql_q10" />
+              <label for="q10a1">NoSQL</label><br />
+              <input type="radio" id="q10a2" name="sql_q10" />
+              <label for="q10a2">SQL</label><br />
+              <input type="radio" id="q10a3" name="sql_q10" />
+              <label for="q10a3">Block storage</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="security-backup" />
+          <label for="security-backup" class="toggle">
+            Data Security & Backup Strategies
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a key security practice?</p>
+            <form>
+              <input type="radio" id="q1a1" name="sec_q1" />
+              <label for="q1a1">Data encryption</label><br />
+              <input type="radio" id="q1a2" name="sec_q1" />
+              <label for="q1a2">Open access</label><br />
+              <input type="radio" id="q1a3" name="sec_q1" />
+              <label for="q1a3">Public keys</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What protects data in transit?</p>
+            <form>
+              <input type="radio" id="q2a1" name="sec_q2" />
+              <label for="q2a1">TLS/SSL</label><br />
+              <input type="radio" id="q2a2" name="sec_q2" />
+              <label for="q2a2">Open ports</label><br />
+              <input type="radio" id="q2a3" name="sec_q2" />
+              <label for="q2a3">Local drives</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a backup strategy?</p>
+            <form>
+              <input type="radio" id="q3a1" name="sec_q3" />
+              <label for="q3a1">Regular snapshots</label><br />
+              <input type="radio" id="q3a2" name="sec_q3" />
+              <label for="q3a2">Manual copies</label><br />
+              <input type="radio" id="q3a3" name="sec_q3" />
+              <label for="q3a3">Single copy</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a benefit of backups?</p>
+            <form>
+              <input type="radio" id="q4a1" name="sec_q4" />
+              <label for="q4a1">Data recovery</label><br />
+              <input type="radio" id="q4a2" name="sec_q4" />
+              <label for="q4a2">Data loss</label><br />
+              <input type="radio" id="q4a3" name="sec_q4" />
+              <label for="q4a3">Manual updates</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a security feature?</p>
+            <form>
+              <input type="radio" id="q5a1" name="sec_q5" />
+              <label for="q5a1">IAM roles</label><br />
+              <input type="radio" id="q5a2" name="sec_q5" />
+              <label for="q5a2">Open access</label><br />
+              <input type="radio" id="q5a3" name="sec_q5" />
+              <label for="q5a3">Public keys</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a backup storage option?</p>
+            <form>
+              <input type="radio" id="q6a1" name="sec_q6" />
+              <label for="q6a1">Object storage</label><br />
+              <input type="radio" id="q6a2" name="sec_q6" />
+              <label for="q6a2">Local drives</label><br />
+              <input type="radio" id="q6a3" name="sec_q6" />
+              <label for="q6a3">Manual copies</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What ensures backup reliability?</p>
+            <form>
+              <input type="radio" id="q7a1" name="sec_q7" />
+              <label for="q7a1">Geo-redundancy</label><br />
+              <input type="radio" id="q7a2" name="sec_q7" />
+              <label for="q7a2">Single region</label><br />
+              <input type="radio" id="q7a3" name="sec_q7" />
+              <label for="q7a3">Local storage</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a security audit tool?</p>
+            <form>
+              <input type="radio" id="q8a1" name="sec_q8" />
+              <label for="q8a1">AWS CloudTrail</label><br />
+              <input type="radio" id="q8a2" name="sec_q8" />
+              <label for="q8a2">Google Sheets</label><br />
+              <input type="radio" id="q8a3" name="sec_q8" />
+              <label for="q8a3">Trello</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a backup schedule example?</p>
+            <form>
+              <input type="radio" id="q9a1" name="sec_q9" />
+              <label for="q9a1">Daily incremental</label><br />
+              <input type="radio" id="q9a2" name="sec_q9" />
+              <label for="q9a2">Manual copies</label><br />
+              <input type="radio" id="q9a3" name="sec_q9" />
+              <label for="q9a3">Single backup</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a security compliance standard?</p>
+            <form>
+              <input type="radio" id="q10a1" name="sec_q10" />
+              <label for="q10a1">GDPR</label><br />
+              <input type="radio" id="q10a2" name="sec_q10" />
+              <label for="q10a2">Local laws</label><br />
+              <input type="radio" id="q10a3" name="sec_q10" />
+              <label for="q10a3">Open access</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="data-integration" />
+          <label for="data-integration" class="toggle">
+            Data Integration & Migration <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is data integration?</p>
+            <form>
+              <input type="radio" id="q1a1" name="int_q1" />
+              <label for="q1a1">Combining data sources</label><br />
+              <input type="radio" id="q1a2" name="int_q1" />
+              <label for="q1a2">Local storage</label><br />
+              <input type="radio" id="q1a3" name="int_q1" />
+              <label for="q1a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is data migration?</p>
+            <form>
+              <input type="radio" id="q2a1" name="int_q2" />
+              <label for="q2a1">Moving data to cloud</label><br />
+              <input type="radio" id="q2a2" name="int_q2" />
+              <label for="q2a2">Local storage</label><br />
+              <input type="radio" id="q2a3" name="int_q2" />
+              <label for="q2a3">Manual copies</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a data integration tool?</p>
+            <form>
+              <input type="radio" id="q3a1" name="int_q3" />
+              <label for="q3a1">Apache Kafka</label><br />
+              <input type="radio" id="q3a2" name="int_q3" />
+              <label for="q3a2">Microsoft Word</label><br />
+              <input type="radio" id="q3a3" name="int_q3" />
+              <label for="q3a3">Slack</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a data migration tool?</p>
+            <form>
+              <input type="radio" id="q4a1" name="int_q4" />
+              <label for="q4a1">AWS DMS</label><br />
+              <input type="radio" id="q4a2" name="int_q4" />
+              <label for="q4a2">Google Docs</label><br />
+              <input type="radio" id="q4a3" name="int_q4" />
+              <label for="q4a3">Trello</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of data integration?</p>
+            <form>
+              <input type="radio" id="q5a1" name="int_q5" />
+              <label for="q5a1">Unified data view</label><br />
+              <input type="radio" id="q5a2" name="int_q5" />
+              <label for="q5a2">Data silos</label><br />
+              <input type="radio" id="q5a3" name="int_q5" />
+              <label for="q5a3">Manual updates</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a benefit of data migration?</p>
+            <form>
+              <input type="radio" id="q6a1" name="int_q6" />
+              <label for="q6a1">Cloud scalability</label><br />
+              <input type="radio" id="q6a2" name="int_q6" />
+              <label for="q6a2">Local limits</label><br />
+              <input type="radio" id="q6a3" name="int_q6" />
+              <label for="q6a3">Manual transfers</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a challenge in data migration?</p>
+            <form>
+              <input type="radio" id="q7a1" name="int_q7" />
+              <label for="q7a1">Data compatibility</label><br />
+              <input type="radio" id="q7a2" name="int_q7" />
+              <label for="q7a2">Local storage</label><br />
+              <input type="radio" id="q7a3" name="int_q7" />
+              <label for="q7a3">Manual backups</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What ensures migration success?</p>
+            <form>
+              <input type="radio" id="q8a1" name="int_q8" />
+              <label for="q8a1">Testing</label><br />
+              <input type="radio" id="q8a2" name="int_q8" />
+              <label for="q8a2">Manual copies</label><br />
+              <input type="radio" id="q8a3" name="int_q8" />
+              <label for="q8a3">Local drives</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a data integration pattern?</p>
+            <form>
+              <input type="radio" id="q9a1" name="int_q9" />
+              <label for="q9a1">ETL process</label><br />
+              <input type="radio" id="q9a2" name="int_q9" />
+              <label for="q9a2">Manual updates</label><br />
+              <input type="radio" id="q9a3" name="int_q9" />
+              <label for="q9a3">Local storage</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a security consideration?</p>
+            <form>
+              <input type="radio" id="q10a1" name="int_q10" />
+              <label for="q10a1">Data encryption</label><br />
+              <input type="radio" id="q10a2" name="int_q10" />
+              <label for="q10a2">Open access</label><br />
+              <input type="radio" id="q10a3" name="int_q10" />
+              <label for="q10a3">Public keys</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+  </body>
+</html>

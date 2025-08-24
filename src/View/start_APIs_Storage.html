@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+ 
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+             
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to APIs</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to APIs
+              </li>
+              <li onclick="changeLesson(1)">
+                Lesson 2: Fetching Data from APIs
+              </li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Handling API Responses
+              </li>
+              <li onclick="changeLesson(3)">Lesson 4: Using Local Storage</li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Session Storage Basics
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Advanced API Integration
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: APIs & Storage</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-apis" />
+          <label for="intro-apis" class="toggle">
+            Introduction to APIs <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does API stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ia_q1" />
+              <label for="q1a1">Application Programming Interface</label><br />
+              <input type="radio" id="q1a2" name="ia_q1" />
+              <label for="q1a2">Application Process Integration</label><br />
+              <input type="radio" id="q1a3" name="ia_q1" />
+              <label for="q1a3">Automated Program Interface</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the primary function of an API?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ia_q2" />
+              <label for="q2a1">Enable communication between systems</label
+              ><br />
+              <input type="radio" id="q2a2" name="ia_q2" />
+              <label for="q2a2">Store data locally</label><br />
+              <input type="radio" id="q2a3" name="ia_q2" />
+              <label for="q2a3">Render UI components</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What format is commonly used for API data?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ia_q3" />
+              <label for="q3a1">JSON</label><br />
+              <input type="radio" id="q3a2" name="ia_q3" />
+              <label for="q3a2">HTML</label><br />
+              <input type="radio" id="q3a3" name="ia_q3" />
+              <label for="q3a3">CSS</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a REST API?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ia_q4" />
+              <label for="q4a1">API using HTTP methods</label><br />
+              <input type="radio" id="q4a2" name="ia_q4" />
+              <label for="q4a2">Local storage system</label><br />
+              <input type="radio" id="q4a3" name="ia_q4" />
+              <label for="q4a3">UI rendering engine</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is an API endpoint?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ia_q5" />
+              <label for="q5a1">Specific URL for API requests</label><br />
+              <input type="radio" id="q5a2" name="ia_q5" />
+              <label for="q5a2">Database table</label><br />
+              <input type="radio" id="q5a3" name="ia_q5" />
+              <label for="q5a3">CSS selector</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What HTTP method retrieves data?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ia_q6" />
+              <label for="q6a1">GET</label><br />
+              <input type="radio" id="q6a2" name="ia_q6" />
+              <label for="q6a2">POST</label><br />
+              <input type="radio" id="q6a3" name="ia_q6" />
+              <label for="q6a3">DELETE</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is an API key used for?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ia_q7" />
+              <label for="q7a1">Authentication</label><br />
+              <input type="radio" id="q7a2" name="ia_q7" />
+              <label for="q7a2">Data storage</label><br />
+              <input type="radio" id="q7a3" name="ia_q7" />
+              <label for="q7a3">UI styling</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a common API protocol?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ia_q8" />
+              <label for="q8a1">HTTP</label><br />
+              <input type="radio" id="q8a2" name="ia_q8" />
+              <label for="q8a2">FTP</label><br />
+              <input type="radio" id="q8a3" name="ia_q8" />
+              <label for="q8a3">SMTP</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does an API response typically include?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ia_q9" />
+              <label for="q9a1">Status code</label><br />
+              <input type="radio" id="q9a2" name="ia_q9" />
+              <label for="q9a2">HTML template</label><br />
+              <input type="radio" id="q9a3" name="ia_q9" />
+              <label for="q9a3">CSS file</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a benefit of using APIs?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ia_q10" />
+              <label for="q10a1">Interoperability</label><br />
+              <input type="radio" id="q10a2" name="ia_q10" />
+              <label for="q10a2">Local storage</label><br />
+              <input type="radio" id="q10a3" name="ia_q10" />
+              <label for="q10a3">UI rendering</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="fetching-data" />
+          <label for="fetching-data" class="toggle">
+            Fetching Data from APIs <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What JavaScript method fetches API data?</p>
+            <form>
+              <input type="radio" id="q1a1" name="fd_q1" />
+              <label for="q1a1">fetch()</label><br />
+              <input type="radio" id="q1a2" name="fd_q1" />
+              <label for="q1a2">getElementById()</label><br />
+              <input type="radio" id="q1a3" name="fd_q1" />
+              <label for="q1a3">querySelector()</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does fetch() return?</p>
+            <form>
+              <input type="radio" id="q2a1" name="fd_q2" />
+              <label for="q2a1">Promise</label><br />
+              <input type="radio" id="q2a2" name="fd_q2" />
+              <label for="q2a2">Array</label><br />
+              <input type="radio" id="q2a3" name="fd_q2" />
+              <label for="q2a3">String</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What keyword handles asynchronous operations?</p>
+            <form>
+              <input type="radio" id="q3a1" name="fd_q3" />
+              <label for="q3a1">async</label><br />
+              <input type="radio" id="q3a2" name="fd_q3" />
+              <label for="q3a2">sync</label><br />
+              <input type="radio" id="q3a3" name="fd_q3" />
+              <label for="q3a3">static</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is used with async functions?</p>
+            <form>
+              <input type="radio" id="q4a1" name="fd_q4" />
+              <label for="q4a1">await</label><br />
+              <input type="radio" id="q4a2" name="fd_q4" />
+              <label for="q4a2">return</label><br />
+              <input type="radio" id="q4a3" name="fd_q4" />
+              <label for="q4a3">break</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What HTTP method is used in fetch() for data retrieval?</p>
+            <form>
+              <input type="radio" id="q5a1" name="fd_q5" />
+              <label for="q5a1">GET</label><br />
+              <input type="radio" id="q5a2" name="fd_q5" />
+              <label for="q5a2">POST</label><br />
+              <input type="radio" id="q5a3" name="fd_q5" />
+              <label for="q5a3">PUT</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What library can replace fetch()?</p>
+            <form>
+              <input type="radio" id="q6a1" name="fd_q6" />
+              <label for="q6a1">Axios</label><br />
+              <input type="radio" id="q6a2" name="fd_q6" />
+              <label for="q6a2">jQuery</label><br />
+              <input type="radio" id="q6a3" name="fd_q6" />
+              <label for="q6a3">React</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What specifies the API endpoint in fetch()?</p>
+            <form>
+              <input type="radio" id="q7a1" name="fd_q7" />
+              <label for="q7a1">URL</label><br />
+              <input type="radio" id="q7a2" name="fd_q7" />
+              <label for="q7a2">HTML tag</label><br />
+              <input type="radio" id="q7a3" name="fd_q7" />
+              <label for="q7a3">CSS class</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What handles fetch() errors?</p>
+            <form>
+              <input type="radio" id="q8a1" name="fd_q8" />
+              <label for="q8a1">try/catch</label><br />
+              <input type="radio" id="q8a2" name="fd_q8" />
+              <label for="q8a2">if/else</label><br />
+              <input type="radio" id="q8a3" name="fd_q8" />
+              <label for="q8a3">for loop</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is included in a fetch() request?</p>
+            <form>
+              <input type="radio" id="q9a1" name="fd_q9" />
+              <label for="q9a1">Headers</label><br />
+              <input type="radio" id="q9a2" name="fd_q9" />
+              <label for="q9a2">Styles</label><br />
+              <input type="radio" id="q9a3" name="fd_q9" />
+              <label for="q9a3">Templates</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What improves fetch() performance?</p>
+            <form>
+              <input type="radio" id="q10a1" name="fd_q10" />
+              <label for="q10a1">Caching</label><br />
+              <input type="radio" id="q10a2" name="fd_q10" />
+              <label for="q10a2">Inlining</label><br />
+              <input type="radio" id="q10a3" name="fd_q10" />
+              <label for="q10a3">Bundling</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="handling-responses" />
+          <label for="handling-responses" class="toggle">
+            Handling API Responses <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What indicates a successful API response?</p>
+            <form>
+              <input type="radio" id="q1a1" name="hr_q1" />
+              <label for="q1a1">200 OK</label><br />
+              <input type="radio" id="q1a2" name="hr_q1" />
+              <label for="q1a2">404 Not Found</label><br />
+              <input type="radio" id="q1a3" name="hr_q1" />
+              <label for="q1a3">500 Internal Server Error</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>How is JSON data accessed from a response?</p>
+            <form>
+              <input type="radio" id="q2a1" name="hr_q2" />
+              <label for="q2a1">response.json()</label><br />
+              <input type="radio" id="q2a2" name="hr_q2" />
+              <label for="q2a2">response.text()</label><br />
+              <input type="radio" id="q2a3" name="hr_q2" />
+              <label for="q2a3">response.html()</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What handles response errors?</p>
+            <form>
+              <input type="radio" id="q3a1" name="hr_q3" />
+              <label for="q3a1">try/catch</label><br />
+              <input type="radio" id="q3a2" name="hr_q3" />
+              <label for="q3a2">if/else</label><br />
+              <input type="radio" id="q3a3" name="hr_q3" />
+              <label for="q3a3">while loop</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a common API error code?</p>
+            <form>
+              <input type="radio" id="q4a1" name="hr_q4" />
+              <label for="q4a1">401 Unauthorized</label><br />
+              <input type="radio" id="q4a2" name="hr_q4" />
+              <label for="q4a2">200 OK</label><br />
+              <input type="radio" id="q4a3" name="hr_q4" />
+              <label for="q4a3">201 Created</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What checks response status?</p>
+            <form>
+              <input type="radio" id="q5a1" name="hr_q5" />
+              <label for="q5a1">response.ok</label><br />
+              <input type="radio" id="q5a2" name="hr_q5" />
+              <label for="q5a2">response.data</label><br />
+              <input type="radio" id="q5a3" name="hr_q5" />
+              <label for="q5a3">response.style</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What processes large API responses?</p>
+            <form>
+              <input type="radio" id="q6a1" name="hr_q6" />
+              <label for="q6a1">Pagination</label><br />
+              <input type="radio" id="q6a2" name="hr_q6" />
+              <label for="q6a2">Styling</label><br />
+              <input type="radio" id="q6a3" name="hr_q6" />
+              <label for="q6a3">Bundling</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is used to parse response data?</p>
+            <form>
+              <input type="radio" id="q7a1" name="hr_q7" />
+              <label for="q7a1">JSON.parse()</label><br />
+              <input type="radio" id="q7a2" name="hr_q7" />
+              <label for="q7a2">XML.parse()</label><br />
+              <input type="radio" id="q7a3" name="hr_q7" />
+              <label for="q7a3">CSS.parse()</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What indicates a client error?</p>
+            <form>
+              <input type="radio" id="q8a1" name="hr_q8" />
+              <label for="q8a1">400 Bad Request</label><br />
+              <input type="radio" id="q8a2" name="hr_q8" />
+              <label for="q8a2">200 OK</label><br />
+              <input type="radio" id="q8a3" name="hr_q8" />
+              <label for="q8a3">201 Created</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What retries failed API requests?</p>
+            <form>
+              <input type="radio" id="q9a1" name="hr_q9" />
+              <label for="q9a1">Retry logic</label><br />
+              <input type="radio" id="q9a2" name="hr_q9" />
+              <label for="q9a2">CSS reset</label><br />
+              <input type="radio" id="q9a3" name="hr_q9" />
+              <label for="q9a3">HTML reload</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What improves response handling?</p>
+            <form>
+              <input type="radio" id="q10a1" name="hr_q10" />
+              <label for="q10a1">Error boundaries</label><br />
+              <input type="radio" id="q10a2" name="hr_q10" />
+              <label for="q10a2">Style boundaries</label><br />
+              <input type="radio" id="q10a3" name="hr_q10" />
+              <label for="q10a3">Data boundaries</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="local-storage" />
+          <label for="local-storage" class="toggle">
+            Using Local Storage <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is localStorage?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ls_q1" />
+              <label for="q1a1">Browser storage for key-value pairs</label
+              ><br />
+              <input type="radio" id="q1a2" name="ls_q1" />
+              <label for="q1a2">Server database</label><br />
+              <input type="radio" id="q1a3" name="ls_q1" />
+              <label for="q1a3">UI component</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>How is data saved in localStorage?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ls_q2" />
+              <label for="q2a1">localStorage.setItem()</label><br />
+              <input type="radio" id="q2a2" name="ls_q2" />
+              <label for="q2a2">localStorage.getItem()</label><br />
+              <input type="radio" id="q2a3" name="ls_q2" />
+              <label for="q2a3">localStorage.removeItem()</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>How is data retrieved from localStorage?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ls_q3" />
+              <label for="q3a1">localStorage.getItem()</label><br />
+              <input type="radio" id="q3a2" name="ls_q3" />
+              <label for="q3a2">localStorage.setItem()</label><br />
+              <input type="radio" id="q3a3" name="ls_q3" />
+              <label for="q3a3">localStorage.clear()</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the storage limit for localStorage?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ls_q4" />
+              <label for="q4a1">5-10 MB</label><br />
+              <input type="radio" id="q4a2" name="ls_q4" />
+              <label for="q4a2">1 GB</label><br />
+              <input type="radio" id="q4a3" name="ls_q4" />
+              <label for="q4a3">Unlimited</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What data type does localStorage store?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ls_q5" />
+              <label for="q5a1">Strings</label><br />
+              <input type="radio" id="q5a2" name="ls_q5" />
+              <label for="q5a2">Numbers</label><br />
+              <input type="radio" id="q5a3" name="ls_q5" />
+              <label for="q5a3">Objects</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>How is localStorage data cleared?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ls_q6" />
+              <label for="q6a1">localStorage.clear()</label><br />
+              <input type="radio" id="q6a2" name="ls_q6" />
+              <label for="q6a2">localStorage.setItem()</label><br />
+              <input type="radio" id="q6a3" name="ls_q6" />
+              <label for="q6a3">localStorage.getItem()</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>How is a single item removed from localStorage?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ls_q7" />
+              <label for="q7a1">localStorage.removeItem()</label><br />
+              <input type="radio" id="q7a2" name="ls_q7" />
+              <label for="q7a2">localStorage.clear()</label><br />
+              <input type="radio" id="q7a3" name="ls_q7" />
+              <label for="q7a3">localStorage.setItem()</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What persists localStorage data?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ls_q8" />
+              <label for="q8a1">Until cleared</label><br />
+              <input type="radio" id="q8a2" name="ls_q8" />
+              <label for="q8a2">Until session ends</label><br />
+              <input type="radio" id="q8a3" name="ls_q8" />
+              <label for="q8a3">For 24 hours</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>How are objects stored in localStorage?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ls_q9" />
+              <label for="q9a1">JSON.stringify()</label><br />
+              <input type="radio" id="q9a2" name="ls_q9" />
+              <label for="q9a2">JSON.parse()</label><br />
+              <input type="radio" id="q9a3" name="ls_q9" />
+              <label for="q9a3">JSON.clone()</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a use case for localStorage?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ls_q10" />
+              <label for="q10a1">Caching API data</label><br />
+              <input type="radio" id="q10a2" name="ls_q10" />
+              <label for="q10a2">Rendering UI</label><br />
+              <input type="radio" id="q10a3" name="ls_q10" />
+              <label for="q10a3">Server processing</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="session-storage" />
+          <label for="session-storage" class="toggle">
+            Session Storage Basics <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is sessionStorage?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ss_q1" />
+              <label for="q1a1">Browser storage for session</label><br />
+              <input type="radio" id="q1a2" name="ss_q1" />
+              <label for="q1a2">Server database</label><br />
+              <input type="radio" id="q1a3" name="ss_q1" />
+              <label for="q1a3">UI component</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>How is data saved in sessionStorage?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ss_q2" />
+              <label for="q2a1">sessionStorage.setItem()</label><br />
+              <input type="radio" id="q2a2" name="ss_q2" />
+              <label for="q2a2">sessionStorage.getItem()</label><br />
+              <input type="radio" id="q2a3" name="ss_q2" />
+              <label for="q2a3">sessionStorage.removeItem()</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>How is data retrieved from sessionStorage?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ss_q3" />
+              <label for="q3a1">sessionStorage.getItem()</label><br />
+              <input type="radio" id="q3a2" name="ss_q3" />
+              <label for="q3a2">sessionStorage.setItem()</label><br />
+              <input type="radio" id="q3a3" name="ss_q3" />
+              <label for="q3a3">sessionStorage.clear()</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>When is sessionStorage cleared?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ss_q4" />
+              <label for="q4a1">When tab closes</label><br />
+              <input type="radio" id="q4a2" name="ss_q4" />
+              <label for="q4a2">When browser closes</label><br />
+              <input type="radio" id="q4a3" name="ss_q4" />
+              <label for="q4a3">Manually only</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What data type does sessionStorage store?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ss_q5" />
+              <label for="q5a1">Strings</label><br />
+              <input type="radio" id="q5a2" name="ss_q5" />
+              <label for="q5a2">Numbers</label><br />
+              <input type="radio" id="q5a3" name="ss_q5" />
+              <label for="q5a3">Objects</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>How is sessionStorage data cleared?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ss_q6" />
+              <label for="q6a1">sessionStorage.clear()</label><br />
+              <input type="radio" id="q6a2" name="ss_q6" />
+              <label for="q6a2">sessionStorage.setItem()</label><br />
+              <input type="radio" id="q6a3" name="ss_q6" />
+              <label for="q6a3">sessionStorage.getItem()</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>How is a single item removed from sessionStorage?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ss_q7" />
+              <label for="q7a1">sessionStorage.removeItem()</label><br />
+              <input type="radio" id="q7a2" name="ss_q7" />
+              <label for="q7a2">sessionStorage.clear()</label><br />
+              <input type="radio" id="q7a3" name="ss_q7" />
+              <label for="q7a3">sessionStorage.setItem()</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a key difference from localStorage?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ss_q8" />
+              <label for="q8a1">Session-based lifespan</label><br />
+              <input type="radio" id="q8a2" name="ss_q8" />
+              <label for="q8a2">Larger storage capacity</label><br />
+              <input type="radio" id="q8a3" name="ss_q8" />
+              <label for="q8a3">Object storage</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>How are objects stored in sessionStorage?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ss_q9" />
+              <label for="q9a1">JSON.stringify()</label><br />
+              <input type="radio" id="q9a2" name="ss_q9" />
+              <label for="q9a2">JSON.parse()</label><br />
+              <input type="radio" id="q9a3" name="ss_q9" />
+              <label for="q9a3">JSON.clone()</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a use case for sessionStorage?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ss_q10" />
+              <label for="q10a1">Temporary form data</label><br />
+              <input type="radio" id="q10a2" name="ss_q10" />
+              <label for="q10a2">Permanent user data</label><br />
+              <input type="radio" id="q10a3" name="ss_q10" />
+              <label for="q10a3">Server processing</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="advanced-apis" />
+          <label for="advanced-apis" class="toggle">
+            Advanced API Integration <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is GraphQL?</p>
+            <form>
+              <input type="radio" id="q1a1" name="aai_q1" />
+              <label for="q1a1">Query language for APIs</label><br />
+              <input type="radio" id="q1a2" name="aai_q1" />
+              <label for="q1a2">Local storage system</label><br />
+              <input type="radio" id="q1a3" name="aai_q1" />
+              <label for="q1a3">UI framework</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is OAuth used for?</p>
+            <form>
+              <input type="radio" id="q2a1" name="aai_q2" />
+              <label for="q2a1">User authentication</label><br />
+              <input type="radio" id="q2a2" name="aai_q2" />
+              <label for="q2a2">Data storage</label><br />
+              <input type="radio" id="q2a3" name="aai_q2" />
+              <label for="q2a3">UI rendering</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What improves API security?</p>
+            <form>
+              <input type="radio" id="q3a1" name="aai_q3" />
+              <label for="q3a1">CORS</label><br />
+              <input type="radio" id="q3a2" name="aai_q3" />
+              <label for="q3a2">CSS</label><br />
+              <input type="radio" id="q3a3" name="aai_q3" />
+              <label for="q3a3">HTML</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is rate limiting?</p>
+            <form>
+              <input type="radio" id="q4a1" name="aai_q4" />
+              <label for="q4a1">Restricting API requests</label><br />
+              <input type="radio" id="q4a2" name="aai_q4" />
+              <label for="q4a2">Increasing API speed</label><br />
+              <input type="radio" id="q4a3" name="aai_q4" />
+              <label for="q4a3">Styling API data</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a webhook?</p>
+            <form>
+              <input type="radio" id="q5a1" name="aai_q5" />
+              <label for="q5a1">Event-driven API callback</label><br />
+              <input type="radio" id="q5a2" name="aai_q5" />
+              <label for="q5a2">Local storage method</label><br />
+              <input type="radio" id="q5a3" name="aai_q5" />
+              <label for="q5a3">UI component</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is API versioning?</p>
+            <form>
+              <input type="radio" id="q6a1" name="aai_q6" />
+              <label for="q6a1">Managing API changes</label><br />
+              <input type="radio" id="q6a2" name="aai_q6" />
+              <label for="q6a2">Storing API data</label><br />
+              <input type="radio" id="q6a3" name="aai_q6" />
+              <label for="q6a3">Rendering API UI</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What handles multiple API requests?</p>
+            <form>
+              <input type="radio" id="q7a1" name="aai_q7" />
+              <label for="q7a1">Promise.all()</label><br />
+              <input type="radio" id="q7a2" name="aai_q7" />
+              <label for="q7a2">Promise.single()</label><br />
+              <input type="radio" id="q7a3" name="aai_q7" />
+              <label for="q7a3">Promise.none()</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a common GraphQL client?</p>
+            <form>
+              <input type="radio" id="q8a1" name="aai_q8" />
+              <label for="q8a1">Apollo Client</label><br />
+              <input type="radio" id="q8a2" name="aai_q8" />
+              <label for="q8a2">Axios</label><br />
+              <input type="radio" id="q8a3" name="aai_q8" />
+              <label for="q8a3">jQuery</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What caches API data for performance?</p>
+            <form>
+              <input type="radio" id="q9a1" name="aai_q9" />
+              <label for="q9a1">Service Worker</label><br />
+              <input type="radio" id="q9a2" name="aai_q9" />
+              <label for="q9a2">CSS Cache</label><br />
+              <input type="radio" id="q9a3" name="aai_q9" />
+              <label for="q9a3">HTML Cache</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a benefit of advanced APIs?</p>
+            <form>
+              <input type="radio" id="q10a1" name="aai_q10" />
+              <label for="q10a1">Scalability</label><br />
+              <input type="radio" id="q10a2" name="aai_q10" />
+              <label for="q10a2">UI rendering</label><br />
+              <input type="radio" id="q10a3" name="aai_q10" />
+              <label for="q10a3">Local storage</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="../Javascript/APIs_Storage.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

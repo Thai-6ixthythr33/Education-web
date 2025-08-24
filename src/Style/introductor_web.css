@@ -1,0 +1,694 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f9fafb;
+  color: #1e293b;
+  line-height: 1.8;
+  overflow-x: hidden;
+  font-size: clamp(16px, 2.5vw, 18px); /* Responsive base font size */
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(16, 8, 129, 0.2);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 10px rgba(16, 0, 129, 0);
+  }
+}
+
+@keyframes imageScale {
+  from {
+    transform: scale(1) translateX(-10px);
+  }
+  to {
+    transform: scale(1.05) translateX(-10px);
+  }
+}
+
+/* Navbar */
+.navbar {
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(1rem, 2vw, 1.2rem) 3rem !important;
+  background: #ffffff !important;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.container-fluid {
+  padding: 0 !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: clamp(1.5rem, 3vw, 1.7rem) !important;
+  font-weight: 700 !important;
+  color: #10b981 !important;
+  animation: fadeIn 1s ease-out;
+}
+
+.navbar-toggler {
+  border: none !important;
+  padding: 0.5rem !important;
+  margin-left: 0.5rem;
+}
+
+.navbar-collapse {
+  flex-grow: 0 !important;
+}
+
+.navbar-nav {
+  display: flex !important;
+  gap: clamp(1rem, 2vw, 1.5rem) !important;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  text-decoration: none !important;
+  color: #1e293b !important;
+  font-weight: 500 !important;
+  font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #10b981 !important;
+}
+
+.navbar-nav .login-btn {
+  background: #10b981 !important;
+  color: #ffffff !important;
+  padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+  border-radius: 0.4rem !important;
+  font-weight: 500 !important;
+  font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+  text-decoration: none !important;
+  transition: background 0.3s ease;
+}
+
+.navbar-nav .login-btn:hover {
+  background: #059669 !important;
+}
+
+/* Hero Section and other styles remain unchanged */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(2rem, 5vw, 4rem) 3rem;
+  background: linear-gradient(135deg, #ecfdf5 0%, #e0e7ff 100%);
+}
+
+/* [Rest of your existing styles for hero, features, popular-courses, about, contact, footer remain unchanged] */
+
+/* Responsive Design */
+@media (min-width: 1200px) {
+  .hero-content {
+    max-width: 40%;
+  }
+  .hero-image img {
+    max-width: 600px;
+  }
+  .course-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+  .features {
+    gap: 2rem;
+  }
+  .feature {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 991px) {
+  .navbar {
+    padding: clamp(0.8rem, 2vw, 1rem) 2rem !important;
+  }
+
+  .container-fluid {
+    flex-wrap: nowrap !important;
+    align-items: center;
+  }
+
+  .navbar-brand {
+    flex-grow: 0;
+  }
+
+  .navbar-toggler {
+    margin-left: 0.5rem;
+  }
+
+  .navbar-collapse {
+    background: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    position: absolute;
+    top: 100%;
+    right: 2rem; /* Aligns menu under toggle button */
+    left: auto;
+    width: auto; /* Compact menu width */
+    max-width: 200px; /* Limits menu width for better alignment */
+    z-index: 1000;
+  }
+
+  .navbar-nav {
+    flex-direction: column !important;
+    gap: 0.6rem !important;
+    align-items: flex-start !important;
+    padding: 0.5rem 0;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: clamp(0.95rem, 1.8vw, 1rem) !important;
+    padding: 0.4rem 0 !important;
+  }
+
+  .navbar-nav .login-btn {
+    width: fit-content;
+    padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+    font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  /* [Rest of your existing media query styles remain unchanged] */
+}
+
+@media (max-width: 480px) {
+  .navbar-brand {
+    font-size: clamp(1.3rem, 3vw, 1.5rem) !important;
+  }
+
+  .navbar-toggler {
+    padding: 0.4rem !important;
+  }
+
+  .navbar-collapse {
+    right: 1rem; /* Adjust for smaller screens */
+    max-width: 160px; /* Smaller menu width */
+  }
+
+  .navbar-nav .nav-link {
+    font-size: clamp(0.85rem, 1.6vw, 0.9rem) !important;
+  }
+
+  .navbar-nav .login-btn {
+    padding: clamp(0.15rem, 0.4vw, 0.25rem) clamp(0.4rem, 0.8vw, 0.6rem) !important;
+    font-size: clamp(0.7rem, 1vw, 0.75rem) !important;
+  }
+
+  /* [Rest of your existing media query styles remain unchanged] */
+}
+
+.navbar-nav .nav-link {
+  text-decoration: none !important;
+  color: #1e293b !important;
+  font-weight: 500 !important;
+  font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #10b981 !important;
+  transform: scale(1.1);
+}
+
+.navbar-nav .signup-btn {
+  background: #10b981 !important;
+  text-decoration: none !important;
+  color: #ffffff !important;
+  padding: clamp(0.1rem, 1vw, 0.2rem) clamp(1rem, 2vw, 1.3rem) !important;
+  border-radius: 0.5rem !important;
+  font-weight: 600 !important;
+  transition: background 0.3s ease, transform 0.3s ease;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.navbar-nav .signup-btn:hover {
+  background: #059669 !important;
+  transform: scale(1.05);
+  animation: none;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 3vw, 3rem);
+  background: linear-gradient(135deg, #ecfdf5 0%, #e0e7ff 100%);
+  animation: fadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-wrap: wrap; /* Allows stacking on smaller screens */
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 50%;
+  animation: fadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+}
+
+.web-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.web-label img {
+  width: clamp(50px, 8vw, 60px);
+  height: clamp(50px, 8vw, 60px);
+  object-fit: contain;
+  transform: translateX(-10px);
+  transition: transform 0.3s ease;
+}
+
+.web-label:hover img {
+  animation: imageScale 0.3s ease forwards;
+}
+
+.hero-content h1 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+
+.browse-btn {
+  background: #e5e7eb;
+  color: #1e293b;
+  padding: clamp(0.4rem, 1vw, 0.5rem) clamp(0.8rem, 2vw, 1rem);
+  font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 1.2rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.browse-btn:hover {
+  background: #d1d5db;
+  transform: scale(1.05);
+  animation: none;
+}
+
+.course-meta {
+  display: flex;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+  color: #475569;
+  flex-wrap: wrap; /* Ensures meta items wrap on smaller screens */
+}
+
+.hero-image img {
+  flex: 1;
+  width: 100%;
+  max-width: clamp(400px, 50vw, 600px);
+  height: clamp(250px, 30vw, 400px);
+  object-fit: cover;
+  border-radius: 1rem;
+  animation: fadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+  transition: transform 0.3s ease;
+  transform: translateX(-10px);
+}
+
+.hero-image:hover img {
+  animation: imageScale 0.3s ease forwards;
+}
+
+/* Course Details */
+.course-details {
+  padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 3vw, 3rem);
+  background: #ffffff;
+  animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.course-details h2 {
+  font-size: clamp(1.6rem, 3vw, 1.8rem);
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.course-details p {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: #475569;
+  margin-bottom: 1.5rem;
+}
+
+/* Course Content */
+.course-content {
+  margin-top: 2rem;
+}
+
+.course-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.course-content li {
+  display: flex;
+  justify-content: space-between;
+  padding: clamp(0.6rem, 1.5vw, 0.8rem) 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: clamp(0.9rem, 1.5vw, 0.95rem);
+  color: #1e293b;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: slideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+.course-content li:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.course-content li:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.course-content li:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+.course-content li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Instructor */
+.instructor {
+  margin-top: clamp(2rem, 3vw, 3rem);
+  animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.instructor h3 {
+  font-size: clamp(1.4rem, 2.5vw, 1.6rem);
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1.2rem;
+}
+
+.instructor-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #f9fafb;
+  padding: clamp(1rem, 2vw, 1.3rem);
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  animation: slideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: 1rem;
+  flex-wrap: wrap; /* Ensures instructor info wraps on smaller screens */
+}
+
+.instructor-info img {
+  width: clamp(70px, 10vw, 90px);
+  height: clamp(70px, 10vw, 90px);
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  transform: translateX(-10px);
+}
+
+.instructor-info:hover img {
+  transform: scale(1.05) translateX(-10px);
+}
+
+.instructor-info strong {
+  font-size: clamp(1.2rem, 2vw, 1.3rem);
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.instructor-info p {
+  font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+  color: #475569;
+}
+
+.instructor p {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: #475569;
+  margin-top: 1rem;
+}
+
+/* Feedback */
+.feedback {
+  margin-top: clamp(2rem, 3vw, 3rem);
+  animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feedback h3 {
+  font-size: clamp(1.4rem, 2.5vw, 1.6rem);
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1.2rem;
+}
+
+.rating {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  animation: slideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.rating-value {
+  font-size: clamp(1.3rem, 2vw, 1.5rem);
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.stars {
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+  color: #facc15;
+}
+
+.rating p {
+  font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+  color: #475569;
+}
+
+.enroll-btn {
+  width: clamp(120px, 20vw, 150px);
+  padding: clamp(0.6rem, 1.5vw, 0.7rem) clamp(1.5rem, 2vw, 1.8rem);
+  font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+  text-align: center;
+  display: inline-block;
+  margin-top: 1rem;
+  background: #0a2f97;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.3s ease;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.enroll-btn:hover {
+  background: #1e40af;
+  transform: scale(1.05);
+  animation: none;
+}
+
+/* Responsive Design */
+/* Large screens */
+@media (min-width: 1200px) {
+  .hero-content {
+    max-width: 45%; /* Narrower for wide screens */
+  }
+
+  .hero-image img {
+    max-width: 700px; /* Larger image for wide screens */
+  }
+
+  .course-details {
+    padding: clamp(3rem, 5vw, 5rem) 4rem;
+  }
+
+  .instructor-info {
+    padding: clamp(1.5rem, 2vw, 2rem);
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 1024px) {
+  .hero-content {
+    max-width: 60%; /* Slightly wider for tablets */
+  }
+
+  .hero-image img {
+    max-width: 500px;
+    height: clamp(200px, 25vw, 300px);
+  }
+
+  .course-details {
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  .instructor-info img {
+    width: clamp(80px, 10vw, 85px);
+    height: clamp(80px, 10vw, 85px);
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: clamp(0.8rem, 2vw, 1rem) 2rem;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(1.8rem, 4vw, 2.2rem);
+  }
+
+  .hero-image img {
+    max-width: 100%;
+    height: clamp(200px, 25vw, 250px);
+  }
+
+  .course-details {
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  .course-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .course-content li {
+    font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+  }
+
+  .instructor-info img {
+    width: clamp(70px, 10vw, 80px);
+    height: clamp(70px, 10vw, 80px);
+  }
+
+  .rating {
+    margin-right: 0;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .logo {
+    font-size: clamp(1.3rem, 3vw, 1.5rem);
+  }
+
+  .nav-links a {
+    font-size: clamp(0.85rem, 2vw, 0.9rem);
+  }
+
+  .signup-btn {
+    padding: clamp(0.3rem, 1vw, 0.4rem) clamp(0.8rem, 2vw, 1rem);
+  }
+
+  .hero-content h1 {
+    font-size: clamp(1.6rem, 4vw, 1.8rem);
+  }
+
+  .web-label img {
+    width: clamp(40px, 8vw, 50px);
+    height: clamp(40px, 8vw, 50px);
+  }
+
+  .browse-btn {
+    padding: clamp(0.3rem, 1vw, 0.4rem) clamp(0.6rem, 2vw, 0.8rem);
+    font-size: clamp(0.8rem, 1.5vw, 0.85rem);
+  }
+
+  .course-details h2 {
+    font-size: clamp(1.4rem, 3vw, 1.6rem);
+  }
+
+  .course-details p {
+    font-size: clamp(0.85rem, 1.5vw, 0.95rem);
+  }
+
+  .course-content li {
+    font-size: clamp(0.8rem, 1.5vw, 0.85rem);
+  }
+
+  .instructor h3,
+  .feedback h3 {
+    font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+  }
+
+  .instructor-info img {
+    width: clamp(50px, 10vw, 60px);
+    height: clamp(50px, 10vw, 60px);
+  }
+
+  .instructor-info strong {
+    font-size: clamp(1.1rem, 2vw, 1.2rem);
+  }
+
+  .rating-value {
+    font-size: clamp(1.2rem, 2vw, 1.3rem);
+  }
+
+  .stars {
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+  }
+}

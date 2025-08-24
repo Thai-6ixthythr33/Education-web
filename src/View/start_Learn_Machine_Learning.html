@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn Machine Learning</title>
+ <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Machine Learning</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder_ml.jpg"
+          >
+            <source src="../../image/ML_Introduction.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Machine Learning
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Supervised Learning</li>
+              <li onclick="changeLesson(2)">Lesson 3: Unsupervised Learning</li>
+              <li onclick="changeLesson(3)">Lesson 4: Regression Models</li>
+              <li onclick="changeLesson(4)">Lesson 5: Classification Models</li>
+              <li onclick="changeLesson(5)">Lesson 6: Model Evaluation</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-ml" />
+          <label for="intro-ml" class="toggle">
+            Introduction to Machine Learning
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does machine learning primarily focus on?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ml_q1" />
+              <label for="q1a1">Manual programming of rules</label><br />
+              <input type="radio" id="q1a2" name="ml_q1" />
+              <label for="q1a2">Learning from data to make predictions</label
+              ><br />
+              <input type="radio" id="q1a3" name="ml_q1" />
+              <label for="q1a3">Hardware optimization</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which of the following is a type of machine learning?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ml_q2" />
+              <label for="q2a1">Supervised Learning</label><br />
+              <input type="radio" id="q2a2" name="ml_q2" />
+              <label for="q2a2">Static Programming</label><br />
+              <input type="radio" id="q2a3" name="ml_q2" />
+              <label for="q2a3">Database Management</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common application of machine learning?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ml_q3" />
+              <label for="q3a1">Image Recognition</label><br />
+              <input type="radio" id="q3a2" name="ml_q3" />
+              <label for="q3a2">Text Editing</label><br />
+              <input type="radio" id="q3a3" name="ml_q3" />
+              <label for="q3a3">Network Configuration</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the role of a dataset in machine learning?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ml_q4" />
+              <label for="q4a1">To train and test models</label><br />
+              <input type="radio" id="q4a2" name="ml_q4" />
+              <label for="q4a2">To design user interfaces</label><br />
+              <input type="radio" id="q4a3" name="ml_q4" />
+              <label for="q4a3">To optimize hardware</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which term describes a machine learning model's prediction error?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="ml_q5" />
+              <label for="q5a1">Loss</label><br />
+              <input type="radio" id="q5a2" name="ml_q5" />
+              <label for="q5a2">Accuracy</label><br />
+              <input type="radio" id="q5a3" name="ml_q5" />
+              <label for="q5a3">Latency</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is an example of a machine learning algorithm?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ml_q6" />
+              <label for="q6a1">Linear Regression</label><br />
+              <input type="radio" id="q6a2" name="ml_q6" />
+              <label for="q6a2">SQL Query</label><br />
+              <input type="radio" id="q6a3" name="ml_q6" />
+              <label for="q6a3">CSS Styling</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which library is commonly used for machine learning in Python?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="ml_q7" />
+              <label for="q7a1">Scikit-learn</label><br />
+              <input type="radio" id="q7a2" name="ml_q7" />
+              <label for="q7a2">Pandas</label><br />
+              <input type="radio" id="q7a3" name="ml_q7" />
+              <label for="q7a3">Matplotlib</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What does overfitting in machine learning refer to?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ml_q8" />
+              <label for="q8a1"
+                >Model performs well on training data but poorly on test
+                data</label
+              ><br />
+              <input type="radio" id="q8a2" name="ml_q8" />
+              <label for="q8a2"
+                >Model performs well on both training and test data</label
+              ><br />
+              <input type="radio" id="q8a3" name="ml_q8" />
+              <label for="q8a3">Model fails to train</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which of the following is a key component of a neural network?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="ml_q9" />
+              <label for="q9a1">Neurons</label><br />
+              <input type="radio" id="q9a2" name="ml_q9" />
+              <label for="q9a2">Tables</label><br />
+              <input type="radio" id="q9a3" name="ml_q9" />
+              <label for="q9a3">Forms</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              What is the purpose of splitting data into training and test sets?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="ml_q10" />
+              <label for="q10a1">To evaluate model performance</label><br />
+              <input type="radio" id="q10a2" name="ml_q10" />
+              <label for="q10a2">To reduce training time</label><br />
+              <input type="radio" id="q10a3" name="ml_q10" />
+              <label for="q10a3">To increase dataset size</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="supervised-learning" />
+          <label for="supervised-learning" class="toggle">
+            Supervised Learning <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is supervised learning?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ml_q1" />
+              <label for="q1a1">Learning from labeled data</label><br />
+              <input type="radio" id="q1a2" name="ml_q1" />
+              <label for="q1a2">Learning without any data</label><br />
+              <input type="radio" id="q1a3" name="ml_q1" />
+              <label for="q1a3">Learning from unlabeled data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which of the following is a supervised learning task?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ml_q2" />
+              <label for="q2a1">Classification</label><br />
+              <input type="radio" id="q2a2" name="ml_q2" />
+              <label for="q2a2">Clustering</label><br />
+              <input type="radio" id="q2a3" name="ml_q2" />
+              <label for="q2a3">Dimensionality Reduction</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common algorithm for supervised learning?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ml_q3" />
+              <label for="q3a1">Decision Trees</label><br />
+              <input type="radio" id="q3a2" name="ml_q3" />
+              <label for="q3a2">K-Means Clustering</label><br />
+              <input type="radio" id="q3a3" name="ml_q3" />
+              <label for="q3a3">Principal Component Analysis</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>In supervised learning, what is a label?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ml_q4" />
+              <label for="q4a1">The target output for a data point</label><br />
+              <input type="radio" id="q4a2" name="ml_q4" />
+              <label for="q4a2">The input feature</label><br />
+              <input type="radio" id="q4a3" name="ml_q4" />
+              <label for="q4a3">The model parameter</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is an example of a classification problem?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="ml_q5" />
+              <label for="q5a1">Predicting if an email is spam</label><br />
+              <input type="radio" id="q5a2" name="ml_q5" />
+              <label for="q5a2">Predicting house prices</label><br />
+              <input type="radio" id="q5a3" name="ml_q5" />
+              <label for="q5a3">Grouping customers</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does a loss function measure in supervised learning?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ml_q6" />
+              <label for="q6a1">Prediction error</label><br />
+              <input type="radio" id="q6a2" name="ml_q6" />
+              <label for="q6a2">Model complexity</label><br />
+              <input type="radio" id="q6a3" name="ml_q6" />
+              <label for="q6a3">Data size</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which algorithm is used for binary classification?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ml_q7" />
+              <label for="q7a1">Logistic Regression</label><br />
+              <input type="radio" id="q7a2" name="ml_q7" />
+              <label for="q7a2">K-Means</label><br />
+              <input type="radio" id="q7a3" name="ml_q7" />
+              <label for="q7a3">DBSCAN</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is the purpose of a training set in supervised learning?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ml_q8" />
+              <label for="q8a1">To fit the model</label><br />
+              <input type="radio" id="q8a2" name="ml_q8" />
+              <label for="q8a2">To evaluate the model</label><br />
+              <input type="radio" id="q8a3" name="ml_q8" />
+              <label for="q8a3">To reduce noise</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which of the following is a regression problem?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ml_q9" />
+              <label for="q9a1">Predicting temperature</label><br />
+              <input type="radio" id="q9a2" name="ml_q9" />
+              <label for="q9a2">Classifying images</label><br />
+              <input type="radio" id="q9a3" name="ml_q9" />
+              <label for="q9a3">Clustering customers</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a feature in supervised learning?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ml_q10" />
+              <label for="q10a1">An input variable</label><br />
+              <input type="radio" id="q10a2" name="ml_q10" />
+              <label for="q10a2">The model output</label><br />
+              <input type="radio" id="q10a3" name="ml_q10" />
+              <label for="q10a3">The loss function</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="unsupervised-learning" />
+          <label for="unsupervised-learning" class="toggle">
+            Unsupervised Learning <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is unsupervised learning?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ml_q1" />
+              <label for="q1a1">Learning from unlabeled data</label><br />
+              <input type="radio" id="q1a2" name="ml_q1" />
+              <label for="q1a2">Learning from labeled data</label><br />
+              <input type="radio" id="q1a3" name="ml_q1" />
+              <label for="q1a3">Learning with predefined rules</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which of the following is an unsupervised learning task?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ml_q2" />
+              <label for="q2a1">Clustering</label><br />
+              <input type="radio" id="q2a2" name="ml_q2" />
+              <label for="q2a2">Classification</label><br />
+              <input type="radio" id="q2a3" name="ml_q2" />
+              <label for="q2a3">Regression</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common unsupervised learning algorithm?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ml_q3" />
+              <label for="q3a1">K-Means Clustering</label><br />
+              <input type="radio" id="q3a2" name="ml_q3" />
+              <label for="q3a2">Logistic Regression</label><br />
+              <input type="radio" id="q3a3" name="ml_q3" />
+              <label for="q3a3">Support Vector Machines</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the goal of clustering in unsupervised learning?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ml_q4" />
+              <label for="q4a1">Group similar data points</label><br />
+              <input type="radio" id="q4a2" name="ml_q4" />
+              <label for="q4a2">Predict continuous values</label><br />
+              <input type="radio" id="q4a3" name="ml_q4" />
+              <label for="q4a3">Classify data points</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which algorithm is used for dimensionality reduction?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ml_q5" />
+              <label for="q5a1">Principal Component Analysis</label><br />
+              <input type="radio" id="q5a2" name="ml_q5" />
+              <label for="q5a2">Random Forest</label><br />
+              <input type="radio" id="q5a3" name="ml_q5" />
+              <label for="q5a3">Gradient Boosting</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is an application of unsupervised learning?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ml_q6" />
+              <label for="q6a1">Customer Segmentation</label><br />
+              <input type="radio" id="q6a2" name="ml_q6" />
+              <label for="q6a2">Spam Detection</label><br />
+              <input type="radio" id="q6a3" name="ml_q6" />
+              <label for="q6a3">Price Prediction</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What does hierarchical clustering produce?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ml_q7" />
+              <label for="q7a1">A tree of clusters</label><br />
+              <input type="radio" id="q7a2" name="ml_q7" />
+              <label for="q7a2">A single cluster</label><br />
+              <input type="radio" id="q7a3" name="ml_q7" />
+              <label for="q7a3">A prediction model</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge in unsupervised learning?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ml_q8" />
+              <label for="q8a1">Determining the number of clusters</label><br />
+              <input type="radio" id="q8a2" name="ml_q8" />
+              <label for="q8a2">Labeling the data</label><br />
+              <input type="radio" id="q8a3" name="ml_q8" />
+              <label for="q8a3">Predicting continuous values</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is an autoencoder used for in unsupervised learning?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ml_q9" />
+              <label for="q9a1">Feature learning</label><br />
+              <input type="radio" id="q9a2" name="ml_q9" />
+              <label for="q9a2">Classification</label><br />
+              <input type="radio" id="q9a3" name="ml_q9" />
+              <label for="q9a3">Regression</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does DBSCAN stand for?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ml_q10" />
+              <label for="q10a1"
+                >Density-Based Spatial Clustering of Applications with
+                Noise</label
+              ><br />
+              <input type="radio" id="q10a2" name="ml_q10" />
+              <label for="q10a2"
+                >Data-Based Supervised Clustering Algorithm</label
+              ><br />
+              <input type="radio" id="q10a3" name="ml_q10" />
+              <label for="q10a3">Dynamic Binary Search Clustering</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="regression-models" />
+          <label for="regression-models" class="toggle">
+            Regression Models <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the goal of regression in machine learning?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ml_q1" />
+              <label for="q1a1">Predict continuous values</label><br />
+              <input type="radio" id="q1a2" name="ml_q1" />
+              <label for="q1a2">Classify data points</label><br />
+              <input type="radio" id="q1a3" name="ml_q1" />
+              <label for="q1a3">Cluster data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which algorithm is commonly used for regression?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ml_q2" />
+              <label for="q2a1">Linear Regression</label><br />
+              <input type="radio" id="q2a2" name="ml_q2" />
+              <label for="q2a2">K-Means</label><br />
+              <input type="radio" id="q2a3" name="ml_q2" />
+              <label for="q2a3">DBSCAN</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the slope represent in linear regression?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ml_q3" />
+              <label for="q3a1">Change in output per unit change in input</label
+              ><br />
+              <input type="radio" id="q3a2" name="ml_q3" />
+              <label for="q3a2">The intercept of the line</label><br />
+              <input type="radio" id="q3a3" name="ml_q3" />
+              <label for="q3a3">The error term</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the purpose of the intercept in linear regression?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ml_q4" />
+              <label for="q4a1">Value of output when input is zero</label><br />
+              <input type="radio" id="q4a2" name="ml_q4" />
+              <label for="q4a2">The slope of the line</label><br />
+              <input type="radio" id="q4a3" name="ml_q4" />
+              <label for="q4a3">The error term</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common metric for regression model performance?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ml_q5" />
+              <label for="q5a1">Mean Squared Error</label><br />
+              <input type="radio" id="q5a2" name="ml_q5" />
+              <label for="q5a2">Accuracy</label><br />
+              <input type="radio" id="q5a3" name="ml_q5" />
+              <label for="q5a3">Precision</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does polynomial regression model?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ml_q6" />
+              <label for="q6a1">Non-linear relationships</label><br />
+              <input type="radio" id="q6a2" name="ml_q6" />
+              <label for="q6a2">Linear relationships</label><br />
+              <input type="radio" id="q6a3" name="ml_q6" />
+              <label for="q6a3">Categorical relationships</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is regularization in regression?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ml_q7" />
+              <label for="q7a1">Adding penalties to reduce overfitting</label
+              ><br />
+              <input type="radio" id="q7a2" name="ml_q7" />
+              <label for="q7a2">Increasing model complexity</label><br />
+              <input type="radio" id="q7a3" name="ml_q7" />
+              <label for="q7a3">Reducing dataset size</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is Ridge Regression?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ml_q8" />
+              <label for="q8a1">Linear regression with L2 penalty</label><br />
+              <input type="radio" id="q8a2" name="ml_q8" />
+              <label for="q8a2">Linear regression with L1 penalty</label><br />
+              <input type="radio" id="q8a3" name="ml_q8" />
+              <label for="q8a3">Non-linear regression</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is Lasso Regression?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ml_q9" />
+              <label for="q9a1">Linear regression with L1 penalty</label><br />
+              <input type="radio" id="q9a2" name="ml_q9" />
+              <label for="q9a2">Linear regression with L2 penalty</label><br />
+              <input type="radio" id="q9a3" name="ml_q9" />
+              <label for="q9a3">Non-linear regression</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does R-squared measure in regression?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ml_q10" />
+              <label for="q10a1">Proportion of variance explained</label><br />
+              <input type="radio" id="q10a2" name="ml_q10" />
+              <label for="q10a2">Prediction error</label><br />
+              <input type="radio" id="q10a3" name="ml_q10" />
+              <label for="q10a3">Model complexity</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="classification-models" />
+          <label for="classification-models" class="toggle">
+            Classification Models <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the goal of classification in machine learning?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ml_q1" />
+              <label for="q1a1">Predict discrete categories</label><br />
+              <input type="radio" id="q1a2" name="ml_q1" />
+              <label for="q1a2">Predict continuous values</label><br />
+              <input type="radio" id="q1a3" name="ml_q1" />
+              <label for="q1a3">Cluster data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which algorithm is commonly used for classification?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ml_q2" />
+              <label for="q2a1">Logistic Regression</label><br />
+              <input type="radio" id="q2a2" name="ml_q2" />
+              <label for="q2a2">K-Means</label><br />
+              <input type="radio" id="q2a3" name="ml_q2" />
+              <label for="q2a3">PCA</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common metric for classification performance?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ml_q3" />
+              <label for="q3a1">Accuracy</label><br />
+              <input type="radio" id="q3a2" name="ml_q3" />
+              <label for="q3a2">Mean Squared Error</label><br />
+              <input type="radio" id="q3a3" name="ml_q3" />
+              <label for="q3a3">R-squared</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does a confusion matrix show?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ml_q4" />
+              <label for="q4a1">True vs. predicted classifications</label><br />
+              <input type="radio" id="q4a2" name="ml_q4" />
+              <label for="q4a2">Feature importance</label><br />
+              <input type="radio" id="q4a3" name="ml_q4" />
+              <label for="q4a3">Model parameters</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a true positive in classification?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ml_q5" />
+              <label for="q5a1">Correctly predicted positive case</label><br />
+              <input type="radio" id="q5a2" name="ml_q5" />
+              <label for="q5a2">Incorrectly predicted positive case</label
+              ><br />
+              <input type="radio" id="q5a3" name="ml_q5" />
+              <label for="q5a3">Correctly predicted negative case</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is precision in classification?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ml_q6" />
+              <label for="q6a1"
+                >Ratio of true positives to predicted positives</label
+              ><br />
+              <input type="radio" id="q6a2" name="ml_q6" />
+              <label for="q6a2"
+                >Ratio of true positives to actual positives</label
+              ><br />
+              <input type="radio" id="q6a3" name="ml_q6" />
+              <label for="q6a3">Total correct predictions</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is recall in classification?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ml_q7" />
+              <label for="q7a1"
+                >Ratio of true positives to actual positives</label
+              ><br />
+              <input type="radio" id="q7a2" name="ml_q7" />
+              <label for="q7a2"
+                >Ratio of true positives to predicted positives</label
+              ><br />
+              <input type="radio" id="q7a3" name="ml_q7" />
+              <label for="q7a3">Total correct predictions</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a decision tree in classification?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ml_q8" />
+              <label for="q8a1">A tree-based model for decisions</label><br />
+              <input type="radio" id="q8a2" name="ml_q8" />
+              <label for="q8a2">A clustering algorithm</label><br />
+              <input type="radio" id="q8a3" name="ml_q8" />
+              <label for="q8a3">A dimensionality reduction method</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a random forest?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ml_q9" />
+              <label for="q9a1">Ensemble of decision trees</label><br />
+              <input type="radio" id="q9a2" name="ml_q9" />
+              <label for="q9a2">A single decision tree</label><br />
+              <input type="radio" id="q9a3" name="ml_q9" />
+              <label for="q9a3">A clustering algorithm</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is an SVM in classification?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ml_q10" />
+              <label for="q10a1">Support Vector Machine</label><br />
+              <input type="radio" id="q10a2" name="ml_q10" />
+              <label for="q10a2">Simple Vector Model</label><br />
+              <input type="radio" id="q10a3" name="ml_q10" />
+              <label for="q10a3">Standardized Variance Method</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="model-evaluation" />
+          <label for="model-evaluation" class="toggle">
+            Model Evaluation <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the purpose of model evaluation?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ml_q1" />
+              <label for="q1a1">Assess model performance</label><br />
+              <input type="radio" id="q1a2" name="ml_q1" />
+              <label for="q1a2">Train the model</label><br />
+              <input type="radio" id="q1a3" name="ml_q1" />
+              <label for="q1a3">Reduce dataset size</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is cross-validation?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ml_q2" />
+              <label for="q2a1"
+                >Splitting data into multiple train-test sets</label
+              ><br />
+              <input type="radio" id="q2a2" name="ml_q2" />
+              <label for="q2a2">Training on all data</label><br />
+              <input type="radio" id="q2a3" name="ml_q2" />
+              <label for="q2a3">Clustering data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is k-fold cross-validation?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ml_q3" />
+              <label for="q3a1"
+                >Dividing data into k subsets for evaluation</label
+              ><br />
+              <input type="radio" id="q3a2" name="ml_q3" />
+              <label for="q3a2">Training k models simultaneously</label><br />
+              <input type="radio" id="q3a3" name="ml_q3" />
+              <label for="q3a3">Reducing data to k features</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the test set used for?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ml_q4" />
+              <label for="q4a1">Final evaluation of the model</label><br />
+              <input type="radio" id="q4a2" name="ml_q4" />
+              <label for="q4a2">Training the model</label><br />
+              <input type="radio" id="q4a3" name="ml_q4" />
+              <label for="q4a3">Feature selection</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is overfitting?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ml_q5" />
+              <label for="q5a1">Model learns noise in training data</label
+              ><br />
+              <input type="radio" id="q5a2" name="ml_q5" />
+              <label for="q5a2">Model generalizes well</label><br />
+              <input type="radio" id="q5a3" name="ml_q5" />
+              <label for="q5a3">Model fails to train</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is underfitting?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ml_q6" />
+              <label for="q6a1">Model is too simple to capture patterns</label
+              ><br />
+              <input type="radio" id="q6a2" name="ml_q6" />
+              <label for="q6a2">Model is too complex</label><br />
+              <input type="radio" id="q6a3" name="ml_q6" />
+              <label for="q6a3">Model predicts perfectly</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the bias-variance tradeoff?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ml_q7" />
+              <label for="q7a1"
+                >Balancing model simplicity and flexibility</label
+              ><br />
+              <input type="radio" id="q7a2" name="ml_q7" />
+              <label for="q7a2">Reducing dataset size</label><br />
+              <input type="radio" id="q7a3" name="ml_q7" />
+              <label for="q7a3">Increasing model complexity</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is AUC in classification evaluation?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ml_q8" />
+              <label for="q8a1">Area Under the ROC Curve</label><br />
+              <input type="radio" id="q8a2" name="ml_q8" />
+              <label for="q8a2">Average Utility Coefficient</label><br />
+              <input type="radio" id="q8a3" name="ml_q8" />
+              <label for="q8a3">Accuracy Under Curve</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does a high F1 score indicate?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ml_q9" />
+              <label for="q9a1">Good balance of precision and recall</label
+              ><br />
+              <input type="radio" id="q9a2" name="ml_q9" />
+              <label for="q9a2">High prediction error</label><br />
+              <input type="radio" id="q9a3" name="ml_q9" />
+              <label for="q9a3">Low model complexity</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a validation set used for?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ml_q10" />
+              <label for="q10a1">Tuning model hyperparameters</label><br />
+              <input type="radio" id="q10a2" name="ml_q10" />
+              <label for="q10a2">Final model evaluation</label><br />
+              <input type="radio" id="q10a3" name="ml_q10" />
+              <label for="q10a3">Training the model</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Machine_Learning.js"></script>
+  </body>
+</html>

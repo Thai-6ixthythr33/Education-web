@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Build Predictive Models</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Predictive Modeling</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source
+              src="../../image/Predictive_Modeling_Intro.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Predictive Modeling
+              </li>
+              <li onclick="changeLesson(1)">
+                Lesson 2: Types of Predictive Models
+              </li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Data Preparation for Modeling
+              </li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Model Evaluation Metrics
+              </li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Tools for Predictive Modeling
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Building a Simple Model
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-predictive" />
+          <label for="intro-predictive" class="toggle">
+            Introduction to Predictive Modeling
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary goal of predictive modeling?</p>
+            <form>
+              <input type="radio" id="q1a1" name="predictive_q1" />
+              <label for="q1a1">To visualize data</label><br />
+              <input type="radio" id="q1a2" name="predictive_q1" />
+              <label for="q1a2">To forecast future outcomes</label><br />
+              <input type="radio" id="q1a3" name="predictive_q1" />
+              <label for="q1a3">To store historical data</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which field commonly uses predictive modeling?</p>
+            <form>
+              <input type="radio" id="q2a1" name="predictive_q2" />
+              <label for="q2a1">Graphic design</label><br />
+              <input type="radio" id="q2a2" name="predictive_q2" />
+              <label for="q2a2">Machine learning</label><br />
+              <input type="radio" id="q2a3" name="predictive_q2" />
+              <label for="q2a3">Text editing</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What type of data is typically used in predictive modeling?</p>
+            <form>
+              <input type="radio" id="q3a1" name="predictive_q3" />
+              <label for="q3a1">Unstructured text</label><br />
+              <input type="radio" id="q3a2" name="predictive_q3" />
+              <label for="q3a2">Structured data</label><br />
+              <input type="radio" id="q3a3" name="predictive_q3" />
+              <label for="q3a3">Random noise</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a key component of a predictive model?</p>
+            <form>
+              <input type="radio" id="q4a1" name="predictive_q4" />
+              <label for="q4a1">Features</label><br />
+              <input type="radio" id="q4a2" name="predictive_q4" />
+              <label for="q4a2">Paragraphs</label
+              ><br <input type="radio" id="q4a3" name="predictive_q4" />
+              <label for="q4a3">Images</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What does a predictive model predict?</p>
+            <form>
+              <input type="radio" id="q5a1" name="predictive_q5" />
+              <label for="q5a1">Past events</label><br />
+              <input type="radio" id="q5a2" name="predictive_q5" />
+              <label for="q5a2">Future outcomes</label><br />
+              <input type="radio" id="q5a3" name="predictive_q5" />
+              <label for="q5a3">Current states</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following is an example of a predictive modeling
+              task?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="predictive_q6" />
+              <label for="q6a1">Creating a chart</label><br />
+              <input type="radio" id="q6a2" name="predictive_q6" />
+              <label for="q6a2">Forecasting sales</label><br />
+              <input type="radio" id="q6a3" name="predictive_q6" />
+              <label for="q6a3">Writing a report</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the role of a target variable in predictive modeling?</p>
+            <form>
+              <input type="radio" id="q7a1" name="predictive_q7" />
+              <label for="q7a1">To store data</label><br />
+              <input type="radio" id="q7a2" name="predictive_q7" />
+              <label for="q7a2">To predict the outcome</label><br />
+              <input type="radio" id="q7a3" name="predictive_q7" />
+              <label for="q7a3">To visualize data</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which process is used to train a predictive model?</p>
+            <form>
+              <input type="radio" id="q8a1" name="predictive_q8" />
+              <label for="q8a1">Data cleaning</label><br />
+              <input type="radio" id="q8a2" name="predictive_q8" />
+              <label for="q8a2">Model fitting</label><br />
+              <input type="radio" id="q8a3" name="predictive_q8" />
+              <label for="q8a3">Data storage</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a common challenge in predictive modeling?</p>
+            <form>
+              <input type="radio" id="q9a1" name="predictive_q9" />
+              <label for="q9a1">Overfitting</label><br />
+              <input type="radio" id="q9a2" name="predictive_q9" />
+              <label for="q9a2">Data visualization</label><br />
+              <input type="radio" id="q9a3" name="predictive_q9" />
+              <label for="q9a3">Text editing</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which of the following is a benefit of predictive modeling?</p>
+            <form>
+              <input type="radio" id="q10a1" name="predictive_q10" />
+              <label for="q10a1">Improved decision-making</label><br />
+              <input type="radio" id="q10a2" name="predictive_q10" />
+              <label for="q10a2">Reduced data accuracy</label><br />
+              <input type="radio" id="q10a3" name="predictive_q10" />
+              <label for="q10a3">Increased complexity</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="model-types" />
+          <label for="model-types" class="toggle">
+            Types of Predictive Models <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which model is used for predicting numerical values?</p>
+            <form>
+              <input type="radio" id="q1a1" name="predictive_q1" />
+              <label for="q1a1">Regression</label><br />
+              <input type="radio" id="q1a2" name="predictive_q1" />
+              <label for="q1a2">Classification</label><br />
+              <input type="radio" id="q1a3" name="predictive_q1" />
+              <label for="q1a3">Clustering</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which model is used for predicting categories?</p>
+            <form>
+              <input type="radio" id="q2a1" name="predictive_q2" />
+              <label for="q2a1">Regression</label><br />
+              <input type="radio" id="q2a2" name="predictive_q2" />
+              <label for="q2a2">Classification</label><br />
+              <input type="radio" id="q2a3" name="predictive_q2" />
+              <label for="q2a3">Clustering</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which model is an example of a regression model?</p>
+            <form>
+              <input type="radio" id="q3a1" name="predictive_q3" />
+              <label for="q3a1">Linear Regression</label><br />
+              <input type="radio" id="q3a2" name="predictive_q3" />
+              <label for="q3a2">Decision Tree</label><br />
+              <input type="radio" id="q3a3" name="predictive_q3" />
+              <label for="q3a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which model is an example of a classification model?</p>
+            <form>
+              <input type="radio" id="q4a1" name="predictive_q4" />
+              <label for="q4a1">Linear Regression</label><br />
+              <input type="radio" id="q4a2" name="predictive_q4" />
+              <label for="q4a2">Logistic Regression</label><br />
+              <input type="radio" id="q4a3" name="predictive_q4" />
+              <label for="q4a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which model is based on tree-like structures?</p>
+            <form>
+              <input type="radio" id="q5a1" name="predictive_q5" />
+              <label for="q5a1">Decision Tree</label><br />
+              <input type="radio" id="q5a2" name="predictive_q5" />
+              <label for="q5a2">Linear Regression</label><br />
+              <input type="radio" id="q5a3" name="predictive_q5" />
+              <label for="q5a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which model combines multiple models for better performance?</p>
+            <form>
+              <input type="radio" id="q6a1" name="predictive_q6" />
+              <label for="q6a1">Ensemble Model</label><br />
+              <input type="radio" id="q6a2" name="predictive_q6" />
+              <label for="q6a2">Linear Regression</label><br />
+              <input type="radio" id="q6a3" name="predictive_q6" />
+              <label for="q6a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which model is an example of an ensemble model?</p>
+            <form>
+              <input type="radio" id="q7a1" name="predictive_q7" />
+              <label for="q7a1">Random Forest</label><br />
+              <input type="radio" id="q7a2" name="predictive_q7" />
+              <label for="q7a2">Linear Regression</label><br />
+              <input type="radio" id="q7a3" name="predictive_q7" />
+              <label for="q7a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which model is suitable for handling non-linear relationships?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="predictive_q8" />
+              <label for="q8a1">Support Vector Machine</label><br />
+              <input type="radio" id="q8a2" name="predictive_q8" />
+              <label for="q8a2">Linear Regression</label><br />
+              <input type="radio" id="q8a3" name="predictive_q8" />
+              <label for="q8a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which model is based on neural networks?</p>
+            <form>
+              <input type="radio" id="q9a1" name="predictive_q9" />
+              <label for="q9a1">Deep Learning</label><br />
+              <input type="radio" id="q9a2" name="predictive_q9" />
+              <label for="q9a2">Linear Regression</label><br />
+              <input type="radio" id="q9a3" name="predictive_q9" />
+              <label for="q9a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which model is suitable for time-series forecasting?</p>
+            <form>
+              <input type="radio" id="q10a1" name="predictive_q10" />
+              <label for="q10a1">ARIMA</label><br />
+              <input type="radio" id="q10a2" name="predictive_q10" />
+              <label for="q10a2">Decision Tree</label><br />
+              <input type="radio" id="q10a3" name="predictive_q10" />
+              <label for="q10a3">K-Means</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="data-preparation" />
+          <label for="data-preparation" class="toggle">
+            Data Preparation for Modeling <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              What is the first step in data preparation for predictive
+              modeling?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="predictive_q1" />
+              <label for="q1a1">Data collection</label><br />
+              <input type="radio" id="q1a2" name="predictive_q1" />
+              <label for="q1a2">Model training</label><br />
+              <input type="radio" id="q1a3" name="predictive_q1" />
+              <label for="q1a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the process of removing errors from data called?</p>
+            <form>
+              <input type="radio" id="q2a1" name="predictive_q2" />
+              <label for="q2a2">Data cleaning</label><br />
+              <input type="radio" id="q2a2" name="predictive_q2" />
+              <label for="q2a2">Model training</label><br />
+              <input type="radio" id="q2a3" name="predictive_q2" />
+              <label for="q2a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the process of handling missing data called?</p>
+            <form>
+              <input type="radio" id="q3a1" name="predictive_q3" />
+              <label for="q3a1">Data imputation</label><br />
+              <input type="radio" id="q3a2" name="predictive_q3" />
+              <label for="q3a2">Model training</label><br />
+              <input type="radio" id="q3a3" name="predictive_q3" />
+              <label for="q3a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              What is the process of converting categorical data to numerical
+              data called?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="predictive_q4" />
+              <label for="q4a1">Encoding</label><br />
+              <input type="radio" id="q4a2" name="predictive_q4" />
+              <label for="q4a2">Model training</label><br />
+              <input type="radio" id="q4a3" name="predictive_q4" />
+              <label for="q4a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the process of scaling numerical data called?</p>
+            <form>
+              <input type="radio" id="q5a1" name="predictive_q5" />
+              <label for="q5a1">Normalization</label><br />
+              <input type="radio" id="q5a2" name="predictive_q5" />
+              <label for="q5a2">Model training</label><br />
+              <input type="radio" id="q5a3" name="predictive_q5" />
+              <label for="q5a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the process of selecting relevant features called?</p>
+            <form>
+              <input type="radio" id="q6a1" name="predictive_q6" />
+              <label for="q6a1">Feature selection</label><br />
+              <input type="radio" id="q6a2" name="predictive_q6" />
+              <label for="q6a2">Model training</label><br />
+              <input type="radio" id="q6a3" name="predictive_q6" />
+              <label for="q6a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the process of creating new features called?</p>
+            <form>
+              <input type="radio" id="q7a1" name="predictive_q7" />
+              <label for="q7a1">Feature engineering</label><br />
+              <input type="radio" id="q7a2" name="predictive_q7" />
+              <label for="q7a2">Model training</label><br />
+              <input type="radio" id="q7a3" name="predictive_q7" />
+              <label for="q7a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              What is the process of splitting data into training and testing
+              sets called?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="predictive_q8" />
+              <label for="q8a1">Data splitting</label><br />
+              <input type="radio" id="q8a2" name="predictive_q8" />
+              <label for="q8a2">Model training</label><br />
+              <input type="radio" id="q8a3" name="predictive_q8" />
+              <label for="q8a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is the process of balancing imbalanced datasets called?</p>
+            <form>
+              <input type="radio" id="q9a1" name="predictive_q9" />
+              <label for="q9a1">Resampling</label><br />
+              <input type="radio" id="q9a2" name="predictive_q9" />
+              <label for="q9a2">Model training</label><br />
+              <input type="radio" id="q9a3" name="predictive_q9" />
+              <label for="q9a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the process of combining multiple datasets called?</p>
+            <form>
+              <input type="radio" id="q10a1" name="predictive_q10" />
+              <label for="q10a1">Data integration</label><br />
+              <input type="radio" id="q10a2" name="predictive_q10" />
+              <label for="q10a2">Model training</label><br />
+              <input type="radio" id="q10a3" name="predictive_q10" />
+              <label for="q10a3">Model evaluation</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="evaluation-metrics" />
+          <label for="evaluation-metrics" class="toggle">
+            Model Evaluation Metrics <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which metric is used to evaluate regression models?</p>
+            <form>
+              <input type="radio" id="q1a1" name="predictive_q1" />
+              <label for="q1a1">Mean Squared Error</label><br />
+              <input type="radio" id="q1a2" name="predictive_q1" />
+              <label for="q1a2">Accuracy</label><br />
+              <input type="radio" id="q1a3" name="predictive_q1" />
+              <label for="q1a3">F1 Score</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which metric is used to evaluate classification models?</p>
+            <form>
+              <input type="radio" id="q2a1" name="predictive_q2" />
+              <label for="q2a1">Mean Squared Error</label><br />
+              <input type="radio" id="q2a2" name="predictive_q2" />
+              <label for="q2a2">Accuracy</label><br />
+              <input type="radio" id="q2a3" name="predictive_q2" />
+              <label for="q2a3">R-Squared</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which metric measures the proportion of correct predictions?</p>
+            <form>
+              <input type="radio" id="q3a1" name="predictive_q3" />
+              <label for="q3a1">Accuracy</label><br />
+              <input type="radio" id="q3a2" name="predictive_q3" />
+              <label for="q3a2">Mean Squared Error</label><br />
+              <input type="radio" id="q3a3" name="predictive_q3" />
+              <label for="q3a3">R-Squared</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which metric is used to balance precision and recall?</p>
+            <form>
+              <input type="radio" id="q4a1" name="predictive_q4" />
+              <label for="q4a1">F1 Score</label><br />
+              <input type="radio" id="q4a2" name="predictive_q4" />
+              <label for="q4a2">Mean Squared Error</label><br />
+              <input type="radio" id="q4a3" name="predictive_q4" />
+              <label for="q4a3">R-Squared</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which metric measures the proportion of true positives among
+              predicted positives?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="predictive_q5" />
+              <label for="q5a1">Precision</label><br />
+              <input type="radio" id="q5a2" name="predictive_q5" />
+              <label for="q5a2">Mean Squared Error</label><br />
+              <input type="radio" id="q5a3" name="predictive_q5" />
+              <label for="q5a3">R-Squared</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which metric measures the proportion of true positives among
+              actual positives?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="predictive_q6" />
+              <label for="q6a1">Recall</label><br />
+              <input type="radio" id="q6a2" name="predictive_q6" />
+              <label for="q6a2">Mean Squared Error</label><br />
+              <input type="radio" id="q6a3" name="predictive_q6" />
+              <label for="q6a3">R-Squared</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which metric is used to evaluate the goodness of fit for
+              regression models?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="predictive_q7" />
+              <label for="q7a1">R-Squared</label><br />
+              <input type="radio" id="q7a2" name="predictive_q7" />
+              <label for="q7a2">Accuracy</label><br />
+              <input type="radio" id="q7a3" name="predictive_q7" />
+              <label for="q7a3">F1 Score</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which metric is used to evaluate the area under the ROC curve?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="predictive_q8" />
+              <label for="q8a1">AUC-ROC</label><br />
+              <input type="radio" id="q8a2" name="predictive_q8" />
+              <label for="q8a2">Mean Squared Error</label><br />
+              <input type="radio" id="q8a3" name="predictive_q8" />
+              <label for="q8a3">R-Squared</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which metric is sensitive to imbalanced datasets?</p>
+            <form>
+              <input type="radio" id="q9a1" name="predictive_q9" />
+              <label for="q9a1">Accuracy</label><br />
+              <input type="radio" id="q9a2" name="predictive_q9" />
+              <label for="q9a2">Mean Squared Error</label><br />
+              <input type="radio" id="q9a3" name="predictive_q9" />
+              <label for="q9a3">R-Squared</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which metric is used to evaluate the average absolute error in
+              regression?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="predictive_q10" />
+              <label for="q10a1">Mean Absolute Error</label><br />
+              <input type="radio" id="q10a2" name="predictive_q10" />
+              <label for="q10a2">Accuracy</label><br />
+              <input type="radio" id="q10a3" name="predictive_q10" />
+              <label for="q10a3">F1 Score</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="modeling-tools" />
+          <label for="modeling-tools" class="toggle">
+            Tools for Predictive Modeling <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which tool is commonly used for predictive modeling in Python?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="predictive_q1" />
+              <label for="q1a1">Scikit-learn</label><br />
+              <input type="radio" id="q1a2" name="predictive_q1" />
+              <label for="q1a2">Photoshop</label><br />
+              <input type="radio" id="q1a3" name="predictive_q1" />
+              <label for="q1a3">Notepad</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which tool is used for statistical modeling and forecasting?</p>
+            <form>
+              <input type="radio" id="q2a1" name="predictive_q2" />
+              <label for="q2a1">R</label><br />
+              <input type="radio" id="q2a2" name="predictive_q2" />
+              <label for="q2a2">Excel</label><br />
+              <input type="radio" id="q2a3" name="predictive_q2" />
+              <label for="q2a3">Word</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which tool is known for its deep learning capabilities?</p>
+            <form>
+              <input type="radio" id="q3a1" name="predictive_q3" />
+              <label for="q3a1">TensorFlow</label><br />
+              <input type="radio" id="q3a2" name="predictive_q3" />
+              <label for="q3a2">GIMP</label><br />
+              <input type="radio" id="q3a3" name="predictive_q3" />
+              <label for="q3a3">Notepad++</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which tool is used for building models in Jupyter notebooks?</p>
+            <form>
+              <input type="radio" id="q4a1" name="predictive_q4" />
+              <label for="q4a1">Pandas</label><br />
+              <input type="radio" id="q4a2" name="predictive_q4" />
+              <label for="q4a2">Sublime Text</label><br />
+              <input type="radio" id="q4a3" name="predictive_q4" />
+              <label for="q4a3">Atom</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which tool is popular for automated machine learning?</p>
+            <form>
+              <input type="radio" id="q5a1" name="predictive_q5" />
+              <label for="q5a1">AutoML</label><br />
+              <input type="radio" id="q5a2" name="predictive_q5" />
+              <label for="q5a2">Photoshop</label><br />
+              <input type="radio" id="q5a3" name="predictive_q5" />
+              <label for="q5a3">Brackets</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which tool is used for scalable machine learning?</p>
+            <form>
+              <input type="radio" id="q6a1" name="predictive_q6" />
+              <label for="q6a1">Spark MLlib</label><br />
+              <input type="radio" id="q6a2" name="predictive_q6" />
+              <label for="q6a2">Notepad</label><br />
+              <input type="radio" id="q6a3" name="predictive_q6" />
+              <label for="q6a3">Wordpad</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which tool is known for its integration with big data platforms?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="predictive_q7" />
+              <label for="q7a1">H2O.ai</label><br />
+              <input type="radio" id="q7a2" name="predictive_q7" />
+              <label for="q7a2">Vim</label><br />
+              <input type="radio" id="q7a3" name="predictive_q7" />
+              <label for="q7a3">Emacs</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which tool is used for creating ensemble models?</p>
+            <form>
+              <input type="radio" id="q8a1" name="predictive_q8" />
+              <label for="q8a1">XGBoost</label><br />
+              <input type="radio" id="q8a2" name="predictive_q8" />
+              <label for="q8a2">Sublime Text</label><br />
+              <input type="radio" id="q8a3" name="predictive_q8" />
+              <label for="q8a3">Notepad++</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which tool is used for rapid prototyping of models?</p>
+            <form>
+              <input type="radio" id="q9a1" name="predictive_q9" />
+              <label for="q9a1">RapidMiner</label><br />
+              <input type="radio" id="q9a2" name="predictive_q9" />
+              <label for="q9a2">Brackets</label><br />
+              <input type="radio" id="q9a3" name="predictive_q9" />
+              <label for="q9a3">Atom</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which tool is known for its user-friendly interface for modeling?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="predictive_q10" />
+              <label for="q10a1">KNIME</label><br />
+              <input type="radio" id="q10a2" name="predictive_q10" />
+              <label for="q10a2">Sublime Text</label><br />
+              <input type="radio" id="q10a3" name="predictive_q10" />
+              <label for="q10a3">Notepad</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="simple-model" />
+          <label for="simple-model" class="toggle">
+            Building a Simple Model <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the first step in building a simple predictive model?</p>
+            <form>
+              <input type="radio" id="q1a1" name="predictive_q1" />
+              <label for="q1a1">Define the problem</label><br />
+              <input type="radio" id="q1a2" name="predictive_q1" />
+              <label for="q1a2">Evaluate the model</label><br />
+              <input type="radio" id="q1a3" name="predictive_q1" />
+              <label for="q1a3">Deploy the model</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              What is the purpose of splitting data into training and testing
+              sets?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="predictive_q2" />
+              <label for="q2a1">To evaluate model performance</label><br />
+              <input type="radio" id="q2a2" name="predictive_q2" />
+              <label for="q2a2">To visualize data</label><br />
+              <input type="radio" id="q2a3" name="predictive_q2" />
+              <label for="q2a3">To store data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which algorithm is commonly used for a simple regression model?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="predictive_q3" />
+              <label for="q3a1">Linear Regression</label><br />
+              <input type="radio" id="q3a2" name="predictive_q3" />
+              <label for="q3a2">Decision Tree</label><br />
+              <input type="radio" id="q3a3" name="predictive_q3" />
+              <label for="q3a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which algorithm is commonly used for a simple classification
+              model?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="predictive_q4" />
+              <label for="q4a1">Logistic Regression</label><br />
+              <input type="radio" id="q4a2" name="predictive_q4" />
+              <label for="q4a2">Linear Regression</label><br />
+              <input type="radio" id="q4a3" name="predictive_q4" />
+              <label for="q4a3">K-Means</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the purpose of feature selection in building a model?</p>
+            <form>
+              <input type="radio" id="q5a1" name="predictive_q5" />
+              <label for="q5a1">To reduce model complexity</label><br />
+              <input type="radio" id="q5a2" name="predictive_q5" />
+              <label for="q5a2">To visualize data</label><br />
+              <input type="radio" id="q5a3" name="predictive_q5" />
+              <label for="q5a3">To store data</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the purpose of model training?</p>
+            <form>
+              <input type="radio" id="q6a1" name="predictive_q6" />
+              <label for="q6a1">To learn patterns from data</label><br />
+              <input type="radio" id="q6a2" name="predictive_q6" />
+              <label for="q6a2">To visualize data</label><br />
+              <input type="radio" id="q6a3" name="predictive_q6" />
+              <label for="q6a3">To store data</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the purpose of model evaluation?</p>
+            <form>
+              <input type="radio" id="q7a1" name="predictive_q7" />
+              <label for="q7a1">To assess model performance</label><br />
+              <input type="radio" id="q7a2" name="predictive_q7" />
+              <label for="q7a2">To visualize data</label><br />
+              <input type="radio" id="q7a3" name="predictive_q7" />
+              <label for="q7a3">To store data</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a common tool for building a simple model in Python?</p>
+            <form>
+              <input type="radio" id="q8a1" name="predictive_q8" />
+              <label for="q8a1">Scikit-learn</label><br />
+              <input type="radio" id="q8a2" name="predictive_q8" />
+              <label for="q8a2">Photoshop</label><br />
+              <input type="radio" id="q8a3" name="predictive_q8" />
+              <label for="q8a3">Notepad</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is the purpose of hyperparameter tuning?</p>
+            <form>
+              <input type="radio" id="q9a1" name="predictive_q9" />
+              <label for="q9a1">To optimize model performance</label><br />
+              <input type="radio" id="q9a2" name="predictive_q9" />
+              <label for="q9a2">To visualize data</label><br />
+              <input type="radio" id="q9a3" name="predictive_q9" />
+              <label for="q9a3">To store data</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the final step in building a simple model?</p>
+            <form>
+              <input type="radio" id="q10a1" name="predictive_q10" />
+              <label for="q10a1">Model deployment</label><br />
+              <input type="radio" id="q10a2" name="predictive_q10" />
+              <label for="q10a2">Data collection</label><br />
+              <input type="radio" id="q10a3" name="predictive_q10" />
+              <label for="q10a3">Data visualization</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="../Javascript/Build_Predictive_Models.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

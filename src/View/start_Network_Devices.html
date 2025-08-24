@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Network Devices</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Network Devices
+              </li>
+              <li onclick="changeLesson(1)">
+                Lesson 2: Routers, Switches, and Hubs
+              </li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Common Network Topologies
+              </li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Advantages and Disadvantages
+              </li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Designing Network Topologies
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Real-World Network Devices in Use
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: Network Devices & Topologies</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-network-devices" />
+          <label for="intro-network-devices" class="toggle">
+            Introduction to Network Devices
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a network device?</p>
+            <form>
+              <input type="radio" id="q1a1" name="nd_q1" />
+              <label for="q1a1">Hardware for network connectivity</label><br />
+              <input type="radio" id="q1a2" name="nd_q1" />
+              <label for="q1a2">Software for data analysis</label><br />
+              <input type="radio" id="q1a3" name="nd_q1" />
+              <label for="q1a3">A programming language</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is an example of a network device?</p>
+            <form>
+              <input type="radio" id="q2a1" name="nd_q2" />
+              <label for="q2a1">Router</label><br />
+              <input type="radio" id="q2a2" name="nd_q2" />
+              <label for="q2a2">Spreadsheet software</label><br />
+              <input type="radio" id="q2a3" name="nd_q2" />
+              <label for="q2a3">Web browser</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the role of network devices?</p>
+            <form>
+              <input type="radio" id="q3a1" name="nd_q3" />
+              <label for="q3a1">Facilitate communication</label><br />
+              <input type="radio" id="q3a2" name="nd_q3" />
+              <label for="q3a2">Store data locally</label><br />
+              <input type="radio" id="q3a3" name="nd_q3" />
+              <label for="q3a3">Edit images</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which device operates at the Physical Layer?</p>
+            <form>
+              <input type="radio" id="q4a1" name="nd_q4" />
+              <label for="q4a1">Hub</label><br />
+              <input type="radio" id="q4a2" name="nd_q4" />
+              <label for="q4a2">Router</label><br />
+              <input type="radio" id="q4a3" name="nd_q4" />
+              <label for="q4a3">Firewall</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which device operates at the Data Link Layer?</p>
+            <form>
+              <input type="radio" id="q5a1" name="nd_q5" />
+              <label for="q5a1">Switch</label><br />
+              <input type="radio" id="q5a2" name="nd_q5" />
+              <label for="q5a2">Modem</label><br />
+              <input type="radio" id="q5a3" name="nd_q5" />
+              <label for="q5a3">Access point</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which device operates at the Network Layer?</p>
+            <form>
+              <input type="radio" id="q6a1" name="nd_q6" />
+              <label for="q6a1">Router</label><br />
+              <input type="radio" id="q6a2" name="nd_q6" />
+              <label for="q6a2">Hub</label><br />
+              <input type="radio" id="q6a3" name="nd_q6" />
+              <label for="q6a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What connects different network types?</p>
+            <form>
+              <input type="radio" id="q7a1" name="nd_q7" />
+              <label for="q7a1">Gateway</label><br />
+              <input type="radio" id="q7a2" name="nd_q7" />
+              <label for="q7a2">Switch</label><br />
+              <input type="radio" id="q7a3" name="nd_q7" />
+              <label for="q7a3">Hub</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What device connects to the internet?</p>
+            <form>
+              <input type="radio" id="q8a1" name="nd_q8" />
+              <label for="q8a1">Modem</label><br />
+              <input type="radio" id="q8a2" name="nd_q8" />
+              <label for="q8a2">Firewall</label><br />
+              <input type="radio" id="q8a3" name="nd_q8" />
+              <label for="q8a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a wireless network device?</p>
+            <form>
+              <input type="radio" id="q9a1" name="nd_q9" />
+              <label for="q9a1">Access point</label><br />
+              <input type="radio" id="q9a2" name="nd_q9" />
+              <label for="q9a2">Router</label><br />
+              <input type="radio" id="q9a3" name="nd_q9" />
+              <label for="q9a3">Hub</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What protects a network?</p>
+            <form>
+              <input type="radio" id="q10a1" name="nd_q10" />
+              <label for="q10a1">Firewall</label><br />
+              <input type="radio" id="q10a2" name="nd_q10" />
+              <label for="q10a2">Switch</label><br />
+              <input type="radio" id="q10a3" name="nd_q10" />
+              <label for="q10a3">Modem</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="routers-switches-hubs" />
+          <label for="routers-switches-hubs" class="toggle">
+            Routers, Switches, and Hubs <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does a router do?</p>
+            <form>
+              <input type="radio" id="q1a1" name="rsh_q1" />
+              <label for="q1a1">Routes packets between networks</label><br />
+              <input type="radio" id="q1a2" name="rsh_q1" />
+              <label for="q1a2">Connects devices in a LAN</label><br />
+              <input type="radio" id="q1a3" name="rsh_q1" />
+              <label for="q1a3">Broadcasts signals</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does a switch do?</p>
+            <form>
+              <input type="radio" id="q2a1" name="rsh_q2" />
+              <label for="q2a1">Connects devices in a LAN</label><br />
+              <input type="radio" id="q2a2" name="rsh_q2" />
+              <label for="q2a2">Routes packets between networks</label><br />
+              <input type="radio" id="q2a3" name="rsh_q2" />
+              <label for="q2a3">Amplifies signals</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does a hub do?</p>
+            <form>
+              <input type="radio" id="q3a1" name="rsh_q3" />
+              <label for="q3a1">Broadcasts data to all ports</label><br />
+              <input type="radio" id="q3a2" name="rsh_q3" />
+              <label for="q3a2">Routes packets</label><br />
+              <input type="radio" id="q3a3" name="rsh_q3" />
+              <label for="q3a3">Filters traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which device uses MAC addresses?</p>
+            <form>
+              <input type="radio" id="q4a1" name="rsh_q4" />
+              <label for="q4a1">Switch</label><br />
+              <input type="radio" id="q4a2" name="rsh_q4" />
+              <label for="q4a2">Router</label><br />
+              <input type="radio" id="q4a3" name="rsh_q4" />
+              <label for="q4a3">Modem</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which device uses IP addresses?</p>
+            <form>
+              <input type="radio" id="q5a1" name="rsh_q5" />
+              <label for="q5a1">Router</label><br />
+              <input type="radio" id="q5a2" name="rsh_q5" />
+              <label for="q5a2">Hub</label><br />
+              <input type="radio" id="q5a3" name="rsh_q5" />
+              <label for="q5a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which device is least efficient?</p>
+            <form>
+              <input type="radio" id="q6a1" name="rsh_q6" />
+              <label for="q6a1">Hub</label><br />
+              <input type="radio" id="q6a2" name="rsh_q6" />
+              <label for="q6a2">Switch</label><br />
+              <input type="radio" id="q6a3" name="rsh_q6" />
+              <label for="q6a3">Router</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a router feature?</p>
+            <form>
+              <input type="radio" id="q7a1" name="rsh_q7" />
+              <label for="q7a1">NAT</label><br />
+              <input type="radio" id="q7a2" name="rsh_q7" />
+              <label for="q7a2">Broadcasting</label><br />
+              <input type="radio" id="q7a3" name="rsh_q7" />
+              <label for="q7a3">MAC filtering</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a switch feature?</p>
+            <form>
+              <input type="radio" id="q8a1" name="rsh_q8" />
+              <label for="q8a1">VLAN support</label><br />
+              <input type="radio" id="q8a2" name="rsh_q8" />
+              <label for="q8a2">IP routing</label><br />
+              <input type="radio" id="q8a3" name="rsh_q8" />
+              <label for="q8a3">Signal amplification</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a hub limitation?</p>
+            <form>
+              <input type="radio" id="q9a1" name="rsh_q9" />
+              <label for="q9a1">Collisions</label><br />
+              <input type="radio" id="q9a2" name="rsh_q9" />
+              <label for="q9a2">High cost</label><br />
+              <input type="radio" id="q9a3" name="rsh_q9" />
+              <label for="q9a3">Complex setup</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which device is commonly replaced?</p>
+            <form>
+              <input type="radio" id="q10a1" name="rsh_q10" />
+              <label for="q10a1">Hub</label><br />
+              <input type="radio" id="q10a2" name="rsh_q10" />
+              <label for="q10a2">Router</label><br />
+              <input type="radio" id="q10a3" name="rsh_q10" />
+              <label for="q10a3">Switch</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="network-topologies" />
+          <label for="network-topologies" class="toggle">
+            Common Network Topologies <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a network topology?</p>
+            <form>
+              <input type="radio" id="q1a1" name="topo_q1" />
+              <label for="q1a1">Layout of network connections</label><br />
+              <input type="radio" id="q1a2" name="topo_q1" />
+              <label for="q1a2">Type of network protocol</label><br />
+              <input type="radio" id="q1a3" name="topo_q1" />
+              <label for="q1a3">Software for networking</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is the star topology?</p>
+            <form>
+              <input type="radio" id="q2a1" name="topo_q2" />
+              <label for="q2a1">Central hub connection</label><br />
+              <input type="radio" id="q2a2" name="topo_q2" />
+              <label for="q2a2">Circular connections</label><br />
+              <input type="radio" id="q2a3" name="topo_q2" />
+              <label for="q2a3">Point-to-point links</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the bus topology?</p>
+            <form>
+              <input type="radio" id="q3a1" name="topo_q3" />
+              <label for="q3a1">Single shared cable</label><br />
+              <input type="radio" id="q3a2" name="topo_q3" />
+              <label for="q3a2">Central hub connection</label><br />
+              <input type="radio" id="q3a3" name="topo_q3" />
+              <label for="q3a3">Fully connected nodes</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the ring topology?</p>
+            <form>
+              <input type="radio" id="q4a1" name="topo_q4" />
+              <label for="q4a1">Circular connections</label><br />
+              <input type="radio" id="q4a2" name="topo_q4" />
+              <label for="q4a2">Single shared cable</label><br />
+              <input type="radio" id="q4a3" name="topo_q4" />
+              <label for="q4a3">Central hub</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the mesh topology?</p>
+            <form>
+              <input type="radio" id="q5a1" name="topo_q5" />
+              <label for="q5a1">Multiple interconnections</label><br />
+              <input type="radio" id="q5a2" name="topo_q5" />
+              <label for="q5a2">Single cable</label><br />
+              <input type="radio" id="q5a3" name="topo_q5" />
+              <label for="q5a3">Central hub</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a common topology today?</p>
+            <form>
+              <input type="radio" id="q6a1" name="topo_q6" />
+              <label for="q6a1">Star</label><br />
+              <input type="radio" id="q6a2" name="topo_q6" />
+              <label for="q6a2">Bus</label><br />
+              <input type="radio" id="q6a3" name="topo_q6" />
+              <label for="q6a3">Ring</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What topology uses a switch?</p>
+            <form>
+              <input type="radio" id="q7a1" name="topo_q7" />
+              <label for="q7a1">Star</label><br />
+              <input type="radio" id="q7a2" name="topo_q7" />
+              <label for="q7a2">Bus</label><br />
+              <input type="radio" id="q7a3" name="topo_q7" />
+              <label for="q7a3">Mesh</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What topology is prone to collisions?</p>
+            <form>
+              <input type="radio" id="q8a1" name="topo_q8" />
+              <label for="q8a1">Bus</label><br />
+              <input type="radio" id="q8a2" name="topo_q8" />
+              <label for="q8a2">Star</label><br />
+              <input type="radio" id="q8a3" name="topo_q8" />
+              <label for="q8a3">Ring</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What topology is highly reliable?</p>
+            <form>
+              <input type="radio" id="q9a1" name="topo_q9" />
+              <label for="q9a1">Mesh</label><br />
+              <input type="radio" id="q9a2" name="topo_q9" />
+              <label for="q9a2">Bus</label><br />
+              <input type="radio" id="q9a3" name="topo_q9" />
+              <label for="q9a3">Star</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What topology is simple to set up?</p>
+            <form>
+              <input type="radio" id="q10a1" name="topo_q10" />
+              <label for="q10a1">Star</label><br />
+              <input type="radio" id="q10a2" name="topo_q10" />
+              <label for="q10a2">Mesh</label><br />
+              <input type="radio" id="q10a3" name="topo_q10" />
+              <label for="q10a3">Ring</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="advantages-disadvantages" />
+          <label for="advantages-disadvantages" class="toggle">
+            Advantages and Disadvantages <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is an advantage of star topology?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ad_q1" />
+              <label for="q1a1">Easy to manage</label><br />
+              <input type="radio" id="q1a2" name="ad_q1" />
+              <label for="q1a2">High redundancy</label><br />
+              <input type="radio" id="q1a3" name="ad_q1" />
+              <label for="q1a3">Low cost</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a disadvantage of star topology?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ad_q2" />
+              <label for="q2a1">Central point failure</label><br />
+              <input type="radio" id="q2a2" name="ad_q2" />
+              <label for="q2a2">High complexity</label><br />
+              <input type="radio" id="q2a3" name="ad_q2" />
+              <label for="q2a3">Packet loss</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is an advantage of bus topology?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ad_q3" />
+              <label for="q3a1">Low cost</label><br />
+              <input type="radio" id="q3a2" name="ad_q3" />
+              <label for="q3a2">High reliability</label><br />
+              <input type="radio" id="q3a3" name="ad_q3" />
+              <label for="q3a3">Easy to manage</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a disadvantage of bus topology?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ad_q4" />
+              <label for="q4a1">Collisions</label><br />
+              <input type="radio" id="q4a2" name="ad_q4" />
+              <label for="q4a2">High cost</label><br />
+              <input type="radio" id="q4a3" name="ad_q4" />
+              <label for="q4a3">Complex setup</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is an advantage of mesh topology?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ad_q5" />
+              <label for="q5a1">High reliability</label><br />
+              <input type="radio" id="q5a2" name="ad_q5" />
+              <label for="q5a2">Low cost</label><br />
+              <input type="radio" id="q5a3" name="ad_q5" />
+              <label for="q5a3">Simple setup</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a disadvantage of mesh topology?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ad_q6" />
+              <label for="q6a1">High cost</label><br />
+              <input type="radio" id="q6a2" name="ad_q6" />
+              <label for="q6a2">Single point failure</label><br />
+              <input type="radio" id="q6a3" name="ad_q6" />
+              <label for="q6a3">Low reliability</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is an advantage of ring topology?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ad_q7" />
+              <label for="q7a1">No collisions</label><br />
+              <input type="radio" id="q7a2" name="ad_q7" />
+              <label for="q7a2">Low cost</label><br />
+              <input type="radio" id="q7a3" name="ad_q7" />
+              <label for="q7a3">High redundancy</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a disadvantage of ring topology?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ad_q8" />
+              <label for="q8a1">Node failure impact</label><br />
+              <input type="radio" id="q8a2" name="ad_q8" />
+              <label for="q8a2">High cost</label><br />
+              <input type="radio" id="q8a3" name="ad_q8" />
+              <label for="q8a3">Easy to manage</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which topology balances cost and reliability?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ad_q9" />
+              <label for="q9a1">Star</label><br />
+              <input type="radio" id="q9a2" name="ad_q9" />
+              <label for="q9a2">Bus</label><br />
+              <input type="radio" id="q9a3" name="ad_q9" />
+              <label for="q9a3">Mesh</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which topology is outdated?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ad_q10" />
+              <label for="q10a1">Bus</label><br />
+              <input type="radio" id="q10a2" name="ad_q10" />
+              <label for="q10a2">Star</label><br />
+              <input type="radio" id="q10a3" name="ad_q10" />
+              <label for="q10a3">Mesh</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="topology-design" />
+          <label for="topology-design" class="toggle">
+            Designing Network Topologies <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a key factor in topology design?</p>
+            <form>
+              <input type="radio" id="q1a1" name="td_q1" />
+              <label for="q1a1">Scalability</label><br />
+              <input type="radio" id="q1a2" name="td_q1" />
+              <label for="q1a2">Software type</label><br />
+              <input type="radio" id="q1a3" name="td_q1" />
+              <label for="q1a3">Monitor size</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What affects topology choice?</p>
+            <form>
+              <input type="radio" id="q2a1" name="td_q2" />
+              <label for="q2a1">Network size</label><br />
+              <input type="radio" id="q2a2" name="td_q2" />
+              <label for="q2a2">Operating system</label><br />
+              <input type="radio" id="q2a3" name="td_q2" />
+              <label for="q2a3">Screen resolution</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is considered in topology design?</p>
+            <form>
+              <input type="radio" id="q3a1" name="td_q3" />
+              <label for="q3a1">Cost</label><br />
+              <input type="radio" id="q3a2" name="td_q3" />
+              <label for="q3a2">Font style</label><br />
+              <input type="radio" id="q3a3" name="td_q3" />
+              <label for="q3a3">Keyboard type</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What topology is easy to scale?</p>
+            <form>
+              <input type="radio" id="q4a1" name="td_q4" />
+              <label for="q4a1">Star</label><br />
+              <input type="radio" id="q4a2" name="td_q4" />
+              <label for="q4a2">Bus</label><br />
+              <input type="radio" id="q4a3" name="td_q4" />
+              <label for="q4a3">Ring</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What topology is costly to scale?</p>
+            <form>
+              <input type="radio" id="q5a1" name="td_q5" />
+              <label for="q5a1">Mesh</label><br />
+              <input type="radio" id="q5a2" name="td_q5" />
+              <label for="q5a2">Star</label><br />
+              <input type="radio" id="q5a3" name="td_q5" />
+              <label for="q5a3">Bus</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What ensures topology reliability?</p>
+            <form>
+              <input type="radio" id="q6a1" name="td_q6" />
+              <label for="q6a1">Redundancy</label><br />
+              <input type="radio" id="q6a2" name="td_q6" />
+              <label for="q6a2">Single cable</label><br />
+              <input type="radio" id="q6a3" name="td_q6" />
+              <label for="q6a3">Low cost</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What tool aids topology design?</p>
+            <form>
+              <input type="radio" id="q7a1" name="td_q7" />
+              <label for="q7a1">Network simulator</label><br />
+              <input type="radio" id="q7a2" name="td_q7" />
+              <label for="q7a2">Text editor</label><br />
+              <input type="radio" id="q7a3" name="td_q7" />
+              <label for="q7a3">Image editor</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a design consideration?</p>
+            <form>
+              <input type="radio" id="q8a1" name="td_q8" />
+              <label for="q8a1">Performance</label><br />
+              <input type="radio" id="q8a2" name="td_q8" />
+              <label for="q8a2">Monitor brand</label><br />
+              <input type="radio" id="q8a3" name="td_q8" />
+              <label for="q8a3">Mouse type</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What topology suits small networks?</p>
+            <form>
+              <input type="radio" id="q9a1" name="td_q9" />
+              <label for="q9a1">Star</label><br />
+              <input type="radio" id="q9a2" name="td_q9" />
+              <label for="q9a2">Mesh</label><br />
+              <input type="radio" id="q9a3" name="td_q9" />
+              <label for="q9a3">Ring</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What topology suits critical systems?</p>
+            <form>
+              <input type="radio" id="q10a1" name="td_q10" />
+              <label for="q10a1">Mesh</label><br />
+              <input type="radio" id="q10a2" name="td_q10" />
+              <label for="q10a2">Bus</label><br />
+              <input type="radio" id="q10a3" name="td_q10" />
+              <label for="q10a3">Star</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="devices-in-use" />
+          <label for="devices-in-use" class="toggle">
+            Real-World Network Devices in Use
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What device is used in home networks?</p>
+            <form>
+              <input type="radio" id="q1a1" name="rw_q1" />
+              <label for="q1a1">Wireless router</label><br />
+              <input type="radio" id="q1a2" name="rw_q1" />
+              <label for="q1a2">Mainframe</label><br />
+              <input type="radio" id="q1a3" name="rw_q1" />
+              <label for="q1a3">Server cluster</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What device is used in enterprise LANs?</p>
+            <form>
+              <input type="radio" id="q2a1" name="rw_q2" />
+              <label for="q2a1">Managed switch</label><br />
+              <input type="radio" id="q2a2" name="rw_q2" />
+              <label for="q2a2">Hub</label><br />
+              <input type="radio" id="q2a3" name="rw_q2" />
+              <label for="q2a3">Modem</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What device connects branch offices?</p>
+            <form>
+              <input type="radio" id="q3a1" name="rw_q3" />
+              <label for="q3a1">Router</label><br />
+              <input type="radio" id="q3a2" name="rw_q3" />
+              <label for="q3a2">Switch</label><br />
+              <input type="radio" id="q3a3" name="rw_q3" />
+              <label for="q3a3">Hub</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What device secures corporate networks?</p>
+            <form>
+              <input type="radio" id="q4a1" name="rw_q4" />
+              <label for="q4a1">Firewall</label><br />
+              <input type="radio" id="q4a2" name="rw_q4" />
+              <label for="q4a2">Switch</label><br />
+              <input type="radio" id="q4a3" name="rw_q4" />
+              <label for="q4a3">Access point</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What device is used in data centers?</p>
+            <form>
+              <input type="radio" id="q5a1" name="rw_q5" />
+              <label for="q5a1">Core switch</label><br />
+              <input type="radio" id="q5a2" name="rw_q5" />
+              <label for="q5a2">Hub</label><br />
+              <input type="radio" id="q5a3" name="rw_q5" />
+              <label for="q5a3">Modem</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What device supports Wi-Fi in offices?</p>
+            <form>
+              <input type="radio" id="q6a1" name="rw_q6" />
+              <label for="q6a1">Access point</label><br />
+              <input type="radio" id="q6a2" name="rw_q6" />
+              <label for="q6a2">Router</label><br />
+              <input type="radio" id="q6a3" name="rw_q6" />
+              <label for="q6a3">Hub</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What device connects to ISPs?</p>
+            <form>
+              <input type="radio" id="q7a1" name="rw_q7" />
+              <label for="q7a1">Modem</label><br />
+              <input type="radio" id="q7a2" name="rw_q7" />
+              <label for="q7a2">Switch</label><br />
+              <input type="radio" id="q7a3" name="rw_q7" />
+              <label for="q7a3">Firewall</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What device balances network load?</p>
+            <form>
+              <input type="radio" id="q8a1" name="rw_q8" />
+              <label for="q8a1">Load balancer</label><br />
+              <input type="radio" id="q8a2" name="rw_q8" />
+              <label for="q8a2">Hub</label><br />
+              <input type="radio" id="q8a3" name="rw_q8" />
+              <label for="q8a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What device monitors network traffic?</p>
+            <form>
+              <input type="radio" id="q9a1" name="rw_q9" />
+              <label for="q9a1">Packet analyzer</label><br />
+              <input type="radio" id="q9a2" name="rw_q9" />
+              <label for="q9a2">Router</label><br />
+              <input type="radio" id="q9a3" name="rw_q9" />
+              <label for="q9a3">Hub</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What device connects different protocols?</p>
+            <form>
+              <input type="radio" id="q10a1" name="rw_q10" />
+              <label for="q10a1">Gateway</label><br />
+              <input type="radio" id="q10a2" name="rw_q10" />
+              <label for="q10a2">Switch</label><br />
+              <input type="radio" id="q10a3" name="rw_q10" />
+              <label for="q10a3">Modem</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Network_Devices&Topologies.js"></script>
+  </body>
+</html>

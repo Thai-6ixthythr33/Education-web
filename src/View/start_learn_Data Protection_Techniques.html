@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Data Protection</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source
+              src="../../image/Data_Protection_Intro.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Data Protection
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Encryption Techniques</li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Access Control Methods
+              </li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Data Backup Strategies
+              </li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Data Masking and Anonymization
+              </li>
+              <li onclick="changeLesson(5)">Lesson 6: Data Loss Prevention</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-data-protection" />
+          <label for="intro-data-protection" class="toggle">
+            Introduction to Data Protection
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary goal of data protection?</p>
+            <form>
+              <input type="radio" id="q1a1" name="data_q1" />
+              <label for="q1a1"
+                >Safeguard data confidentiality, integrity, and
+                availability</label
+              ><br />
+              <input type="radio" id="q1a2" name="data_q1" />
+              <label for="q1a2">Increase network speed</label><br />
+              <input type="radio" id="q1a3" name="data_q1" />
+              <label for="q1a3">Reduce storage costs</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does the CIA triad stand for in data protection?</p>
+            <form>
+              <input type="radio" id="q2a1" name="data_q2" />
+              <label for="q2a1">Confidentiality, Integrity, Availability</label
+              ><br />
+              <input type="radio" id="q2a2" name="data_q2" />
+              <label for="q2a2">Control, Isolation, Access</label><br />
+              <input type="radio" id="q2a3" name="data_q2" />
+              <label for="q2a3">Compression, Integration, Authentication</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which regulation emphasizes data protection?</p>
+            <form>
+              <input type="radio" id="q3a1" name="data_q3" />
+              <label for="q3a1">GDPR</label><br />
+              <input type="radio" id="q3a2" name="data_q3" />
+              <label for="q3a2">HTTP</label><br />
+              <input type="radio" id="q3a3" name="data_q3" />
+              <label for="q3a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a key component of data protection?</p>
+            <form>
+              <input type="radio" id="q4a1" name="data_q4" />
+              <label for="q4a1">Encryption</label><br />
+              <input type="radio" id="q4a2" name="data_q4" />
+              <label for="q4a2">Network acceleration</label><br />
+              <input type="radio" id="q4a3" name="data_q4" />
+              <label for="q4a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the purpose of a data protection policy?</p>
+            <form>
+              <input type="radio" id="q5a1" name="data_q5" />
+              <label for="q5a1">Define rules for safeguarding data</label><br />
+              <input type="radio" id="q5a2" name="data_q5" />
+              <label for="q5a2">Increase data transfer speed</label><br />
+              <input type="radio" id="q5a3" name="data_q5" />
+              <label for="q5a3">Reduce hardware usage</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a common data protection threat?</p>
+            <form>
+              <input type="radio" id="q6a1" name="data_q6" />
+              <label for="q6a1">Data breach</label><br />
+              <input type="radio" id="q6a2" name="data_q6" />
+              <label for="q6a2">Network optimization</label><br />
+              <input type="radio" id="q6a3" name="data_q6" />
+              <label for="q6a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is data encryption used for?</p>
+            <form>
+              <input type="radio" id="q7a1" name="data_q7" />
+              <label for="q7a1">Protecting data confidentiality</label><br />
+              <input type="radio" id="q7a2" name="data_q7" />
+              <label for="q7a2">Increasing storage capacity</label><br />
+              <input type="radio" id="q7a3" name="data_q7" />
+              <label for="q7a3">Reducing network latency</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a benefit of data backups?</p>
+            <form>
+              <input type="radio" id="q8a1" name="data_q8" />
+              <label for="q8a1">Data recovery after loss</label><br />
+              <input type="radio" id="q8a2" name="data_q8" />
+              <label for="q8a2">Faster data transfer</label><br />
+              <input type="radio" id="q8a3" name="data_q8" />
+              <label for="q8a3">Reduced bandwidth usage</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is data masking used for?</p>
+            <form>
+              <input type="radio" id="q9a1" name="data_q9" />
+              <label for="q9a1">Obscuring sensitive data</label><br />
+              <input type="radio" id="q9a2" name="data_q9" />
+              <label for="q9a2">Compressing data</label><br />
+              <input type="radio" id="q9a3" name="data_q9" />
+              <label for="q9a3">Increasing network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does DLP stand for in data protection?</p>
+            <form>
+              <input type="radio" id="q10a1" name="data_q10" />
+              <label for="q10a1">Data Loss Prevention</label><br />
+              <input type="radio" id="q10a2" name="data_q10" />
+              <label for="q10a2">Data Link Protocol</label><br />
+              <input type="radio" id="q10a3" name="data_q10" />
+              <label for="q10a3">Data Learning Platform</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="encryption-techniques" />
+          <label for="encryption-techniques" class="toggle">
+            Encryption Techniques <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is encryption in data protection?</p>
+            <form>
+              <input type="radio" id="q1a1" name="data_q1" />
+              <label for="q1a1">Converting data into a coded form</label><br />
+              <input type="radio" id="q1a2" name="data_q1" />
+              <label for="q1a2">Compressing data for storage</label><br />
+              <input type="radio" id="q1a3" name="data_q1" />
+              <label for="q1a3">Filtering network traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is symmetric encryption?</p>
+            <form>
+              <input type="radio" id="q2a1" name="data_q2" />
+              <label for="q2a1"
+                >Uses the same key for encryption and decryption</label
+              ><br />
+              <input type="radio" id="q2a2" name="data_q2" />
+              <label for="q2a2"
+                >Uses different keys for encryption and decryption</label
+              ><br />
+              <input type="radio" id="q2a3" name="data_q2" />
+              <label for="q2a3">Does not use keys</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is asymmetric encryption?</p>
+            <form>
+              <input type="radio" id="q3a1" name="data_q3" />
+              <label for="q3a1">Uses a public and private key pair</label><br />
+              <input type="radio" id="q3a2" name="data_q3" />
+              <label for="q3a2">Uses a single key</label><br />
+              <input type="radio" id="q3a3" name="data_q3" />
+              <label for="q3a3">Does not encrypt data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which algorithm is commonly used for symmetric encryption?</p>
+            <form>
+              <input type="radio" id="q4a1" name="data_q4" />
+              <label for="q4a1">AES</label><br />
+              <input type="radio" id="q4a2" name="data_q4" />
+              <label for="q4a2">RSA</label><br />
+              <input type="radio" id="q4a3" name="data_q4" />
+              <label for="q4a3">SHA</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which algorithm is used for asymmetric encryption?</p>
+            <form>
+              <input type="radio" id="q5a1" name="data_q5" />
+              <label for="q5a1">RSA</label><br />
+              <input type="radio" id="q5a2" name="data_q5" />
+              <label for="q5a2">AES</label><br />
+              <input type="radio" id="q5a3" name="data_q5" />
+              <label for="q5a3">DES</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a digital signature used for?</p>
+            <form>
+              <input type="radio" id="q6a1" name="data_q6" />
+              <label for="q6a1">Verifying data integrity and authenticity</label
+              ><br />
+              <input type="radio" id="q6a2" name="data_q6" />
+              <label for="q6a2">Compressing data</label><br />
+              <input type="radio" id="q6a3" name="data_q6" />
+              <label for="q6a3">Increasing network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a hash function used for?</p>
+            <form>
+              <input type="radio" id="q7a1" name="data_q7" />
+              <label for="q7a1">Ensuring data integrity</label><br />
+              <input type="radio" id="q7a2" name="data_q7" />
+              <label for="q7a2">Encrypting data</label><br />
+              <input type="radio" id="q7a3" name="data_q7" />
+              <label for="q7a3">Increasing data transfer speed</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which protocol uses encryption for secure communication?</p>
+            <form>
+              <input type="radio" id="q8a1" name="data_q8" />
+              <label for="q8a1">HTTPS</label><br />
+              <input type="radio" id="q8a2" name="data_q8" />
+              <label for="q8a2">HTTP</label><br />
+              <input type="radio" id="q8a3" name="data_q8" />
+              <label for="q8a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does SSL stand for?</p>
+            <form>
+              <input type="radio" id="q9a1" name="data_q9" />
+              <label for="q9a1">Secure Sockets Layer</label><br />
+              <input type="radio" id="q9a2" name="data_q9" />
+              <label for="q9a2">Standard Security Layer</label><br />
+              <input type="radio" id="q9a3" name="data_q9" />
+              <label for="q9a3">System Security Layer</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the purpose of a public key in encryption?</p>
+            <form>
+              <input type="radio" id="q10a1" name="data_q10" />
+              <label for="q10a1">To encrypt data</label><br />
+              <input type="radio" id="q10a2" name="data_q10" />
+              <label for="q10a2">To decrypt data</label><br />
+              <input type="radio" id="q10a3" name="data_q10" />
+              <label for="q10a3">To compress data</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="access-control-methods" />
+          <label for="access-control-methods" class="toggle">
+            Access Control Methods <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is access control in data protection?</p>
+            <form>
+              <input type="radio" id="q1a1" name="data_q1" />
+              <label for="q1a1"
+                >Restricting data access to authorized users</label
+              ><br />
+              <input type="radio" id="q1a2" name="data_q1" />
+              <label for="q1a2">Compressing data for storage</label><br />
+              <input type="radio" id="q1a3" name="data_q1" />
+              <label for="q1a3">Increasing network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a common access control model?</p>
+            <form>
+              <input type="radio" id="q2a1" name="data_q2" />
+              <label for="q2a1">Role-Based Access Control (RBAC)</label><br />
+              <input type="radio" id="q2a2" name="data_q2" />
+              <label for="q2a2">Data Compression Control</label><br />
+              <input type="radio" id="q2a3" name="data_q2" />
+              <label for="q2a3">Network Speed Control</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the purpose of authentication in access control?</p>
+            <form>
+              <input type="radio" id="q3a1" name="data_q3" />
+              <label for="q3a1">Verify user identity</label><br />
+              <input type="radio" id="q3a2" name="data_q3" />
+              <label for="q3a2">Encrypt data</label><br />
+              <input type="radio" id="q3a3" name="data_q3" />
+              <label for="q3a3">Compress data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is two-factor authentication?</p>
+            <form>
+              <input type="radio" id="q4a1" name="data_q4" />
+              <label for="q4a1">Using two methods to verify identity</label
+              ><br />
+              <input type="radio" id="q4a2" name="data_q4" />
+              <label for="q4a2">Encrypting data twice</label><br />
+              <input type="radio" id="q4a3" name="data_q4" />
+              <label for="q4a3">Compressing data twice</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a biometric access control method?</p>
+            <form>
+              <input type="radio" id="q5a1" name="data_q5" />
+              <label for="q5a1">Using fingerprints or facial recognition</label
+              ><br />
+              <input type="radio" id="q5a2" name="data_q5" />
+              <label for="q5a2">Using network filters</label><br />
+              <input type="radio" id="q5a3" name="data_q5" />
+              <label for="q5a3">Using data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a principle of least privilege?</p>
+            <form>
+              <input type="radio" id="q6a1" name="data_q6" />
+              <label for="q6a1">Granting minimal access needed</label><br />
+              <input type="radio" id="q6a2" name="data_q6" />
+              <label for="q6a2">Maximizing network speed</label><br />
+              <input type="radio" id="q6a3" name="data_q6" />
+              <label for="q6a3">Compressing data</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common access control vulnerability?</p>
+            <form>
+              <input type="radio" id="q7a1" name="data_q7" />
+              <label for="q7a1">Weak authentication methods</label><br />
+              <input type="radio" id="q7a2" name="data_q7" />
+              <label for="q7a2">High network bandwidth</label><br />
+              <input type="radio" id="q7a3" name="data_q7" />
+              <label for="q7a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is multi-factor authentication?</p>
+            <form>
+              <input type="radio" id="q8a1" name="data_q8" />
+              <label for="q8a1">Using multiple methods to verify identity</label
+              ><br />
+              <input type="radio" id="q8a2" name="data_q8" />
+              <label for="q8a2">Encrypting data multiple times</label><br />
+              <input type="radio" id="q8a3" name="data_q8" />
+              <label for="q8a3">Compressing data multiple times</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is an example of something you have in access control?</p>
+            <form>
+              <input type="radio" id="q9a1" name="data_q9" />
+              <label for="q9a1">A security token</label><br />
+              <input type="radio" id="q9a2" name="data_q9" />
+              <label for="q9a2">A password</label><br />
+              <input type="radio" id="q9a3" name="data_q9" />
+              <label for="q9a3">A fingerprint</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is an example of something you are in access control?</p>
+            <form>
+              <input type="radio" id="q10a1" name="data_q10" />
+              <label for="q10a1">A fingerprint</label><br />
+              <input type="radio" id="q10a2" name="data_q10" />
+              <label for="q10a2">A password</label><br />
+              <input type="radio" id="q10a3" name="data_q10" />
+              <label for="q10a3">A security token</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="data-backup-strategies" />
+          <label for="data-backup-strategies" class="toggle">
+            Data Backup Strategies <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary purpose of data backups?</p>
+            <form>
+              <input type="radio" id="q1a1" name="data_q1" />
+              <label for="q1a1">Enable data recovery after loss</label><br />
+              <input type="radio" id="q1a2" name="data_q1" />
+              <label for="q1a2">Increase network speed</label><br />
+              <input type="radio" id="q1a3" name="data_q1" />
+              <label for="q1a3">Compress network traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a full backup?</p>
+            <form>
+              <input type="radio" id="q2a1" name="data_q2" />
+              <label for="q2a1">Copying all data</label><br />
+              <input type="radio" id="q2a2" name="data_q2" />
+              <label for="q2a2">Copying only changed data</label><br />
+              <input type="radio" id="q2a3" name="data_q2" />
+              <label for="q2a3">Encrypting all data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is an incremental backup?</p>
+            <form>
+              <input type="radio" id="q3a1" name="data_q3" />
+              <label for="q3a1"
+                >Backs up only changed data since last backup</label
+              ><br />
+              <input type="radio" id="q3a2" name="data_q3" />
+              <label for="q3a2">Backs up all data every time</label><br />
+              <input type="radio" id="q3a3" name="data_q3" />
+              <label for="q3a3">Compresses all data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a differential backup?</p>
+            <form>
+              <input type="radio" id="q4a1" name="data_q4" />
+              <label for="q4a1"
+                >Backs up data changed since last full backup</label
+              ><br />
+              <input type="radio" id="q4a2" name="data_q4" />
+              <label for="q4a2">Encrypts all data</label><br />
+              <input type="radio" id="q4a3" name="data_q4" />
+              <label for="q4a3">Increases storage capacity</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is the 3-2-1 backup rule?</p>
+            <form>
+              <input type="radio" id="q5a1" name="data_q5" />
+              <label for="q5a1">3 copies, 2 media types, 1 offsite</label><br />
+              <input type="radio" id="q5a2" name="data_q5" />
+              <label for="q5a2">3 encryption keys, 2 backups, 1 server</label
+              ><br />
+              <input type="radio" id="q5a3" name="data_q5" />
+              <label for="q5a3">3 compressions, 2 networks, 1 backup</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a benefit of offsite backups?</p>
+            <form>
+              <input type="radio" id="q6a1" name="data_q6" />
+              <label for="q6a1">Protection against physical disasters</label
+              ><br />
+              <input type="radio" id="q6a2" name="data_q6" />
+              <label for="q6a2">Increased network speed</label><br />
+              <input type="radio" id="q6a3" name="data_q6" />
+              <label for="q6a3">Data compression</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common backup storage medium?</p>
+            <form>
+              <input type="radio" id="q7a1" name="data_q7" />
+              <label for="q7a1">Cloud storage</label><br />
+              <input type="radio" id="q7a2" name="data_q7" />
+              <label for="q7a2">Network routers</label><br />
+              <input type="radio" id="q7a3" name="data_q7" />
+              <label for="q7a3">Data compressors</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge of data backups?</p>
+            <form>
+              <input type="radio" id="q8a1" name="data_q8" />
+              <label for="q8a1">Managing storage costs</label><br />
+              <input type="radio" id="q8a2" name="data_q8" />
+              <label for="q8a2">Increasing network speed</label><br />
+              <input type="radio" id="q8a3" name="data_q8" />
+              <label for="q8a3">Encrypting network traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a backup retention policy?</p>
+            <form>
+              <input type="radio" id="q9a1" name="data_q9" />
+              <label for="q9a1">Rules for how long backups are kept</label
+              ><br />
+              <input type="radio" id="q9a2" name="data_q9" />
+              <label for="q9a2">Data encryption rules</label><br />
+              <input type="radio" id="q9a3" name="data_q9" />
+              <label for="q9a3">Network speed rules</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for effective backups?</p>
+            <form>
+              <input type="radio" id="q10a1" name="data_q10" />
+              <label for="q10a1">Regular testing and verification</label><br />
+              <input type="radio" id="q10a2" name="data_q10" />
+              <label for="q10a2">Network compression</label><br />
+              <input type="radio" id="q10a3" name="data_q10" />
+              <label for="q10a3">Data encryption</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="data-masking-anonymization" />
+          <label for="data-masking-anonymization" class="toggle">
+            Data Masking and Anonymization <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is data masking?</p>
+            <form>
+              <input type="radio" id="q1a1" name="data_q1" />
+              <label for="q1a1">Obscuring sensitive data</label><br />
+              <input type="radio" id="q1a2" name="data_q1" />
+              <label for="q1a2">Compressing data</label><br />
+              <input type="radio" id="q1a3" name="data_q1" />
+              <label for="q1a3">Increasing network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is data anonymization?</p>
+            <form>
+              <input type="radio" id="q2a1" name="data_q2" />
+              <label for="q2a1">Removing identifiable information</label><br />
+              <input type="radio" id="q2a2" name="data_q2" />
+              <label for="q2a2">Encrypting all data</label><br />
+              <input type="radio" id="q2a3" name="data_q2" />
+              <label for="q2a3">Compressing data</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common use of data masking?</p>
+            <form>
+              <input type="radio" id="q3a1" name="data_q3" />
+              <label for="q3a1">Protecting data in test environments</label
+              ><br />
+              <input type="radio" id="q3a2" name="data_q3" />
+              <label for="q3a2">Increasing storage capacity</label><br />
+              <input type="radio" id="q3a3" name="data_q3" />
+              <label for="q3a3">Enhancing network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a benefit of data anonymization?</p>
+            <form>
+              <input type="radio" id="q4a1" name="data_q4" />
+              <label for="q4a1">Compliance with privacy regulations</label
+              ><br />
+              <input type="radio" id="q4a2" name="data_q4" />
+              <label for="q4a2">Faster data transfer</label><br />
+              <input type="radio" id="q4a3" name="data_q4" />
+              <label for="q4a3">Reduced bandwidth usage</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common data masking technique?</p>
+            <form>
+              <input type="radio" id="q5a1" name="data_q5" />
+              <label for="q5a1">Substitution</label><br />
+              <input type="radio" id="q5a2" name="data_q5" />
+              <label for="q5a2">Data compression</label><br />
+              <input type="radio" id="q5a3" name="data_q5" />
+              <label for="q5a3">Network encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a challenge of data masking?</p>
+            <form>
+              <input type="radio" id="q6a1" name="data_q6" />
+              <label for="q6a1">Maintaining data usability</label><br />
+              <input type="radio" id="q6a2" name="data_q6" />
+              <label for="q6a2">Increasing network speed</label><br />
+              <input type="radio" id="q6a3" name="data_q6" />
+              <label for="q6a3">Encrypting all data</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is an example of data to anonymize?</p>
+            <form>
+              <input type="radio" id="q7a1" name="data_q7" />
+              <label for="q7a1">Personal identifiable information</label><br />
+              <input type="radio" id="q7a2" name="data_q7" />
+              <label for="q7a2">Network traffic logs</label><br />
+              <input type="radio" id="q7a3" name="data_q7" />
+              <label for="q7a3">Compressed data</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a static data masking approach?</p>
+            <form>
+              <input type="radio" id="q8a1" name="data_q8" />
+              <label for="q8a1"
+                >Masking data in non-production environments</label
+              ><br />
+              <input type="radio" id="q8a2" name="data_q8" />
+              <label for="q8a2">Encrypting live data</label><br />
+              <input type="radio" id="q8a3" name="data_q8" />
+              <label for="q8a3">Compressing live data</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is dynamic data masking?</p>
+            <form>
+              <input type="radio" id="q9a1" name="data_q9" />
+              <label for="q9a1">Masking data in real-time for users</label
+              ><br />
+              <input type="radio" id="q9a2" name="data_q9" />
+              <label for="q9a2">Backing up data in real-time</label><br />
+              <input type="radio" id="q9a3" name="data_q9" />
+              <label for="q9a3">Encrypting data in real-time</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for effective data masking?</p>
+            <form>
+              <input type="radio" id="q10a1" name="data_q10" />
+              <label for="q10a1">Preserving data format</label><br />
+              <input type="radio" id="q10a2" name="data_q10" />
+              <label for="q10a2">Increasing network speed</label><br />
+              <input type="radio" id="q10a3" name="data_q10" />
+              <label for="q10a3">Compressing data</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="data-loss-prevention" />
+          <label for="data-loss-prevention" class="toggle">
+            Data Loss Prevention <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is Data Loss Prevention (DLP)?</p>
+            <form>
+              <input type="radio" id="q1a1" name="data_q1" />
+              <label for="q1a1"
+                >Preventing unauthorized data access or transfer</label
+              ><br />
+              <input type="radio" id="q1a2" name="data_q1" />
+              <label for="q1a2">Compressing data for storage</label><br />
+              <input type="radio" id="q1a3" name="data_q1" />
+              <label for="q1a3">Increasing network speed</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a common DLP strategy?</p>
+            <form>
+              <input type="radio" id="q2a1" name="data_q2" />
+              <label for="q2a1">Monitoring data in motion</label><br />
+              <input type="radio" id="q2a2" name="data_q2" />
+              <label for="q2a2">Increasing data storage</label><br />
+              <input type="radio" id="q2a3" name="data_q2" />
+              <label for="q2a3">Compressing network traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does DLP typically protect?</p>
+            <form>
+              <input type="radio" id="q3a1" name="data_q3" />
+              <label for="q3a1">Sensitive data</label><br />
+              <input type="radio" id="q3a2" name="data_q3" />
+              <label for="q3a2">Network bandwidth</label><br />
+              <input type="radio" id="q3a3" name="data_q3" />
+              <label for="q3a3">Hardware components</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a common DLP tool feature?</p>
+            <form>
+              <input type="radio" id="q4a1" name="data_q4" />
+              <label for="q4a1">Content inspection</label><br />
+              <input type="radio" id="q4a2" name="data_q4" />
+              <label for="q4a2">Data compression</label><br />
+              <input type="radio" id="q4a3" name="data_q4" />
+              <label for="q4a3">Network acceleration</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a benefit of DLP?</p>
+            <form>
+              <input type="radio" id="q5a1" name="data_q5" />
+              <label for="q5a1">Preventing data breaches</label><br />
+              <input type="radio" id="q5a2" name="data_q5" />
+              <label for="q5a2">Increasing network speed</label><br />
+              <input type="radio" id="q5a3" name="data_q5" />
+              <label for="q5a3">Reducing storage costs</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a DLP policy?</p>
+            <form>
+              <input type="radio" id="q6a1" name="data_q6" />
+              <label for="q6a1">Rules to protect sensitive data</label><br />
+              <input type="radio" id="q6a2" name="data_q6" />
+              <label for="q6a2">Rules to compress data</label><br />
+              <input type="radio" id="q6a3" name="data_q6" />
+              <label for="q6a3">Rules to increase bandwidth</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a common DLP monitoring scope?</p>
+            <form>
+              <input type="radio" id="q7a1" name="data_q7" />
+              <label for="q7a1">Data at rest, in motion, and in use</label
+              ><br />
+              <input type="radio" id="q7a2" name="data_q7" />
+              <label for="q7a2">Network speed and bandwidth</label><br />
+              <input type="radio" id="q7a3" name="data_q7" />
+              <label for="q7a3">Compressed data only</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge of DLP implementation?</p>
+            <form>
+              <input type="radio" id="q8a1" name="data_q8" />
+              <label for="q8a1">Balancing security and usability</label><br />
+              <input type="radio" id="q8a2" name="data_q8" />
+              <label for="q8a2">Increasing network speed</label><br />
+              <input type="radio" id="q8a3" name="data_q8" />
+              <label for="q8a3">Compressing all data</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What integrates with DLP for enhanced protection?</p>
+            <form>
+              <input type="radio" id="q9a1" name="data_q9" />
+              <label for="q9a1">Encryption tools</label><br />
+              <input type="radio" id="q9a2" name="data_q9" />
+              <label for="q9a2">Network routers</label><br />
+              <input type="radio" id="q9a3" name="data_q9" />
+              <label for="q9a3">Data compressors</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a key factor for effective DLP?</p>
+            <form>
+              <input type="radio" id="q10a1" name="data_q10" />
+              <label for="q10a1">Accurate data classification</label><br />
+              <input type="radio" id="q10a2" name="data_q10" />
+              <label for="q10a2">Network compression</label><br />
+              <input type="radio" id="q10a3" name="data_q10" />
+              <label for="q10a3">Bandwidth optimization</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Data_Protection_Techniques.js"></script>
+  </body>
+</html>

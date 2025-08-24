@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Flutter</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Flutter
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Dart Basics</li>
+              <li onclick="changeLesson(2)">Lesson 3: Flutter Widgets</li>
+              <li onclick="changeLesson(3)">Lesson 4: Layouts and Styling</li>
+              <li onclick="changeLesson(4)">Lesson 5: State Management</li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Deploying Flutter Apps
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: Flutter & Dart</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-flutter" />
+          <label for="intro-flutter" class="toggle">
+            Introduction to Flutter <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is Flutter?</p>
+            <form>
+              <input type="radio" id="q1a1" name="if_q1" />
+              <label for="q1a1">UI toolkit for cross-platform apps</label><br />
+              <input type="radio" id="q1a2" name="if_q1" />
+              <label for="q1a2">A programming language</label><br />
+              <input type="radio" id="q1a3" name="if_q1" />
+              <label for="q1a3">A database system</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Who developed Flutter?</p>
+            <form>
+              <input type="radio" id="q2a1" name="if_q2" />
+              <label for="q2a1">Google</label><br />
+              <input type="radio" id="q2a2" name="if_q2" />
+              <label for="q2a2">Microsoft</label><br />
+              <input type="radio" id="q2a3" name="if_q2" />
+              <label for="q2a3">Apple</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What language does Flutter use?</p>
+            <form>
+              <input type="radio" id="q3a1" name="if_q3" />
+              <label for="q3a1">Dart</label><br />
+              <input type="radio" id="q3a2" name="if_q3" />
+              <label for="q3a2">Java</label><br />
+              <input type="radio" id="q3a3" name="if_q3" />
+              <label for="q3a3">Python</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What platforms does Flutter support?</p>
+            <form>
+              <input type="radio" id="q4a1" name="if_q4" />
+              <label for="q4a1">iOS, Android, Web</label><br />
+              <input type="radio" id="q4a2" name="if_q4" />
+              <label for="q4a2">Windows only</label><br />
+              <input type="radio" id="q4a3" name="if_q4" />
+              <label for="q4a3">Linux only</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a key feature of Flutter?</p>
+            <form>
+              <input type="radio" id="q5a1" name="if_q5" />
+              <label for="q5a1">Hot reload</label><br />
+              <input type="radio" id="q5a2" name="if_q5" />
+              <label for="q5a2">Static typing</label><br />
+              <input type="radio" id="q5a3" name="if_q5" />
+              <label for="q5a3">Database querying</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is Flutter’s rendering engine?</p>
+            <form>
+              <input type="radio" id="q6a1" name="if_q6" />
+              <label for="q6a1">Skia</label><br />
+              <input type="radio" id="q6a2" name="if_q6" />
+              <label for="q6a2">WebKit</label><br />
+              <input type="radio" id="q6a3" name="if_q6" />
+              <label for="q6a3">V8</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a Flutter app’s entry point?</p>
+            <form>
+              <input type="radio" id="q7a1" name="if_q7" />
+              <label for="q7a1">main() function</label><br />
+              <input type="radio" id="q7a2" name="if_q7" />
+              <label for="q7a2">init() function</label><br />
+              <input type="radio" id="q7a3" name="if_q7" />
+              <label for="q7a3">start() function</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is Flutter’s UI building block?</p>
+            <form>
+              <input type="radio" id="q8a1" name="if_q8" />
+              <label for="q8a1">Widget</label><br />
+              <input type="radio" id="q8a2" name="if_q8" />
+              <label for="q8a2">Component</label><br />
+              <input type="radio" id="q8a3" name="if_q8" />
+              <label for="q8a3">Module</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What tool is used to create Flutter apps?</p>
+            <form>
+              <input type="radio" id="q9a1" name="if_q9" />
+              <label for="q9a1">Flutter SDK</label><br />
+              <input type="radio" id="q9a2" name="if_q9" />
+              <label for="q9a2">Java SDK</label><br />
+              <input type="radio" id="q9a3" name="if_q9" />
+              <label for="q9a3">Python SDK</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a benefit of Flutter?</p>
+            <form>
+              <input type="radio" id="q10a1" name="if_q10" />
+              <label for="q10a1">Single codebase</label><br />
+              <input type="radio" id="q10a2" name="if_q10" />
+              <label for="q10a2">Multiple codebases</label><br />
+              <input type="radio" id="q10a3" name="if_q10" />
+              <label for="q10a3">No codebase</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="dart-basics" />
+          <label for="dart-basics" class="toggle">
+            Dart Basics <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is Dart?</p>
+            <form>
+              <input type="radio" id="q1a1" name="db_q1" />
+              <label for="q1a1">Programming language</label><br />
+              <input type="radio" id="q1a2" name="db_q1" />
+              <label for="q1a2">UI framework</label><br />
+              <input type="radio" id="q1a3" name="db_q1" />
+              <label for="q1a3">Database system</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a Dart variable declared with?</p>
+            <form>
+              <input type="radio" id="q2a1" name="db_q2" />
+              <label for="q2a1">var</label><br />
+              <input type="radio" id="q2a2" name="db_q2" />
+              <label for="q2a2">let</label><br />
+              <input type="radio" id="q2a3" name="db_q2" />
+              <label for="q2a3">const</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is Dart’s typing system?</p>
+            <form>
+              <input type="radio" id="q3a1" name="db_q3" />
+              <label for="q3a1">Strongly typed</label><br />
+              <input type="radio" id="q3a2" name="db_q3" />
+              <label for="q3a2">Loosely typed</label><br />
+              <input type="radio" id="q3a3" name="db_q3" />
+              <label for="q3a3">No typing</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a Dart function syntax?</p>
+            <form>
+              <input type="radio" id="q4a1" name="db_q4" />
+              <label for="q4a1">void functionName() {}</label><br />
+              <input type="radio" id="q4a2" name="db_q4" />
+              <label for="q4a2">function functionName() {}</label><br />
+              <input type="radio" id="q4a3" name="db_q4" />
+              <label for="q4a3">def functionName():</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is used for Dart loops?</p>
+            <form>
+              <input type="radio" id="q5a1" name="db_q5" />
+              <label for="q5a1">for, while</label><br />
+              <input type="radio" id="q5a2" name="db_q5" />
+              <label for="q5a2">loop, repeat</label><br />
+              <input type="radio" id="q5a3" name="db_q5" />
+              <label for="q5a3">cycle, iterate</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a Dart class?</p>
+            <form>
+              <input type="radio" id="q6a1" name="db_q6" />
+              <label for="q6a1">Blueprint for objects</label><br />
+              <input type="radio" id="q6a2" name="db_q6" />
+              <label for="q6a2">UI component</label><br />
+              <input type="radio" id="q6a3" name="db_q6" />
+              <label for="q6a3">Database table</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is Dart’s null safety feature?</p>
+            <form>
+              <input type="radio" id="q7a1" name="db_q7" />
+              <label for="q7a1">Prevents null errors</label><br />
+              <input type="radio" id="q7a2" name="db_q7" />
+              <label for="q7a2">Enables null values</label><br />
+              <input type="radio" id="q7a3" name="db_q7" />
+              <label for="q7a3">Disables variables</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a Dart list?</p>
+            <form>
+              <input type="radio" id="q8a1" name="db_q8" />
+              <label for="q8a1">Ordered collection</label><br />
+              <input type="radio" id="q8a2" name="db_q8" />
+              <label for="q8a2">Key-value pair</label><br />
+              <input type="radio" id="q8a3" name="db_q8" />
+              <label for="q8a3">Single value</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is used for Dart conditionals?</p>
+            <form>
+              <input type="radio" id="q9a1" name="db_q9" />
+              <label for="q9a1">if, else</label><br />
+              <input type="radio" id="q9a2" name="db_q9" />
+              <label for="q9a2">when, then</label><br />
+              <input type="radio" id="q9a3" name="db_q9" />
+              <label for="q9a3">check, verify</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a Dart async keyword?</p>
+            <form>
+              <input type="radio" id="q10a1" name="db_q10" />
+              <label for="q10a1">Handles asynchronous operations</label><br />
+              <input type="radio" id="q10a2" name="db_q10" />
+              <label for="q10a2">Defines variables</label><br />
+              <input type="radio" id="q10a3" name="db_q10" />
+              <label for="q10a3">Creates widgets</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="flutter-widgets" />
+          <label for="flutter-widgets" class="toggle">
+            Flutter Widgets <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a Flutter widget?</p>
+            <form>
+              <input type="radio" id="q1a1" name="fw_q1" />
+              <label for="q1a1">UI building block</label><br />
+              <input type="radio" id="q1a2" name="fw_q1" />
+              <label for="q1a2">Database query</label><br />
+              <input type="radio" id="q1a3" name="fw_q1" />
+              <label for="q1a3">Network protocol</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a StatelessWidget?</p>
+            <form>
+              <input type="radio" id="q2a1" name="fw_q2" />
+              <label for="q2a1">Immutable UI component</label><br />
+              <input type="radio" id="q2a2" name="fw_q2" />
+              <label for="q2a2">Dynamic UI component</label><br />
+              <input type="radio" id="q2a3" name="fw_q2" />
+              <label for="q2a3">Database connector</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a StatefulWidget?</p>
+            <form>
+              <input type="radio" id="q3a1" name="fw_q3" />
+              <label for="q3a1">Dynamic UI component</label><br />
+              <input type="radio" id="q3a2" name="fw_q3" />
+              <label for="q3a2">Immutable UI component</label><br />
+              <input type="radio" id="q3a3" name="fw_q3" />
+              <label for="q3a3">Network handler</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What widget displays text?</p>
+            <form>
+              <input type="radio" id="q4a1" name="fw_q4" />
+              <label for="q4a1">Text</label><br />
+              <input type="radio" id="q4a2" name="fw_q4" />
+              <label for="q4a2">Image</label><br />
+              <input type="radio" id="q4a3" name="fw_q4" />
+              <label for="q4a3">Button</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What widget handles user input?</p>
+            <form>
+              <input type="radio" id="q5a1" name="fw_q5" />
+              <label for="q5a1">TextField</label><br />
+              <input type="radio" id="q5a2" name="fw_q5" />
+              <label for="q5a2">Container</label><br />
+              <input type="radio" id="q5a3" name="fw_q5" />
+              <label for="q5a3">Row</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What widget is used for buttons?</p>
+            <form>
+              <input type="radio" id="q6a1" name="fw_q6" />
+              <label for="q6a1">ElevatedButton</label><br />
+              <input type="radio" id="q6a2" name="fw_q6" />
+              <label for="q6a2">Text</label><br />
+              <input type="radio" id="q6a3" name="fw_q6" />
+              <label for="q6a3">Image</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What widget arranges children horizontally?</p>
+            <form>
+              <input type="radio" id="q7a1" name="fw_q7" />
+              <label for="q7a1">Row</label><br />
+              <input type="radio" id="q7a2" name="fw_q7" />
+              <label for="q7a2">Column</label><br />
+              <input type="radio" id="q7a3" name="fw_q7" />
+              <label for="q7a3">Stack</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What widget arranges children vertically?</p>
+            <form>
+              <input type="radio" id="q8a1" name="fw_q8" />
+              <label for="q8a1">Column</label><br />
+              <input type="radio" id="q8a2" name="fw_q8" />
+              <label for="q8a2">Row</label><br />
+              <input type="radio" id="q8a3" name="fw_q8" />
+              <label for="q8a3">GridView</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What widget overlaps children?</p>
+            <form>
+              <input type="radio" id="q9a1" name="fw_q9" />
+              <label for="q9a1">Stack</label><br />
+              <input type="radio" id="q9a2" name="fw_q9" />
+              <label for="q9a2">Row</label><br />
+              <input type="radio" id="q9a3" name="fw_q9" />
+              <label for="q9a3">Column</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What widget displays images?</p>
+            <form>
+              <input type="radio" id="q10a1" name="fw_q10" />
+              <label for="q10a1">Image</label><br />
+              <input type="radio" id="q10a2" name="fw_q10" />
+              <label for="q10a2">Text</label><br />
+              <input type="radio" id="q10a3" name="fw_q10" />
+              <label for="q10a3">Button</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="layouts-styling" />
+          <label for="layouts-styling" class="toggle">
+            Layouts and Styling <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What widget defines layout structure?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ls_q1" />
+              <label for="q1a1">Container</label><br />
+              <input type="radio" id="q1a2" name="ls_q1" />
+              <label for="q1a2">Text</label><br />
+              <input type="radio" id="q1a3" name="ls_q1" />
+              <label for="q1a3">Image</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What property styles a Container?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ls_q2" />
+              <label for="q2a1">decoration</label><br />
+              <input type="radio" id="q2a2" name="ls_q2" />
+              <label for="q2a2">text</label><br />
+              <input type="radio" id="q2a3" name="ls_q2" />
+              <label for="q2a3">image</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What widget centers its child?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ls_q3" />
+              <label for="q3a1">Center</label><br />
+              <input type="radio" id="q3a2" name="ls_q3" />
+              <label for="q3a2">Row</label><br />
+              <input type="radio" id="q3a3" name="ls_q3" />
+              <label for="q3a3">Column</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What property aligns children in a Row?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ls_q4" />
+              <label for="q4a1">mainAxisAlignment</label><br />
+              <input type="radio" id="q4a2" name="ls_q4" />
+              <label for="q4a2">crossAxisAlignment</label><br />
+              <input type="radio" id="q4a3" name="ls_q4" />
+              <label for="q4a3">textDirection</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What widget adds padding?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ls_q5" />
+              <label for="q5a1">Padding</label><br />
+              <input type="radio" id="q5a2" name="ls_q5" />
+              <label for="q5a2">Margin</label><br />
+              <input type="radio" id="q5a3" name="ls_q5" />
+              <label for="q5a3">Border</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What widget creates a scrollable list?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ls_q6" />
+              <label for="q6a1">ListView</label><br />
+              <input type="radio" id="q6a2" name="ls_q6" />
+              <label for="q6a2">Row</label><br />
+              <input type="radio" id="q6a3" name="ls_q6" />
+              <label for="q6a3">Column</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What styles text in Flutter?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ls_q7" />
+              <label for="q7a1">TextStyle</label><br />
+              <input type="radio" id="q7a2" name="ls_q7" />
+              <label for="q7a2">BoxDecoration</label><br />
+              <input type="radio" id="q7a3" name="ls_q7" />
+              <label for="q7a3">EdgeInsets</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What widget creates a grid layout?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ls_q8" />
+              <label for="q8a1">GridView</label><br />
+              <input type="radio" id="q8a2" name="ls_q8" />
+              <label for="q8a2">Row</label><br />
+              <input type="radio" id="q8a3" name="ls_q8" />
+              <label for="q8a3">Column</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What property sets Container color?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ls_q9" />
+              <label for="q9a1">color</label><br />
+              <input type="radio" id="q9a2" name="ls_q9" />
+              <label for="q9a2">text</label><br />
+              <input type="radio" id="q9a3" name="ls_q9" />
+              <label for="q9a3">image</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What widget wraps content to fit?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ls_q10" />
+              <label for="q10a1">Wrap</label><br />
+              <input type="radio" id="q10a2" name="ls_q10" />
+              <label for="q10a2">Row</label><br />
+              <input type="radio" id="q10a3" name="ls_q10" />
+              <label for="q10a3">Column</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="state-management" />
+          <label for="state-management" class="toggle">
+            State Management <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is state in Flutter?</p>
+            <form>
+              <input type="radio" id="q1a1" name="sm_q1" />
+              <label for="q1a1">Data that changes UI</label><br />
+              <input type="radio" id="q1a2" name="sm_q1" />
+              <label for="q1a2">Static UI layout</label><br />
+              <input type="radio" id="q1a3" name="sm_q1" />
+              <label for="q1a3">Database schema</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What manages state in StatefulWidget?</p>
+            <form>
+              <input type="radio" id="q2a1" name="sm_q2" />
+              <label for="q2a1">setState()</label><br />
+              <input type="radio" id="q2a2" name="sm_q2" />
+              <label for="q2a2">build()</label><br />
+              <input type="radio" id="q2a3" name="sm_q2" />
+              <label for="q2a3">init()</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a popular state management package?</p>
+            <form>
+              <input type="radio" id="q3a1" name="sm_q3" />
+              <label for="q3a1">Provider</label><br />
+              <input type="radio" id="q3a2" name="sm_q3" />
+              <label for="q3a2">http</label><br />
+              <input type="radio" id="q3a3" name="sm_q3" />
+              <label for="q3a3">sqflite</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a global state management solution?</p>
+            <form>
+              <input type="radio" id="q4a1" name="sm_q4" />
+              <label for="q4a1">Redux</label><br />
+              <input type="radio" id="q4a2" name="sm_q4" />
+              <label for="q4a2">Container</label><br />
+              <input type="radio" id="q4a3" name="sm_q4" />
+              <label for="q4a3">Text</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is used with Provider?</p>
+            <form>
+              <input type="radio" id="q5a1" name="sm_q5" />
+              <label for="q5a1">ChangeNotifier</label><br />
+              <input type="radio" id="q5a2" name="sm_q5" />
+              <label for="q5a3">StatelessWidget</label><br />
+              <input type="radio" id="q5a3" name="sm_q5" />
+              <label for="q5a3">Row</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a reactive state management?</p>
+            <form>
+              <input type="radio" id="q6a1" name="sm_q6" />
+              <label for="q6a1">Riverpod</label><br />
+              <input type="radio" id="q6a2" name="sm_q6" />
+              <label for="q6a2">ListView</label><br />
+              <input type="radio" id="q6a3" name="sm_q6" />
+              <label for="q6a3">TextField</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What updates UI in state management?</p>
+            <form>
+              <input type="radio" id="q7a1" name="sm_q7" />
+              <label for="q7a1">Notify listeners</label><br />
+              <input type="radio" id="q7a2" name="sm_q7" />
+              <label for="q7a2">Build widgets</label><br />
+              <input type="radio" id="q7a3" name="sm_q7" />
+              <label for="q7a3">Route packets</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a simple state management approach?</p>
+            <form>
+              <input type="radio" id="q8a1" name="sm_q8" />
+              <label for="q8a1">InheritedWidget</label><br />
+              <input type="radio" id="q8a2" name="sm_q8" />
+              <label for="q8a2">GridView</label><br />
+              <input type="radio" id="q8a3" name="sm_q8" />
+              <label for="q8a3">Image</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What manages app-wide state?</p>
+            <form>
+              <input type="radio" id="q9a1" name="sm_q9" />
+              <label for="q9a1">Bloc</label><br />
+              <input type="radio" id="q9a2" name="sm_q9" />
+              <label for="q9a2">Container</label><br />
+              <input type="radio" id="q9a3" name="sm_q9" />
+              <label for="q9a3">Text</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a state management benefit?</p>
+            <form>
+              <input type="radio" id="q10a1" name="sm_q10" />
+              <label for="q10a1">Efficient UI updates</label><br />
+              <input type="radio" id="q10a2" name="sm_q10" />
+              <label for="q10a2">Static layouts</label><br />
+              <input type="radio" id="q10a3" name="sm_q10" />
+              <label for="q10a3">Database queries</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="deploying-apps" />
+          <label for="deploying-apps" class="toggle">
+            Deploying Flutter Apps <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What command builds a Flutter app?</p>
+            <form>
+              <input type="radio" id="q1a1" name="da_q1" />
+              <label for="q1a1">flutter build</label><br />
+              <input type="radio" id="q1a2" name="da_q1" />
+              <label for="q1a2">flutter run</label><br />
+              <input type="radio" id="q1a3" name="da_q1" />
+              <label for="q1a3">flutter test</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is needed for iOS deployment?</p>
+            <form>
+              <input type="radio" id="q2a1" name="da_q2" />
+              <label for="q2a1">Apple Developer Account</label><br />
+              <input type="radio" id="q2a2" name="da_q2" />
+              <label for="q2a2">Google Account</label><br />
+              <input type="radio" id="q2a3" name="da_q2" />
+              <label for="q2a3">Microsoft Account</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is needed for Android deployment?</p>
+            <form>
+              <input type="radio" id="q3a1" name="da_q3" />
+              <label for="q3a1">APK or AAB file</label><br />
+              <input type="radio" id="q3a2" name="da_q3" />
+              <label for="q3a2">IPA file</label><br />
+              <input type="radio" id="q3a3" name="da_q3" />
+              <label for="q3a3">EXE file</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What store hosts Android apps?</p>
+            <form>
+              <input type="radio" id="q4a1" name="da_q4" />
+              <label for="q4a1">Google Play Store</label><br />
+              <input type="radio" id="q4a2" name="da_q4" />
+              <label for="q4a2">Apple App Store</label><br />
+              <input type="radio" id="q4a3" name="da_q4" />
+              <label for="q4a3">Microsoft Store</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What store hosts iOS apps?</p>
+            <form>
+              <input type="radio" id="q5a1" name="da_q5" />
+              <label for="q5a1">Apple App Store</label><br />
+              <input type="radio" id="q5a2" name="da_q5" />
+              <label for="q5a2">Google Play Store</label><br />
+              <input type="radio" id="q5a3" name="da_q5" />
+              <label for="q5a3">Microsoft Store</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is needed for app signing?</p>
+            <form>
+              <input type="radio" id="q6a1" name="da_q6" />
+              <label for="q6a1">Keystore file</label><br />
+              <input type="radio" id="q6a2" name="da_q6" />
+              <label for="q6a2">Database file</label><br />
+              <input type="radio" id="q6a3" name="da_q6" />
+              <label for="q6a3">Image file</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What command tests a Flutter app?</p>
+            <form>
+              <input type="radio" id="q7a1" name="da_q7" />
+              <label for="q7a1">flutter test</label><br />
+              <input type="radio" id="q7a2" name="da_q7" />
+              <label for="q7a2">flutter build</label><br />
+              <input type="radio" id="q7a3" name="da_q7" />
+              <label for="q7a3">flutter run</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a Flutter web app output?</p>
+            <form>
+              <input type="radio" id="q8a1" name="da_q8" />
+              <label for="q8a1">HTML, CSS, JS</label><br />
+              <input type="radio" id="q8a2" name="da_q8" />
+              <label for="q8a2">APK file</label><br />
+              <input type="radio" id="q8a3" name="da_q8" />
+              <label for="q8a3">IPA file</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a deployment requirement?</p>
+            <form>
+              <input type="radio" id="q9a1" name="da_q9" />
+              <label for="q9a1">App icon</label><br />
+              <input type="radio" id="q9a2" name=" sda_q9" />
+              <label for="q9a2">Database schema</label><br />
+              <input type="radio" id="q9a3" name="da_q9" />
+              <label for="q9a3">Network protocol</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What optimizes app performance?</p>
+            <form>
+              <input type="radio" id="q10a1" name="da_q10" />
+              <label for="q10a1">Code minification</label><br />
+              <input type="radio" id="q10a2" name="da_q10" />
+              <label for="q10a2">Image expansion</label><br />
+              <input type="radio" id="q10a3" name="da_q10" />
+              <label for="q10a3">File duplication</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/Flutter_Dart.js"></script>
+  </body>
+</html>

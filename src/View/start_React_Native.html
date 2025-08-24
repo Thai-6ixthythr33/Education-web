@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+ <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+   <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to React Native</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to React Native
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Environment Setup</li>
+              <li onclick="changeLesson(2)">Lesson 3: Building Components</li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Styling in React Native
+              </li>
+              <li onclick="changeLesson(4)">Lesson 5: Navigation</li>
+              <li onclick="changeLesson(5)">Lesson 6: Deployment</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: React Native</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-react-native" />
+          <label for="intro-react-native" class="toggle">
+            Introduction to React Native <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is React Native?</p>
+            <form>
+              <input type="radio" id="q1a1" name="irn_q1" />
+              <label for="q1a1">Framework for mobile apps</label><br />
+              <input type="radio" id="q1a2" name="irn_q1" />
+              <label for="q1a2">Web development library</label><br />
+              <input type="radio" id="q1a3" name="irn_q1" />
+              <label for="q1a3">Database system</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Who developed React Native?</p>
+            <form>
+              <input type="radio" id="q2a1" name="irn_q2" />
+              <label for="q2a1">Facebook</label><br />
+              <input type="radio" id="q2a2" name="irn_q2" />
+              <label for="q2a2">Google</label><br />
+              <input type="radio" id="q2a3" name="irn_q2" />
+              <label for="q2a3">Microsoft</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What language is used in React Native?</p>
+            <form>
+              <input type="radio" id="q3a1" name="irn_q3" />
+              <label for="q3a1">JavaScript</label><br />
+              <input type="radio" id="q3a2" name="irn_q3" />
+              <label for="q3a2">Python</label><br />
+              <input type="radio" id="q3a3" name="irn_q3" />
+              <label for="q3a3">Dart</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What platforms does React Native support?</p>
+            <form>
+              <input type="radio" id="q4a1" name="irn_q4" />
+              <label for="q4a1">iOS, Android</label><br />
+              <input type="radio" id="q4a2" name="irn_q4" />
+              <label for="q4a2">Web only</label><br />
+              <input type="radio" id="q4a3" name="irn_q4" />
+              <label for="q4a3">Desktop only</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a key feature of React Native?</p>
+            <form>
+              <input type="radio" id="q5a1" name="irn_q5" />
+              <label for="q5a1">Hot reloading</label><br />
+              <input type="radio" id="q5a2" name="irn_q5" />
+              <label for="q5a2">Static typing</label><br />
+              <input type="radio" id="q5a3" name="irn_q5" />
+              <label for="q5a3">Database querying</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does React Native use for UI?</p>
+            <form>
+              <input type="radio" id="q6a1" name="irn_q6" />
+              <label for="q6a1">Native components</label><br />
+              <input type="radio" id="q6a2" name="irn_q6" />
+              <label for="q6a2">Web components</label><br />
+              <input type="radio" id="q6a3" name="irn_q6" />
+              <label for="q6a3">Custom widgets</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is React Native’s entry point?</p>
+            <form>
+              <input type="radio" id="q7a1" name="irn_q7" />
+              <label for="q7a1">App.js</label><br />
+              <input type="radio" id="q7a2" name="irn_q7" />
+              <label for="q7a2">Main.java</label><br />
+              <input type="radio" id="q7a3" name="irn_q7" />
+              <label for="q7a3">Index.html</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a React Native component?</p>
+            <form>
+              <input type="radio" id="q8a1" name="irn_q8" />
+              <label for="q8a1">Reusable UI element</label><br />
+              <input type="radio" id="q8a2" name="irn_q8" />
+              <label for="q8a2">Database table</label><br />
+              <input type="radio" id="q8a3" name="irn_q8" />
+              <label for="q8a3">Network protocol</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What tool initializes a React Native project?</p>
+            <form>
+              <input type="radio" id="q9a1" name="irn_q9" />
+              <label for="q9a1">npx react-native init</label><br />
+              <input type="radio" id="q9a2" name="irn_q9" />
+              <label for="q9a2">npm create-app</label><br />
+              <input type="radio" id="q9a3" name="irn_q9" />
+              <label for="q9a3">flutter create</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a benefit of React Native?</p>
+            <form>
+              <input type="radio" id="q10a1" name="irn_q10" />
+              <label for="q10a1">Code reuse</label><br />
+              <input type="radio" id="q10a2" name="irn_q10" />
+              <label for="q10a2">Multiple codebases</label><br />
+              <input type="radio" id="q10a3" name="irn_q10" />
+              <label for="q10a3">No UI rendering</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="environment-setup" />
+          <label for="environment-setup" class="toggle">
+            Environment Setup <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is required for React Native development?</p>
+            <form>
+              <input type="radio" id="q1a1" name="es_q1" />
+              <label for="q1a1">Node.js</label><br />
+              <input type="radio" id="q1a2" name="es_q1" />
+              <label for="q1a2">Python</label><br />
+              <input type="radio" id="q1a3" name="es_q1" />
+              <label for="q1a3">Dart</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What tool manages React Native dependencies?</p>
+            <form>
+              <input type="radio" id="q2a1" name="es_q2" />
+              <label for="q2a1">npm</label><br />
+              <input type="radio" id="q2a2" name="es_q2" />
+              <label for="q2a2">pip</label><br />
+              <input type="radio" id="q2a3" name="es_q2" />
+              <label for="q2a3">pub</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is needed for Android development?</p>
+            <form>
+              <input type="radio" id="q3a1" name="es_q3" />
+              <label for="q3a1">Android Studio</label><br />
+              <input type="radio" id="q3a2" name="es_q3" />
+              <label for="q3a2">Xcode</label><br />
+              <input type="radio" id="q3a3" name="es_q3" />
+              <label for="q3a3">Visual Studio</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is needed for iOS development?</p>
+            <form>
+              <input type="radio" id="q4a1" name="es_q4" />
+              <label for="q4a1">Xcode</label><br />
+              <input type="radio" id="q4a2" name="es_q4" />
+              <label for="q4a2">Android Studio</label><br />
+              <input type="radio" id="q4a3" name="es_q4" />
+              <label for="q4a3">Eclipse</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What command runs a React Native app?</p>
+            <form>
+              <input type="radio" id="q5a1" name="es_q5" />
+              <label for="q5a1">npx react-native run-android</label><br />
+              <input type="radio" id="q5a2" name="es_q5" />
+              <label for="q5a2">npm build</label><br />
+              <input type="radio" id="q5a3" name="es_q5" />
+              <label for="q5a3">flutter run</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a React Native CLI tool?</p>
+            <form>
+              <input type="radio" id="q6a1" name="es_q6" />
+              <label for="q6a1">react-native-cli</label><br />
+              <input type="radio" id="q6a2" name="es_q6" />
+              <label for="q6a2">flutter-cli</label><br />
+              <input type="radio" id="q6a3" name="es_q6" />
+              <label for="q6a3">node-cli</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is needed for iOS simulation?</p>
+            <form>
+              <input type="radio" id="q7a1" name="es_q7" />
+              <label for="q7a1">iOS Simulator</label><br />
+              <input type="radio" id="q7a2" name="es_q7" />
+              <label for="q7a2">Android Emulator</label><br />
+              <input type="radio" id="q7a3" name="es_q7" />
+              <label for="q7a3">Web Browser</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What manages JavaScript execution?</p>
+            <form>
+              <input type="radio" id="q8a1" name="es_q8" />
+              <label for="q8a1">Metro Bundler</label><br />
+              <input type="radio" id="q8a2" name="es_q8" />
+              <label for="q8a2">Webpack</label><br />
+              <input type="radio" id="q8a3" name="es_q8" />
+              <label for="q8a3">Babel</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is required for React Native?</p>
+            <form>
+              <input type="radio" id="q9a1" name="es_q9" />
+              <label for="q9a1">JDK</label><br />
+              <input type="radio" id="q9a2" name="es_q9" />
+              <label for="q9a2">Python</label><br />
+              <input type="radio" id="q9a3" name="es_q9" />
+              <label for="q9a3">Dart</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What tool debugs React Native apps?</p>
+            <form>
+              <input type="radio" id="q10a1" name="es_q10" />
+              <label for="q10a1">React Native Debugger</label><br />
+              <input type="radio" id="q10a2" name="es_q10" />
+              <label for="q10a2">Flutter DevTools</label><br />
+              <input type="radio" id="q10a3" name="es_q10" />
+              <label for="q10a3">Node Inspector</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="building-components" />
+          <label for="building-components" class="toggle">
+            Building Components <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a React Native component?</p>
+            <form>
+              <input type="radio" id="q1a1" name="bc_q1" />
+              <label for="q1a1">Reusable UI block</label><br />
+              <input type="radio" id="q1a2" name="bc_q1" />
+              <label for="q1a2">Database query</label><br />
+              <input type="radio" id="q1a3" name="bc_q1" />
+              <label for="q1a3">Network protocol</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a functional component?</p>
+            <form>
+              <input type="radio" id="q2a1" name="bc_q2" />
+              <label for="q2a1">Stateless function</label><br />
+              <input type="radio" id="q2a2" name="bc_q2" />
+              <label for="q2a2">Stateful class</label><br />
+              <input type="radio" id="q2a3" name="bc_q2" />
+              <label for="q2a3">Database connector</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What component displays text?</p>
+            <form>
+              <input type="radio" id="q3a1" name="bc_q3" />
+              <label for="q3a1">Text</label><br />
+              <input type="radio" id="q3a2" name="bc_q3" />
+              <label for="q3a2">Image</label><br />
+              <input type="radio" id="q3a3" name="bc_q3" />
+              <label for="q3a3">Button</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What component handles user input?</p>
+            <form>
+              <input type="radio" id="q4a1" name="bc_q4" />
+              <label for="q4a1">TextInput</label><br />
+              <input type="radio" id="q4a2" name="bc_q4" />
+              <label for="q4a2">View</label><br />
+              <input type="radio" id="q4a3" name="bc_q4" />
+              <label for="q4a3">ScrollView</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What component is a button?</p>
+            <form>
+              <input type="radio" id="q5a1" name="bc_q5" />
+              <label for="q5a1">TouchableOpacity</label><br />
+              <input type="radio" id="q5a2" name="bc_q5" />
+              <label for="q5a2">Text</label><br />
+              <input type="radio" id="q5a3" name="bc_q5" />
+              <label for="q5a3">Image</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What component displays images?</p>
+            <form>
+              <input type="radio" id="q6a1" name="bc_q6" />
+              <label for="q6a1">Image</label><br />
+              <input type="radio" id="q6a2" name="bc_q6" />
+              <label for="q6a2">Text</label><br />
+              <input type="radio" id="q6a3" name="bc_q6" />
+              <label for="q6a3">View</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a core component?</p>
+            <form>
+              <input type="radio" id="q7a1" name="bc_q7" />
+              <label for="q7a1">View</label><br />
+              <input type="radio" id="q7a2" name="bc_q7" />
+              <label for="q7a2">Router</label><br />
+              <input type="radio" id="q7a3" name="bc_q7" />
+              <label for="q7a3">Server</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What manages component state?</p>
+            <form>
+              <input type="radio" id="q8a1" name="bc_q8" />
+              <label for="q8a1">useState</label><br />
+              <input type="radio" id="q8a2" name="bc_q8" />
+              <label for="q8a2">useEffect</label><br />
+              <input type="radio" id="q8a3" name="bc_q8" />
+              <label for="q8a3">useContext</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What component creates a scrollable list?</p>
+            <form>
+              <input type="radio" id="q9a1" name="bc_q9" />
+              <label for="q9a1">FlatList</label><br />
+              <input type="radio" id="q9a2" name="bc_q9" />
+              <label for="q9a2">View</label><br />
+              <input type="radio" id="q9a3" name="bc_q9" />
+              <label for="q9a3">Text</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What passes data to components?</p>
+            <form>
+              <input type="radio" id="q10a1" name="bc_q10" />
+              <label for="q10a1">Props</label><br />
+              <input type="radio" id="q10a2" name="bc_q10" />
+              <label for="q10a2">State</label><br />
+              <input type="radio" id="q10a3" name="bc_q10" />
+              <label for="q10a3">Context</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="styling-react-native" />
+          <label for="styling-react-native" class="toggle">
+            Styling in React Native <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>How is styling applied in React Native?</p>
+            <form>
+              <input type="radio" id="q1a1" name="srn_q1" />
+              <label for="q1a1">StyleSheet</label><br />
+              <input type="radio" id="q1a2" name="srn_q1" />
+              <label for="q1a2">CSS files</label><br />
+              <input type="radio" id="q1a3" name="srn_q1" />
+              <label for="q1a3">Inline HTML</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What property sets background color?</p>
+            <form>
+              <input type="radio" id="q2a1" name="srn_q2" />
+              <label for="q2a1">backgroundColor</label><br />
+              <input type="radio" id="q2a2" name="srn_q2" />
+              <label for="q2a2">color</label><br />
+              <input type="radio" id="q2a3" name="srn_q2" />
+              <label for="q2a3">bgColor</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What layout system is used?</p>
+            <form>
+              <input type="radio" id="q3a1" name="srn_q3" />
+              <label for="q3a1">Flexbox</label><br />
+              <input type="radio" id="q3a2" name="srn_q3" />
+              <label for="q3a2">Grid</label><br />
+              <input type="radio" id="q3a3" name="srn_q3" />
+              <label for="q3a3">Table</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What property aligns items horizontally?</p>
+            <form>
+              <input type="radio" id="q4a1" name="srn_q4" />
+              <label for="q4a1">justifyContent</label><br />
+              <input type="radio" id="q4a2" name="srn_q4" />
+              <label for="q4a2">alignItems</label><br />
+              <input type="radio" id="q4a3" name="srn_q4" />
+              <label for="q4a3">flexDirection</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What property aligns items vertically?</p>
+            <form>
+              <input type="radio" id="q5a1" name="srn_q5" />
+              <label for="q5a1">alignItems</label><br />
+              <input type="radio" id="q5a2" name="srn_q5" />
+              <label for="q5a2">justifyContent</label><br />
+              <input type="radio" id="q5a3" name="srn_q5" />
+              <label for="q5a3">flexWrap</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What sets component spacing?</p>
+            <form>
+              <input type="radio" id="q6a1" name="srn_q6" />
+              <label for="q6a1">margin</label><br />
+              <input type="radio" id="q6a2" name="srn_q6" />
+              <label for="q6a2">border</label><br />
+              <input type="radio" id="q6a3" name="srn_q6" />
+              <label for="q6a3">color</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What styles text in React Native?</p>
+            <form>
+              <input type="radio" id="q7a1" name="srn_q7" />
+              <label for="q7a1">fontSize</label><br />
+              <input type="radio" id="q7a2" name="srn_q7" />
+              <label for="q7a2">backgroundColor</label><br />
+              <input type="radio" id="q7a3" name="srn_q7" />
+              <label for="q7a3">padding</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What property sets component size?</p>
+            <form>
+              <input type="radio" id="q8a1" name="srn_q8" />
+              <label for="q8a1">width</label><br />
+              <input type="radio" id="q8a2" name="srn_q8" />
+              <label for="q8a2">color</label><br />
+              <input type="radio" id="q8a3" name="srn_q8" />
+              <label for="q8a3">border</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a styling limitation?</p>
+            <form>
+              <input type="radio" id="q9a1" name="srn_q9" />
+              <label for="q9a1">No CSS selectors</label><br />
+              <input type="radio" id="q9a2" name="srn_q9" />
+              <label for="q9a2">Full CSS support</label><br />
+              <input type="radio" id="q9a3" name="srn_q9" />
+              <label for="q9a3">HTML styling</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What improves styling performance?</p>
+            <form>
+              <input type="radio" id="q10a1" name="srn_q10" />
+              <label for="q10a1">StyleSheet.create</label><br />
+              <input type="radio" id="q10a2" name="srn_q10" />
+              <label for="q10a2">Inline styles</label><br />
+              <input type="radio" id="q10a3" name="srn_q10" />
+              <label for="q10a3">CSS files</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="navigation" />
+          <label for="navigation" class="toggle">
+            Navigation <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What manages navigation in React Native?</p>
+            <form>
+              <input type="radio" id="q1a1" name="nav_q1" />
+              <label for="q1a1">React Navigation</label><br />
+              <input type="radio" id="q1a2" name="nav_q1" />
+              <label for="q1a2">React Router</label><br />
+              <input type="radio" id="q1a3" name="nav_q1" />
+              <label for="q1a3">Flutter Navigator</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a stack navigator?</p>
+            <form>
+              <input type="radio" id="q2a1" name="nav_q2" />
+              <label for="q2a1">Pushes and pops screens</label><br />
+              <input type="radio" id="q2a2" name="nav_q2" />
+              <label for="q2a2">Tabs for screens</label><br />
+              <input type="radio" id="q2a3" name="nav_q2" />
+              <label for="q2a3">Drawers for screens</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a tab navigator?</p>
+            <form>
+              <input type="radio" id="q3a1" name="nav_q3" />
+              <label for="q3a1">Switches between tabs</label><br />
+              <input type="radio" id="q3a2" name="nav_q3" />
+              <label for="q3a2">Stacks screens</label><br />
+              <input type="radio" id="q3a3" name="nav_q3" />
+              <label for="q3a3">Hides screens</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a drawer navigator?</p>
+            <form>
+              <input type="radio" id="q4a1" name="nav_q4" />
+              <label for="q4a1">Slide-in menu</label><br />
+              <input type="radio" id="q4a2" name="nav_q4" />
+              <label for="q4a2">Tab bar</label><br />
+              <input type="radio" id="q4a3" name="nav_q4" />
+              <label for="q4a3">Stack screen</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What passes data between screens?</p>
+            <form>
+              <input type="radio" id="q5a1" name="nav_q5" />
+              <label for="q5a1">Navigation params</label><br />
+              <input type="radio" id="q5a2" name="nav_q5" />
+              <label for="q5a2">State hooks</label><br />
+              <input type="radio" id="q5a3" name="nav_q5" />
+              <label for="q5a3">Context API</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What navigates to a screen?</p>
+            <form>
+              <input type="radio" id="q6a1" name="nav_q6" />
+              <label for="q6a1">navigation.navigate</label><br />
+              <input type="radio" id="q6a2" name="nav_q6" />
+              <label for="q6a2">navigation.push</label><br />
+              <input type="radio" id="q6a3" name="nav_q6" />
+              <label for="q6a3">navigation.pop</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What goes back to the previous screen?</p>
+            <form>
+              <input type="radio" id="q7a1" name="nav_q7" />
+              <label for="q7a1">navigation.goBack</label><br />
+              <input type="radio" id="q7a2" name="nav_q7" />
+              <label for="q7a2">navigation.navigate</label><br />
+              <input type="radio" id="q7a3" name="nav_q7" />
+              <label for="q7a3">navigation.reset</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What customizes navigation headers?</p>
+            <form>
+              <input type="radio" id="q8a1" name="nav_q8" />
+              <label for="q8a1">screenOptions</label><br />
+              <input type="radio" id="q8a2" name="nav_q8" />
+              <label for="q8a2">styleSheet</label><br />
+              <input type="radio" id="q8a3" name="nav_q8" />
+              <label for="q8a3">props</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What handles deep linking?</p>
+            <form>
+              <input type="radio" id="q9a1" name="nav_q9" />
+              <label for="q9a1">Linking</label><br />
+              <input type="radio" id="q9a2" name="nav_q9" />
+              <label for="q9a2">StyleSheet</label><br />
+              <input type="radio" id="q9a3" name="nav_q9" />
+              <label for="q9a3">FlatList</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What improves navigation performance?</p>
+            <form>
+              <input type="radio" id="q10a1" name="nav_q10" />
+              <label for="q10a1">Lazy loading</label><br />
+              <input type="radio" id="q10a2" name="nav_q10" />
+              <label for="q10a2">Inline styles</label><br />
+              <input type="radio" id="q10a3" name="nav_q10" />
+              <label for="q10a3">Full loading</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="deployment" />
+          <label for="deployment" class="toggle">
+            Deployment <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What command builds a React Native app?</p>
+            <form>
+              <input type="radio" id="q1a1" name="dep_q1" />
+              <label for="q1a1">npx react-native build</label><br />
+              <input type="radio" id="q1a2" name="dep_q1" />
+              <label for="q1a2">npm run</label><br />
+              <input type="radio" id="q1a3" name="dep_q1" />
+              <label for="q1a3">flutter build</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is needed for iOS deployment?</p>
+            <form>
+              <input type="radio" id="q2a1" name="dep_q2" />
+              <label for="q2a1">Apple Developer Account</label><br />
+              <input type="radio" id="q2a2" name="dep_q2" />
+              <label for="q2a2">Google Account</label><br />
+              <input type="radio" id="q2a3" name="dep_q2" />
+              <label for="q2a3">Microsoft Account</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What file is used for Android deployment?</p>
+            <form>
+              <input type="radio" id="q3a1" name="dep_q3" />
+              <label for="q3a1">APK or AAB</label><br />
+              <input type="radio" id="q3a2" name="dep_q3" />
+              <label for="q3a2">IPA</label><br />
+              <input type="radio" id="q3a3" name="dep_q3" />
+              <label for="q3a3">EXE</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What store hosts Android apps?</p>
+            <form>
+              <input type="radio" id="q4a1" name="dep_q4" />
+              <label for="q4a1">Google Play Store</label><br />
+              <input type="radio" id="q4a2" name="dep_q4" />
+              <label for="q4a2">Apple App Store</label><br />
+              <input type="radio" id="q4a3" name="dep_q4" />
+              <label for="q4a3">Microsoft Store</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What store hosts iOS apps?</p>
+            <form>
+              <input type="radio" id="q5a1" name="dep_q5" />
+              <label for="q5a1">Apple App Store</label><br />
+              <input type="radio" id="q5a2" name="dep_q5" />
+              <label for="q5a2">Google Play Store</label><br />
+              <input type="radio" id="q5a3" name="dep_q5" />
+              <label for="q5a3">Microsoft Store</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is needed for app signing?</p>
+            <form>
+              <input type="radio" id="q6a1" name="dep_q6" />
+              <label for="q6a1">Keystore</label><br />
+              <input type="radio" id="q6a2" name="dep_q6" />
+              <label for="q6a2">Database</label><br />
+              <input type="radio" id="q6a3" name="dep_q6" />
+              <label for="q6a3">Image</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What tool tests a React Native app?</p>
+            <form>
+              <input type="radio" id="q7a1" name="dep_q7" />
+              <label for="q7a1">Jest</label><br />
+              <input type="radio" id="q7a2" name="dep_q7" />
+              <label for="q7a2">Mocha</label><br />
+              <input type="radio" id="q7a3" name="dep_q7" />
+              <label for="q7a3">Pytest</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What optimizes app size?</p>
+            <form>
+              <input type="radio" id="q8a1" name="dep_q8" />
+              <label for="q8a1">ProGuard</label><br />
+              <input type="radio" id="q8a2" name="dep_q8" />
+              <label for="q8a2">Babel</label><br />
+              <input type="radio" id="q8a3" name="dep_q8" />
+              <label for="q8a3">Webpack</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a deployment requirement?</p>
+            <form>
+              <input type="radio" id="q9a1" name="dep_q9" />
+              <label for="q9a1">App icon</label><br />
+              <input type="radio" id="q9a2" name="dep_q9" />
+              <label for="q9a2">Database schema</label><br />
+              <input type="radio" id="q9a3" name="dep_q9" />
+              <label for="q9a3">Network protocol</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What manages app releases?</p>
+            <form>
+              <input type="radio" id="q10a1" name="dep_q10" />
+              <label for="q10a1">CodePush</label><br />
+              <input type="radio" id="q10a2" name="dep_q10" />
+              <label for="q10a2">StyleSheet</label><br />
+              <input type="radio" id="q10a3" name="dep_q10" />
+              <label for="q10a3">FlatList</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/React_Native.js"></script>
+  </body>
+</html>

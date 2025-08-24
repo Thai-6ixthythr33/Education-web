@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+       <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+
+  </head>
+  <body>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+              <div class="container-fluid">
+                <a class="navbar-brand" href="../View/index.html"> Online Education</a>
+                <button
+                  class="navbar-toggler"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#navbarNavAltMarkup"
+                  aria-controls="navbarNavAltMarkup"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                  <div class="navbar-nav ms-auto">
+                    <a
+                      class="nav-link active"
+                      aria-current="page"
+                      href="../View/view_all.html"
+                      >Courses</a
+                    >
+                    <a class="nav-link" href="../View/About.html">About</a>
+                    <a class="nav-link" href="../View/Contact.html">Contact</a>
+                  
+                  </div>
+                </div>
+              </div>
+            </nav>
+              <main class="main-content">
+                <div class="left-panel">
+                  <h2 id="lesson-title">Introduction to HTML</h2>
+                  <video
+                    id="lesson-video"
+                    controls
+                    playsinline
+                    poster="placeholder.jpg"
+                  >
+                    <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+
+                <div class="right-panel">
+                  <div class="lessons">
+                    <h3>Video Lessons</h3>
+                    <ul id="lesson-list">
+                      <li class="active" onclick="changeLesson(0)">
+                        Lesson 1: Introduction to HTML
+                      </li>
+                      <li onclick="changeLesson(1)">Lesson 2: HTML Editors</li>
+                      <li onclick="changeLesson(2)">Lesson 3: HTML Elements</li>
+                      <li onclick="changeLesson(3)">Lesson 4: HTML Attributes</li>
+                      <li onclick="changeLesson(4)">Lesson 5: HTML Headings</li>
+                      <li onclick="changeLesson(5)">Lesson 6: HTML Paragraphs</li>
+                    </ul>
+                  </div>
+                  <div class="progress-container">
+                    <div class="progress-bar">
+                      <div class="progress" id="progress-bar" style="width: 33%"></div>
+                    </div>
+                    <span id="progress-text">Lesson 1 of 6</span>
+                    <button class="next-button" onclick="nextLesson()">Next</button>
+                  </div>
+                </div>
+              </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-html" />
+          <label for="intro-html" class="toggle">
+            Introduction to HTML <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does HTML stand for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="html_q1" />
+              <label for="q1a1">Home Testing Mixed Language</label><br />
+              <input type="radio" id="q1a2" name="html_q1" />
+              <label for="q1a2">Hyper Text Markup Language</label><br />
+              <input type="radio" id="q1a3" name="html_q1" />
+              <label for="q1a3">Home Typing Modern Language</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which one of the following headers has the correct HTML syntax?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="html_q2" />
+              <label for="q2a1">{h1:Welcome}</label><br />
+              <input type="radio" id="q2a2" name="html_q2" />
+              <label for="q2a2">{{h1}}Welcome{{:h1}}</label><br />
+              <input type="radio" id="q2a3" name="html_q2" />
+              <label for="q2a3">&lt;h1&gt;Welcome&lt;/h1&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which tag is used to create a hyperlink in HTML?</p>
+            <form>
+              <input type="radio" id="q3a1" name="html_q3" />
+              <label for="q3a1">&lt;link&gt;</label><br />
+              <input type="radio" id="q3a2" name="html_q3" />
+              <label for="q3a2">&lt;a&gt;</label><br />
+              <input type="radio" id="q3a3" name="html_q3" />
+              <label for="q3a3">&lt;href&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which tag is used to insert an image in HTML?</p>
+            <form>
+              <input type="radio" id="q4a1" name="html_q4" />
+              <label for="q4a1">&lt;img&gt;</label><br />
+              <input type="radio" id="q4a2" name="html_q4" />
+              <label for="q4a2">&lt;image&gt;</label><br />
+              <input type="radio" id="q4a3" name="html_q4" />
+              <label for="q4a3">&lt;src&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which attribute is used to specify an image source in HTML?</p>
+            <form>
+              <input type="radio" id="q5a1" name="html_q5" />
+              <label for="q5a1">href</label><br />
+              <input type="radio" id="q5a2" name="html_q5" />
+              <label for="q5a2">src</label><br />
+              <input type="radio" id="q5a3" name="html_q5" />
+              <label for="q5a3">link</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>How do you create a line break in HTML?</p>
+            <form>
+              <input type="radio" id="q6a1" name="html_q6" />
+              <label for="q6a1">&lt;lb&gt;</label><br />
+              <input type="radio" id="q6a2" name="html_q6" />
+              <label for="q6a2">&lt;br&gt;</label><br />
+              <input type="radio" id="q6a3" name="html_q6" />
+              <label for="q6a3">&lt;break&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Which tag is used for creating a list item?</p>
+            <form>
+              <input type="radio" id="q7a1" name="html_q7" />
+              <label for="q7a1">&lt;li&gt;</label><br />
+              <input type="radio" id="q7a2" name="html_q7" />
+              <label for="q7a2">&lt;item&gt;</label><br />
+              <input type="radio" id="q7a3" name="html_q7" />
+              <label for="q7a3">&lt;list&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which tag is used to define a table row?</p>
+            <form>
+              <input type="radio" id="q8a1" name="html_q8" />
+              <label for="q8a1">&lt;row&gt;</label><br />
+              <input type="radio" id="q8a2" name="html_q8" />
+              <label for="q8a2">&lt;tr&gt;</label><br />
+              <input type="radio" id="q8a3" name="html_q8" />
+              <label for="q8a3">&lt;td&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which HTML tag is used to make text bold?</p>
+            <form>
+              <input type="radio" id="q9a1" name="html_q9" />
+              <label for="q9a1">&lt;bold&gt;</label><br />
+              <input type="radio" id="q9a2" name="html_q9" />
+              <label for="q9a2">&lt;b&gt;</label><br />
+              <input type="radio" id="q9a3" name="html_q9" />
+              <label for="q9a3">&lt;strongtext&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>Which HTML tag is used to define a paragraph?</p>
+            <form>
+              <input type="radio" id="q10a1" name="html_q10" />
+              <label for="q10a1">&lt;p&gt;</label><br />
+              <input type="radio" id="q10a2" name="html_q10" />
+              <label for="q10a2">&lt;para&gt;</label><br />
+              <input type="radio" id="q10a3" name="html_q10" />
+              <label for="q10a3">&lt;pg&gt;</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+        <div class="wrapper">
+          <input type="checkbox" id="html-editors" />
+          <label for="html-editors" class="toggle">
+            HTML Editors <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>Which of the following is a commonly used HTML editor?</p>
+            <form>
+              <input type="radio" id="q1a1" name="html_q1" />
+              <label for="q1a1">Sublime Text</label><br />
+              <input type="radio" id="q1a2" name="html_q1" />
+              <label for="q1a2">Photoshop</label><br />
+              <input type="radio" id="q1a3" name="html_q1" />
+              <label for="q1a3">Notepad++</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which of the following editors supports live HTML preview?</p>
+            <form>
+              <input type="radio" id="q2a1" name="html_q2" />
+              <label for="q2a1">Notepad++</label><br />
+              <input type="radio" id="q2a2" name="html_q2" />
+              <label for="q2a2">VS Code</label><br />
+              <input type="radio" id="q2a3" name="html_q2" />
+              <label for="q2a3">GIMP</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which HTML editor is known for its code completion and debugging
+              features?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="html_q3" />
+              <label for="q3a1">Visual Studio Code</label><br />
+              <input type="radio" id="q3a2" name="html_q3" />
+              <label for="q3a2">Wordpad</label><br />
+              <input type="radio" id="q3a3" name="html_q3" />
+              <label for="q3a3">Windows Notepad</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which of the following editors is free and open-source?</p>
+            <form>
+              <input type="radio" id="q4a1" name="html_q4" />
+              <label for="q4a1">Sublime Text</label><br />
+              <input type="radio" id="q4a2" name="html_q4" />
+              <label for="q4a2">Atom</label><br />
+              <input type="radio" id="q4a3" name="html_q4" />
+              <label for="q4a3">WebStorm</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which HTML editor is specifically built for web development and
+              includes tools for HTML, CSS, and JavaScript?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="html_q5" />
+              <label for="q5a1">Brackets</label><br />
+              <input type="radio" id="q5a2" name="html_q5" />
+              <label for="q5a2">Photoshop</label><br />
+              <input type="radio" id="q5a3" name="html_q5" />
+              <label for="q5a3">Microsoft Word</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following HTML editors supports extensions for
+              additional functionalities?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="html_q6" />
+              <label for="q6a1">Notepad++</label><br />
+              <input type="radio" id="q6a2" name="html_q6" />
+              <label for="q6a2">Visual Studio Code</label><br />
+              <input type="radio" id="q6a3" name="html_q6" />
+              <label for="q6a3">Notepad</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which editor is commonly used for collaborative web development?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="html_q7" />
+              <label for="q7a1">CodePen</label><br />
+              <input type="radio" id="q7a2" name="html_q7" />
+              <label for="q7a2">Notepad++</label><br />
+              <input type="radio" id="q7a3" name="html_q7" />
+              <label for="q7a3">Sublime Text</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which HTML editor is most suitable for beginners in web
+              development?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="html_q8" />
+              <label for="q8a1">Brackets</label><br />
+              <input type="radio" id="q8a2" name="html_q8" />
+              <label for="q8a2">Vim</label><br />
+              <input type="radio" id="q8a3" name="html_q8" />
+              <label for="q8a3">Emacs</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which editor has a built-in Git support for version control?</p>
+            <form>
+              <input type="radio" id="q9a1" name="html_q9" />
+              <label for="q9a1">Visual Studio Code</label><br />
+              <input type="radio" id="q9a2" name="html_q9" />
+              <label for="q9a2">Brackets</label><br />
+              <input type="radio" id="q9a3" name="html_q9" />
+              <label for="q9a3">WebStorm</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which of the following is a popular HTML editor with a minimalist
+              user interface?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="html_q10" />
+              <label for="q10a1">Sublime Text</label><br />
+              <input type="radio" id="q10a2" name="html_q10" />
+              <label for="q10a2">Atom</label><br />
+              <input type="radio" id="q10a3" name="html_q10" />
+              <label for="q10a3">Notepad</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="html-elements" />
+          <label for="html-elements" class="toggle">
+            HTML Elements <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element for defining a section
+              of a page?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="html_q1" />
+              <label for="q1a1">&lt;div&gt;</label><br />
+              <input type="radio" id="q1a2" name="html_q1" />
+              <label for="q1a2">&lt;section&gt;</label><br />
+              <input type="radio" id="q1a3" name="html_q1" />
+              <label for="q1a3">&lt;container&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to create a button?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="html_q2" />
+              <label for="q2a1">&lt;button&gt;</label><br />
+              <input type="radio" id="q2a2" name="html_q2" />
+              <label for="q2a2">&lt;input type="button"&gt;</label><br />
+              <input type="radio" id="q2a3" name="html_q2" />
+              <label for="q2a3">&lt;click&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to create an input
+              field?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="html_q3" />
+              <label for="q3a1">&lt;input&gt;</label><br />
+              <input type="radio" id="q3a2" name="html_q3" />
+              <label for="q3a2">&lt;textfield&gt;</label><br />
+              <input type="radio" id="q3a3" name="html_q3" />
+              <label for="q3a3">&lt;textbox&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to link to another
+              webpage?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="html_q4" />
+              <label for="q4a1">&lt;a&gt;</label><br />
+              <input type="radio" id="q4a2" name="html_q4" />
+              <label for="q4a2">&lt;link&gt;</label><br />
+              <input type="radio" id="q4a3" name="html_q4" />
+              <label for="q4a3">&lt;href&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to create an
+              ordered list?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="html_q5" />
+              <label for="q5a1">&lt;ol&gt;</label><br />
+              <input type="radio" id="q5a2" name="html_q5" />
+              <label for="q5a2">&lt;ul&gt;</label><br />
+              <input type="radio" id="q5a3" name="html_q5" />
+              <label for="q5a3">&lt;list&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to create an image?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="html_q6" />
+              <label for="q6a1">&lt;img&gt;</label><br />
+              <input type="radio" id="q6a2" name="html_q6" />
+              <label for="q6a2">&lt;image&gt;</label><br />
+              <input type="radio" id="q6a3" name="html_q6" />
+              <label for="q6a3">&lt;pic&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to create a form?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="html_q7" />
+              <label for="q7a1">&lt;form&gt;</label><br />
+              <input type="radio" id="q7a2" name="html_q7" />
+              <label for="q7a2">&lt;input&gt;</label><br />
+              <input type="radio" id="q7a3" name="html_q7" />
+              <label for="q7a3">&lt;submit&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to define a
+              paragraph?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="html_q8" />
+              <label for="q8a1">&lt;p&gt;</label><br />
+              <input type="radio" id="q8a2" name="html_q8" />
+              <label for="q8a2">&lt;paragraph&gt;</label><br />
+              <input type="radio" id="q8a3" name="html_q8" />
+              <label for="q8a3">&lt;text&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to define a table?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="html_q9" />
+              <label for="q9a1">&lt;table&gt;</label><br />
+              <input type="radio" id="q9a2" name="html_q9" />
+              <label for="q9a2">&lt;tab&gt;</label><br />
+              <input type="radio" id="q9a3" name="html_q9" />
+              <label for="q9a3">&lt;tr&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML element used to define a list
+              item?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="html_q10" />
+              <label for="q10a1">&lt;li&gt;</label><br />
+              <input type="radio" id="q10a2" name="html_q10" />
+              <label for="q10a2">&lt;item&gt;</label><br />
+              <input type="radio" id="q10a3" name="html_q10" />
+              <label for="q10a3">&lt;list&gt;</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="html-attributes" />
+          <label for="html-attributes" class="toggle">
+            HTML Attributes <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to uniquely
+              identify an element?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="html_q1" />
+              <label for="q1a1">id</label><br />
+              <input type="radio" id="q1a2" name="html_q1" />
+              <label for="q1a2">class</label><br />
+              <input type="radio" id="q1a3" name="html_q1" />
+              <label for="q1a3">style</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to define the
+              source of an image?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="html_q2" />
+              <label for="q2a1">src</label><br />
+              <input type="radio" id="q2a2" name="html_q2" />
+              <label for="q2a2">href</label><br />
+              <input type="radio" id="q2a3" name="html_q2" />
+              <label for="q2a3">alt</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to create a link
+              to another webpage?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="html_q3" />
+              <label for="q3a1">href</label><br />
+              <input type="radio" id="q3a2" name="html_q3" />
+              <label for="q3a2">id</label><br />
+              <input type="radio" id="q3a3" name="html_q3" />
+              <label for="q3a3">src</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to set the width
+              and height of an image?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="html_q4" />
+              <label for="q4a1">width, height</label><br />
+              <input type="radio" id="q4a2" name="html_q4" />
+              <label for="q4a2">src, alt</label><br />
+              <input type="radio" id="q4a3" name="html_q4" />
+              <label for="q4a3">size, image</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to add an
+              external style to an element?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="html_q5" />
+              <label for="q5a1">style</label><br />
+              <input type="radio" id="q5a2" name="html_q5" />
+              <label for="q5a2">class</label><br />
+              <input type="radio" id="q5a3" name="html_q5" />
+              <label for="q5a3">id</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to specify the
+              type of an input element?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="html_q6" />
+              <label for="q6a1">type</label><br />
+              <input type="radio" id="q6a2" name="html_q6" />
+              <label for="q6a2">name</label><br />
+              <input type="radio" id="q6a3" name="html_q6" />
+              <label for="q6a3">placeholder</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to specify
+              alternative text for an image?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="html_q7" />
+              <label for="q7a1">alt</label><br />
+              <input type="radio" id="q7a2" name="html_q7" />
+              <label for="q7a2">title</label><br />
+              <input type="radio" id="q7a3" name="html_q7" />
+              <label for="q7a3">src</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to specify the
+              font size of an element?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="html_q8" />
+              <label for="q8a1">style</label><br />
+              <input type="radio" id="q8a2" name="html_q8" />
+              <label for="q8a2">font-size</label><br />
+              <input type="radio" id="q8a3" name="html_q8" />
+              <label for="q8a3">size</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to make an input
+              field required?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="html_q9" />
+              <label for="q9a1">required</label><br />
+              <input type="radio" id="q9a2" name="html_q9" />
+              <label for="q9a2">type</label><br />
+              <input type="radio" id="q9a3" name="html_q9" />
+              <label for="q9a3">disabled</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML attribute used to specify the
+              action of a form?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="html_q10" />
+              <label for="q10a1">action</label><br />
+              <input type="radio" id="q10a2" name="html_q10" />
+              <label for="q10a2">method</label><br />
+              <input type="radio" id="q10a3" name="html_q10" />
+              <label for="q10a3">target</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+        <div class="wrapper">
+          <input type="checkbox" id="html-headings" />
+          <label for="html-headings" class="toggle">
+            HTML Headings <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for the
+              main title of a page?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="html_q1" />
+              <label for="q1a1">&lt;h1&gt;</label><br />
+              <input type="radio" id="q1a2" name="html_q1" />
+              <label for="q1a2">&lt;h2&gt;</label><br />
+              <input type="radio" id="q1a3" name="html_q1" />
+              <label for="q1a3">&lt;h3&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for a
+              subheading under the main title?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="html_q2" />
+              <label for="q2a1">&lt;h2&gt;</label><br />
+              <input type="radio" id="q2a2" name="html_q2" />
+              <label for="q2a2">&lt;h1&gt;</label><br />
+              <input type="radio" id="q2a3" name="html_q2" />
+              <label for="q2a3">&lt;h4&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for a
+              smaller subheading?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="html_q3" />
+              <label for="q3a1">&lt;h3&gt;</label><br />
+              <input type="radio" id="q3a2" name="html_q3" />
+              <label for="q3a2">&lt;h4&gt;</label><br />
+              <input type="radio" id="q3a3" name="html_q3" />
+              <label for="q3a3">&lt;h5&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for a
+              smaller subheading under the previous one?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="html_q4" />
+              <label for="q4a1">&lt;h4&gt;</label><br />
+              <input type="radio" id="q4a2" name="html_q4" />
+              <label for="q4a2">&lt;h3&gt;</label><br />
+              <input type="radio" id="q4a3" name="html_q4" />
+              <label for="q4a3">&lt;h2&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for the
+              smallest subheading?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="html_q5" />
+              <label for="q5a1">&lt;h5&gt;</label><br />
+              <input type="radio" id="q5a2" name="html_q5" />
+              <label for="q5a2">&lt;h6&gt;</label><br />
+              <input type="radio" id="q5a3" name="html_q5" />
+              <label for="q5a3">&lt;h4&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for the
+              second smallest subheading?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="html_q6" />
+              <label for="q6a1">&lt;h5&gt;</label><br />
+              <input type="radio" id="q6a2" name="html_q6" />
+              <label for="q6a2">&lt;h6&gt;</label><br />
+              <input type="radio" id="q6a3" name="html_q6" />
+              <label for="q6a3">&lt;h4&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for the
+              smallest heading?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="html_q7" />
+              <label for="q7a1">&lt;h6&gt;</label><br />
+              <input type="radio" id="q7a2" name="html_q7" />
+              <label for="q7a2">&lt;h5&gt;</label><br />
+              <input type="radio" id="q7a3" name="html_q7" />
+              <label for="q7a3">&lt;h4&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for the
+              third smallest subheading?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="html_q8" />
+              <label for="q8a1">&lt;h4&gt;</label><br />
+              <input type="radio" id="q8a2" name="html_q8" />
+              <label for="q8a2">&lt;h3&gt;</label><br />
+              <input type="radio" id="q8a3" name="html_q8" />
+              <label for="q8a3">&lt;h2&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for the
+              fourth smallest subheading?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="html_q9" />
+              <label for="q9a1">&lt;h3&gt;</label><br />
+              <input type="radio" id="q9a2" name="html_q9" />
+              <label for="q9a2">&lt;h2&gt;</label><br />
+              <input type="radio" id="q9a3" name="html_q9" />
+              <label for="q9a3">&lt;h1&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which of the following is an HTML heading element used for the
+              primary heading on a page?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="html_q10" />
+              <label for="q10a1">&lt;h1&gt;</label><br />
+              <input type="radio" id="q10a2" name="html_q10" />
+              <label for="q10a2">&lt;h3&gt;</label><br />
+              <input type="radio" id="q10a3" name="html_q10" />
+              <label for="q10a3">&lt;h2&gt;</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+        <div class="wrapper">
+          <input type="checkbox" id="html-paragraphs" />
+          <label for="html-paragraphs" class="toggle">
+            HTML Paragraphs <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct HTML element to define a
+              paragraph?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="html_q1" />
+              <label for="q1a1">&lt;p&gt;</label><br />
+              <input type="radio" id="q1a2" name="html_q1" />
+              <label for="q1a2">&lt;paragraph&gt;</label><br />
+              <input type="radio" id="q1a3" name="html_q1" />
+              <label for="q1a3">&lt;text&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is used to close an HTML paragraph element?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="html_q2" />
+              <label for="q2a1">&lt;/p&gt;</label><br />
+              <input type="radio" id="q2a2" name="html_q2" />
+              <label for="q2a2">&lt;/paragraph&gt;</label><br />
+              <input type="radio" id="q2a3" name="html_q2" />
+              <label for="q2a3">&lt;/text&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct usage of a paragraph tag
+              inside HTML?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="html_q3" />
+              <label for="q3a1">&lt;p&gt;This is a paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q3a2" name="html_q3" />
+              <label for="q3a2"
+                >&lt;paragraph&gt;This is a paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q3a3" name="html_q3" />
+              <label for="q3a3"
+                >&lt;text&gt;This is a paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which of the following is an example of a paragraph that contains
+              line breaks inside it?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="html_q4" />
+              <label for="q4a1"
+                >&lt;p&gt;This is a paragraph&lt;br&gt;with a line
+                break&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q4a2" name="html_q4" />
+              <label for="q4a2"
+                >&lt;p&gt;This is a paragraph &lt;break&gt; with a line
+                break&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q4a3" name="html_q4" />
+              <label for="q4a3"
+                >&lt;paragraph&gt;This is a paragraph &lt;break&gt; with a line
+                break&lt;/paragraph&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct way to create a paragraph
+              with a specific class for styling?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="html_q5" />
+              <label for="q5a1"
+                >&lt;p class="text"&gt;This is a paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q5a2" name="html_q5" />
+              <label for="q5a2"
+                >&lt;paragraph class="text"&gt;This is a
+                paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q5a3" name="html_q5" />
+              <label for="q5a3"
+                >&lt;text class="text"&gt;This is a
+                paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following allows you to create multiple paragraphs in
+              HTML?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="html_q6" />
+              <label for="q6a1"
+                >&lt;p&gt;First paragraph&lt;/p&gt;&lt;p&gt;Second
+                paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q6a2" name="html_q6" />
+              <label for="q6a2"
+                >&lt;text&gt;First paragraph&lt;/text&gt;&lt;text&gt;Second
+                paragraph&lt;/text&gt;</label
+              ><br />
+              <input type="radio" id="q6a3" name="html_q6" />
+              <label for="q6a3"
+                >&lt;paragraph&gt;First
+                paragraph&lt;/paragraph&gt;&lt;paragraph&gt;Second
+                paragraph&lt;/paragraph&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which of the following correctly defines a paragraph with a `lang`
+              attribute for the language?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="html_q7" />
+              <label for="q7a1"
+                >&lt;p lang="en"&gt;This is a paragraph in
+                English&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q7a2" name="html_q7" />
+              <label for="q7a2"
+                >&lt;paragraph lang="en"&gt;This is a paragraph in
+                English&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q7a3" name="html_q7" />
+              <label for="q7a3"
+                >&lt;text lang="en"&gt;This is a paragraph in
+                English&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct way to insert a paragraph
+              with text aligned to the center?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="html_q8" />
+              <label for="q8a1"
+                >&lt;p style="text-align: center"&gt;This is a centered
+                paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q8a2" name="html_q8" />
+              <label for="q8a2"
+                >&lt;paragraph style="text-align: center"&gt;This is a centered
+                paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q8a3" name="html_q8" />
+              <label for="q8a3"
+                >&lt;text style="text-align: center"&gt;This is a centered
+                paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which of the following will correctly format a paragraph to have a
+              larger font size?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="html_q9" />
+              <label for="q9a1"
+                >&lt;p style="font-size: 20px"&gt;This is a large
+                paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q9a2" name="html_q9" />
+              <label for="q9a2"
+                >&lt;paragraph style="font-size: 20px"&gt;This is a large
+                paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q9a3" name="html_q9" />
+              <label for="q9a3"
+                >&lt;text style="font-size: 20px"&gt;This is a large
+                paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which of the following can be used to create a paragraph that
+              includes a hyperlink?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="html_q10" />
+              <label for="q10a1"
+                >&lt;p&gt;&lt;a href="https://example.com"&gt;Click
+                here&lt;/a&gt; to visit&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q10a2" name="html_q10" />
+              <label for="q10a2"
+                >&lt;paragraph&gt;&lt;a href="https://example.com"&gt;Click
+                here&lt;/a&gt; to visit&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q10a3" name="html_q10" />
+              <label for="q10a3"
+                >&lt;text&gt;&lt;a href="https://example.com"&gt;Click
+                here&lt;/a&gt; to visit&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

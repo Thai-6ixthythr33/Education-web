@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="left-panel">
+        <h2 id="lesson-title">Introduction to Model Deployment</h2>
+        <video id="lesson-video" controls playsinline poster="placeholder.jpg">
+          <source
+            src="../../image/Model_Deployment_Intro.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="right-panel">
+        <div class="lessons">
+          <h3>Video Lessons</h3>
+          <ul id="lesson-list">
+            <li class="active" onclick="changeLesson(0)">
+              Lesson 1: Introduction to Model Deployment
+            </li>
+            <li onclick="changeLesson(1)">
+              Lesson 2: Model Serialization and Packaging
+            </li>
+            <li onclick="changeLesson(2)">
+              Lesson 3: Cloud Platforms for Deployment
+            </li>
+            <li onclick="changeLesson(3)">
+              Lesson 4: API Integration for Models
+            </li>
+            <li onclick="changeLesson(4)">
+              Lesson 5: Scalability and Monitoring
+            </li>
+            <li onclick="changeLesson(5)">
+              Lesson 6: CI/CD Pipelines for Model Deployment
+            </li>
+          </ul>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress" id="progress-bar" style="width: 33%"></div>
+          </div>
+          <span id="progress-text">Lesson 1 of 6</span>
+          <button class="next-button" onclick="nextLesson()">Next</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- FAQ Section starting here -->
+    <section class="faq-section">
+      <h2>Exercises</h2>
+
+      <!-- Lesson 1: Introduction to Model Deployment -->
+      <div class="wrapper">
+        <input type="checkbox" id="intro-deployment" />
+        <label for="intro-deployment" class="toggle">
+          Introduction to Model Deployment <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is the main purpose of model deployment?</p>
+          <form>
+            <input type="radio" id="q1a1" name="dep_q1" />
+            <label for="q1a1">To train machine learning models</label><br />
+            <input type="radio" id="q1a2" name="dep_q1" />
+            <label for="q1a2">To make models accessible for predictions</label
+            ><br />
+            <input type="radio" id="q1a3" name="dep_q1" />
+            <label for="q1a3">To store data in a database</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>Which environment is commonly used for deploying models?</p>
+          <form>
+            <input type="radio" id="q2a1" name="dep_q2" />
+            <label for="q2a1">Cloud platforms</label><br />
+            <input type="radio" id="q2a2" name="dep_q2" />
+            <label for="q2a2">Local text editors</label><br />
+            <input type="radio" id="q2a3" name="dep_q2" />
+            <label for="q2a3">Spreadsheets</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 2: Model Serialization and Packaging -->
+      <div class="wrapper">
+        <input type="checkbox" id="serialization" />
+        <label for="serialization" class="toggle">
+          Model Serialization and Packaging
+          <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is model serialization in the context of machine learning?</p>
+          <form>
+            <input type="radio" id="q1a1" name="ser_q1" />
+            <label for="q1a1"
+              >Converting a model into a format for storage or transfer</label
+            ><br />
+            <input type="radio" id="q1a2" name="ser_q1" />
+            <label for="q1a2">Training a model on new data</label><br />
+            <input type="radio" id="q1a3" name="ser_q1" />
+            <label for="q1a3">Visualizing model performance</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>
+            Which format is commonly used for serializing machine learning
+            models?
+          </p>
+          <form>
+            <input type="radio" id="q2a1" name="ser_q2" />
+            <label for="q2a1">Pickle</label><br />
+            <input type="radio" id="q2a2" name="ser_q2" />
+            <label for="q2a2">JPEG</label><br />
+            <input type="radio" id="q2a3" name="ser_q2" />
+            <label for="q2a3">CSV</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 3: Cloud Platforms for Deployment -->
+      <div class="wrapper">
+        <input type="checkbox" id="cloud-platforms" />
+        <label for="cloud-platforms" class="toggle">
+          Cloud Platforms for Deployment <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>
+            Which of the following is a popular cloud platform for model
+            deployment?
+          </p>
+          <form>
+            <input type="radio" id="q1a1" name="cloud_q1" />
+            <label for="q1a1">AWS SageMaker</label><br />
+            <input type="radio" id="q1a2" name="cloud_q1" />
+            <label for="q1a2">Microsoft Word</label><br />
+            <input type="radio" id="q1a3" name="cloud_q1" />
+            <label for="q1a3">Notepad</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a benefit of using cloud platforms for deployment?</p>
+          <form>
+            <input type="radio" id="q2a1" name="cloud_q2" />
+            <label for="q2a1">Scalability and flexibility</label><br />
+            <input type="radio" id="q2a2" name="cloud_q2" />
+            <label for="q2a2">Reduced model accuracy</label><br />
+            <input type="radio" id="q2a3" name="cloud_q2" />
+            <label for="q2a3">Limited storage capacity</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 4: API Integration for Models -->
+      <div class="wrapper">
+        <input type="checkbox" id="api-integration" />
+        <label for="api-integration" class="toggle">
+          API Integration for Models <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is the purpose of integrating a model with an API?</p>
+          <form>
+            <input type="radio" id="q1a1" name="api_q1" />
+            <label for="q1a1"
+              >To enable remote access to model predictions</label
+            ><br />
+            <input type="radio" id="q1a2" name="api_q1" />
+            <label for="q1a2">To train the model</label><br />
+            <input type="radio" id="q1a3" name="api_q1" />
+            <label for="q1a3">To store model data locally</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>Which framework is commonly used for creating model APIs?</p>
+          <form>
+            <input type="radio" id="q2a1" name="api_q2" />
+            <label for="q2a1">Flask</label><br />
+            <input type="radio" id="q2a2" name="api_q2" />
+            <label for="q2a2">Excel</label><br />
+            <input type="radio" id="q2a3" name="api_q2" />
+            <label for="q2a3">Photoshop</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 5: Scalability and Monitoring -->
+      <div class="wrapper">
+        <input type="checkbox" id="scalability-monitoring" />
+        <label for="scalability-monitoring" class="toggle">
+          Scalability and Monitoring <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What does scalability refer to in model deployment?</p>
+          <form>
+            <input type="radio" id="q1a1" name="scale_q1" />
+            <label for="q1a1">Ability to handle increased load</label><br />
+            <input type="radio" id="q1a2" name="scale_q1" />
+            <label for="q1a2">Reducing model size</label><br />
+            <input type="radio" id="q1a3" name="scale_q1" />
+            <label for="q1a3">Decreasing prediction accuracy</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>Which tool is commonly used for monitoring deployed models?</p>
+          <form>
+            <input type="radio" id="q2a1" name="scale_q2" />
+            <label for="q2a1">Prometheus</label><br />
+            <input type="radio" id="q2a2" name="scale_q2" />
+            <label for="q2a2">Microsoft Word</label><br />
+            <input type="radio" id="q2a3" name="scale_q2" />
+            <label for="q2a3">Notepad</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <!-- Lesson 6: CI/CD Pipelines for Model Deployment -->
+      <div class="wrapper">
+        <input type="checkbox" id="cicd-pipelines" />
+        <label for="cicd-pipelines" class="toggle">
+          CI/CD Pipelines for Model Deployment
+          <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What does CI/CD stand for in the context of model deployment?</p>
+          <form>
+            <input type="radio" id="q1a1" name="cicd_q1" />
+            <label for="q1a1"
+              >Continuous Integration/Continuous Deployment</label
+            ><br />
+            <input type="radio" id="q1a2" name="cicd_q1" />
+            <label for="q1a2">Centralized Input/Continuous Data</label><br />
+            <input type="radio" id="q1a3" name="cicd_q1" />
+            <label for="q1a3">Code Inspection/Centralized Deployment</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>Which tool is commonly used for CI/CD pipelines?</p>
+          <form>
+            <input type="radio" id="q2a1" name="cicd_q2" />
+            <label for="q2a1">Jenkins</label><br />
+            <input type="radio" id="q2a2" name="cicd_q2" />
+            <label for="q2a2">Excel</label><br />
+            <input type="radio" id="q2a3" name="cicd_q2" />
+            <label for="q2a3">Photoshop</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Network Security</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Network Security
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Threats and Vulnerabilities</li>
+              <li onclick="changeLesson(2)">Lesson 3: Firewalls and Antivirus Tools</li>
+              <li onclick="changeLesson(3)">Lesson 4: Encryption and Secure Protocols</li>
+              <li onclick="changeLesson(4)">Lesson 5: Access Control and Authentication</li>
+              <li onclick="changeLesson(5)">Lesson 6: Security Best Practices</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 16.67%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: Basic Network Security</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-network-security" />
+          <label for="intro-network-security" class="toggle">
+            Introduction to Network Security <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is network security?</p>
+            <form>
+              <input type="radio" id="q1a1" name="ns_q1" />
+              <label for="q1a1">Protecting network data</label><br />
+              <input type="radio" id="q1a2" name="ns_q1" />
+              <label for="q1a2">Designing network hardware</label><br />
+              <input type="radio" id="q1a3" name="ns_q1" />
+              <label for="q1a3">Programming applications</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a goal of network security?</p>
+            <form>
+              <input type="radio" id="q2a1" name="ns_q2" />
+              <label for="q2a1">Ensure confidentiality</label><br />
+              <input type="radio" id="q2a2" name="ns_q2" />
+              <label for="q2a2">Increase network speed</label><br />
+              <input type="radio" id="q2a3" name="ns_q2" />
+              <label for="q2a3">Reduce hardware costs</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does network security protect against?</p>
+            <form>
+              <input type="radio" id="q3a1" name="ns_q3" />
+              <label for="q3a1">Unauthorized access</label><br />
+              <input type="radio" id="q3a2" name="ns_q3" />
+              <label for="q3a2">Physical damage</label><br />
+              <input type="radio" id="q3a3" name="ns_q3" />
+              <label for="q3a3">Software bugs</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a component of network security?</p>
+            <form>
+              <input type="radio" id="q4a1" name="ns_q4" />
+              <label for="q4a1">Firewall</label><br />
+              <input type="radio" id="q4a2" name="ns_q4" />
+              <label for="q4a2">Router</label><br />
+              <input type="radio" id="q4a3" name="ns_q4" />
+              <label for="q4a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What principle ensures data integrity?</p>
+            <form>
+              <input type="radio" id="q5a1" name="ns_q5" />
+              <label for="q5a1">Hashing</label><br />
+              <input type="radio" id="q5a2" name="ns_q5" />
+              <label for="q5a2">Routing</label><br />
+              <input type="radio" id="q5a3" name="ns_q5" />
+              <label for="q5a3">Switching</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a network security measure?</p>
+            <form>
+              <input type="radio" id="q6a1" name="ns_q6" />
+              <label for="q6a1">Encryption</label><br />
+              <input type="radio" id="q6a2" name="ns_q6" />
+              <label for="q6a2">Load balancing</label><br />
+              <input type="radio" id="q6a3" name="ns_q6" />
+              <label for="q6a3">Packet forwarding</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What does CIA stand for in security?</p>
+            <form>
+              <input type="radio" id="q7a1" name="ns_q7" />
+              <label for="q7a1">Confidentiality, Integrity, Availability</label><br />
+              <input type="radio" id="q7a2" name="ns_q7" />
+              <label for="q7a2">Control, Isolation, Access</label><br />
+              <input type="radio" id="q7a3" name="ns_q7" />
+              <label for="q7a3">Connectivity, Inspection, Authentication</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a network security tool?</p>
+            <form>
+              <input type="radio" id="q8a1" name="ns_q8" />
+              <label for="q8a1">Antivirus</label><br />
+              <input type="radio" id="q8a2" name="ns_q8" />
+              <label for="q8a2">Text editor</label><br />
+              <input type="radio" id="q8a3" name="ns_q8" />
+              <label for="q8a3">Spreadsheet</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What monitors network traffic?</p>
+            <form>
+              <input type="radio" id="q9a1" name="ns_q9" />
+              <label for="q9a1">IDS</label><br />
+              <input type="radio" id="q9a2" name="ns_q9" />
+              <label for="q9a2">Router</label><br />
+              <input type="radio" id="q9a3" name="ns_q9" />
+              <label for="q9a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a network security practice?</p>
+            <form>
+              <input type="radio" id="q10a1" name="ns_q10" />
+              <label for="q10a1">Regular updates</label><br />
+              <input type="radio" id="q10a2" name="ns_q10" />
+              <label for="q10a2">Frequent reboots</label><br />
+              <input type="radio" id="q10a3" name="ns_q10" />
+              <label for="q10a3">Static IPs</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="threats-vulnerabilities" />
+          <label for="threats-vulnerabilities" class="toggle">
+            Threats and Vulnerabilities <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a network threat?</p>
+            <form>
+              <input type="radio" id="q1a1" name="tv_q1" />
+              <label for="q1a1">Malware</label><br />
+              <input type="radio" id="q1a2" name="tv_q1" />
+              <label for="q1a2">Router</label><br />
+              <input type="radio" id="q1a3" name="tv_q1" />
+              <label for="q1a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a vulnerability?</p>
+            <form>
+              <input type="radio" id="q2a1" name="tv_q2" />
+              <label for="q2a1">Weak password</label><br />
+              <input type="radio" id="q2a2" name="tv_q2" />
+              <label for="q2a2">Fast network</label><br />
+              <input type="radio" id="q2a3" name="tv_q2" />
+              <label for="q2a3">Strong encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a type of malware?</p>
+            <form>
+              <input type="radio" id="q3a1" name="tv_q3" />
+              <label for="q3a1">Virus</label><br />
+              <input type="radio" id="q3a2" name="tv_q3" />
+              <label for="q3a2">Firewall</label><br />
+              <input type="radio" id="q3a3" name="tv_q3" />
+              <label for="q3a3">Router</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is phishing?</p>
+            <form>
+              <input type="radio" id="q4a1" name="tv_q4" />
+              <label for="q4a1">Social engineering attack</label><br />
+              <input type="radio" id="q4a2" name="tv_q4" />
+              <label for="q4a2">Network protocol</label><br />
+              <input type="radio" id="q4a3" name="tv_q4" />
+              <label for="q4a3">Encryption method</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a DDoS attack?</p>
+            <form>
+              <input type="radio" id="q5a1" name="tv_q5" />
+              <label for="q5a1">Overwhelm server</label><br />
+              <input type="radio" id="q5a2" name="tv_q5" />
+              <label for="q5a2">Encrypt data</label><br />
+              <input type="radio" id="q5a3" name="tv_q5" />
+              <label for="q5a3">Route packets</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a common vulnerability?</p>
+            <form>
+              <input type="radio" id="q6a1" name="tv_q6" />
+              <label for="q6a1">Outdated software</label><br />
+              <input type="radio" id="q6a2" name="tv_q6" />
+              <label for="q6a2">High bandwidth</label><br />
+              <input type="radio" id="q6a3" name="tv_q6" />
+              <label for="q6a3">New hardware</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a man-in-the-middle attack?</p>
+            <form>
+              <input type="radio" id="q7a1" name="tv_q7" />
+              <label for="q7a1">Intercepting communication</label><br />
+              <input type="radio" id="q7a2" name="tv_q7" />
+              <label for="q7a2">Encrypting data</label><br />
+              <input type="radio" id="q7a3" name="tv_q7" />
+              <label for="q7a3">Routing traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What exploits vulnerabilities?</p>
+            <form>
+              <input type="radio" id="q8a1" name="tv_q8" />
+              <label for="q8a1">Exploit kit</label><br />
+              <input type="radio" id="q8a2" name="tv_q8" />
+              <label for="q8a2">Firewall</label><br />
+              <input type="radio" id="q8a3" name="tv_q8" />
+              <label for="q8a3">Router</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a ransomware attack?</p>
+            <form>
+              <input type="radio" id="q9a1" name="tv_q9" />
+              <label for="q9a1">Encrypts data for ransom</label><br />
+              <input type="radio" id="q9a2" name="tv_q9" />
+              <label for="q9a2">Routes traffic</label><br />
+              <input type="radio" id="q9a3" name="tv_q9" />
+              <label for="q9a3">Monitors packets</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What reduces vulnerabilities?</p>
+            <form>
+              <input type="radio" id="q10a1" name="tv_q10" />
+              <label for="q10a1">Patching</label><br />
+              <input type="radio" id="q10a2" name="tv_q10" />
+              <label for="q10a2">Rebooting</label><br />
+              <input type="radio" id="q10a3" name="tv_q10" />
+              <label for="q10a3">Overclocking</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="firewalls-antivirus" />
+          <label for="firewalls-antivirus" class="toggle">
+            Firewalls and Antivirus Tools <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does a firewall do?</p>
+            <form>
+              <input type="radio" id="q1a1" name="fa_q1" />
+              <label for="q1a1">Filters network traffic</label><br />
+              <input type="radio" id="q1a2" name="fa_q1" />
+              <label for="q1a2">Encrypts data</label><br />
+              <input type="radio" id="q1a3" name="fa_q1" />
+              <label for="q1a3">Routes packets</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does antivirus software do?</p>
+            <form>
+              <input type="radio" id="q2a1" name="fa_q2" />
+              <label for="q2a1">Detects malware</label><br />
+              <input type="radio" id="q2a2" name="fa_q2" />
+              <label for="q2a2">Routes traffic</label><br />
+              <input type="radio" id="q2a3" name="fa_q2" />
+              <label for="q2a3">Encrypts files</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a type of firewall?</p>
+            <form>
+              <input type="radio" id="q3a1" name="fa_q3" />
+              <label for="q3a1">Packet-filtering</label><br />
+              <input type="radio" id="q3a2" name="fa_q3" />
+              <label for="q3a2">Data-encrypting</label><br />
+              <input type="radio" id="q3a3" name="fa_q3" />
+              <label for="q3a3">Traffic-routing</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does a firewall monitor?</p>
+            <form>
+              <input type="radio" id="q4a1" name="fa_q4" />
+              <label for="q4a1">IP addresses</label><br />
+              <input type="radio" id="q4a2" name="fa_q4" />
+              <label for="q4a2">File sizes</label><br />
+              <input type="radio" id="q4a3" name="fa_q4" />
+              <label for="q4a3">CPU usage</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is an antivirus feature?</p>
+            <form>
+              <input type="radio" id="q5a1" name="fa_q5" />
+              <label for="q5a1">Real-time scanning</label><br />
+              <input type="radio" id="q5a2" name="fa_q5" />
+              <label for="q5a2">Packet routing</label><br />
+              <input type="radio" id="q5a3" name="fa_q5" />
+              <label for="q5a3">Data encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a firewall rule based on?</p>
+            <form>
+              <input type="radio" id="q6a1" name="fa_q6" />
+              <label for="q6a1">Port numbers</label><br />
+              <input type="radio" id="q6a2" name="fa_q6" />
+              <label for="q6a2">File types</label><br />
+              <input type="radio" id="q6a3" name="fa_q6" />
+              <label for="q6a3">CPU speed</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What does antivirus update?</p>
+            <form>
+              <input type="radio" id="q7a1" name="fa_q7" />
+              <label for="q7a1">Virus definitions</label><br />
+ :</label><br />
+              <input type="radio" id="q7a2" name="fa_q7" />
+              <label for="q7a2">Network protocols</label><br />
+              <input type="radio" id="q7a3" name="fa_q7" />
+              <label for="q7a3">Firewall rules</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a stateful firewall?</p>
+            <form>
+              <input type="radio" id="q8a1" name="fa_q8" />
+              <label for="q8a1">Tracks connection states</label><br />
+              <input type="radio" id="q8a2" name="fa_q8" />
+              <label for="q8a2">Encrypts traffic</label><br />
+              <input type="radio" id="q8a3" name="fa_q8" />
+              <label for="q8a3">Scans files</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What protects against viruses?</p>
+            <form>
+              <input type="radio" id="q9a1" name="fa_q9" />
+              <label for="q9a1">Antivirus</label><br />
+              <input type="radio" id="q9a2" name="fa_q9" />
+              <label for="q9a2">Router</label><br />
+              <input type="radio" id="q9a3" name="fa_q9" />
+              <label for="q9a3">Switch</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What enhances firewall security?</p>
+            <form>
+              <input type="radio" id="q10a1" name="fa_q10" />
+              <label for="q10a1">Intrusion prevention</label><br />
+              <input type="radio" id="q10a2" name="fa_q10" />
+              <label for="q10a2">Packet routing</label><br />
+              <input type="radio" id="q10a3" name="fa_q10" />
+              <label for="q10a3">Data compression</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="encryption-secure-protocols" />
+          <label for="encryption-secure-protocols" class="toggle">
+            Encryption and Secure Protocols <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is encryption?</p>
+            <form>
+              <input type="radio" id="q1a1" name="esp_q1" />
+              <label for="q1a1">Scrambling data</label><br />
+              <input type="radio" id="q1a2" name="esp_q1" />
+              <label for="q1a2">Routing packets</label><br />
+              <input type="radio" id="q1a3" name="esp_q1" />
+              <label for="q1a3">Filtering traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a secure protocol?</p>
+            <form>
+              <input type="radio" id="q2a1" name="esp_q2" />
+              <label for="q2a1">HTTPS</label><br />
+              <input type="radio" id="q2a2" name="esp_q2" />
+              <label for="q2a2">HTTP</label><br />
+              <input type="radio" id="q2a3" name="esp_q2" />
+              <label for="q2a3">FTP</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What encryption uses two keys?</p>
+            <form>
+              <input type="radio" id="q3a1" name="esp_q3" />
+              <label for="q3a1">Asymmetric</label><br />
+              <input type="radio" id="q3a2" name="esp_q3" />
+              <label for="q3a2">Symmetric</label><br />
+              <input type="radio" id="q3a3" name="esp_q3" />
+              <label for="q3a3">Hashing</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a symmetric encryption example?</p>
+            <form>
+              <input type="radio" id="q4a1" name="esp_q4" />
+              <label for="q4a1">AES</label><br />
+              <input type="radio" id="q4a2" name="esp_q4" />
+              <label for="q4a2">RSA</label><br />
+              <input type="radio" id="q4a3" name="esp_q4" />
+              <label for="q4a3">MD5</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is an asymmetric encryption example?</p>
+            <form>
+              <input type="radio" id="q5a1" name="esp_q5" />
+              <label for="q5a1">RSA</label><br />
+              <input type="radio" id="q5a2" name="esp_q5" />
+              <label for="q5a2">AES</label><br />
+              <input type="radio" id="q5a3" name="esp_q5" />
+              <label for="q5a3">SHA</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What protocol secures web traffic?</p>
+            <form>
+              <input type="radio" id="q6a1" name="esp_q6" />
+              <label for="q6a1">TLS</label><br />
+              <input type="radio" id="q6a2" name="esp_q6" />
+              <label for="q6a2">TCP</label><br />
+              <input type="radio" id="q6a3" name="esp_q6" />
+              <label for="q6a3">UDP</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What secures remote access?</p>
+            <form>
+              <input type="radio" id="q7a1" name="esp_q7" />
+              <label for="q7a1">SSH</label><br />
+              <input type="radio" id="q7a2" name="esp_q7" />
+              <label for="q7a2">FTP</label><br />
+              <input type="radio" id="q7a3" name="esp_q7" />
+              <label for="q7a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a certificate used for?</p>
+            <form>
+              <input type="radio" id="q8a1" name="esp_q8" />
+              <label for="q8a1">Verify identity</label><br />
+              <input type="radio" id="q8a2" name="esp_q8" />
+              <label for="q8a2">Route traffic</label><br />
+              <input type="radio" id="q8 excavator3" name="esp_q8" />
+              <label for="q8a3">Filter packets</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What protects VPN connections?</p>
+            <form>
+              <input type="radio" id="q9a1" name="esp_q9" />
+              <label for="q9a1">IPsec</label><br />
+              <input type="radio" id="q9a2" name="esp_q9" />
+              <label for="q9a2">TCP</label><br />
+              <input type="radio" id="q9a3" name="esp_q9" />
+              <label for="q9a3">UDP</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What ensures data integrity?</p>
+            <form>
+              <input type="radio" id="q10a1" name="esp_q10" />
+              <label for="q10a1">Hashing</label><br />
+              <input type="radio" id="q10a2" name="esp_q10" />
+              <label for="q10a2">Routing</label><br />
+              <input type="radio" id="q10a3" name="esp_q10" />
+              <label for="q10a3">Switching</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="access-control" />
+          <label for="access-control" class="toggle">
+            Access Control and Authentication <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is access control?</p>
+            <form>
+              <input type="radio" id="q1a1" name="aca_q1" />
+              <label for="q1a1">Restricting resource access</label><br />
+              <input type="radio" id="q1a2" name="aca_q1" />
+              <label for="q1a2">Encrypting data</label><br />
+              <input type="radio" id="q1a3" name="aca_q1" />
+              <label for="q1a3">Routing traffic</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is authentication?</p>
+            <form>
+              <input type="radio" id="q2a1" name="aca_q2" />
+              <label for="q2a1">Verifying identity</label><br />
+              <input type="radio" id="q2a2" name="aca_q2" />
+              <label for="q2a2">Filtering packets</label><br />
+              <input type="radio" id="q2a3" name="aca_q2" />
+              <label for="q2a3">Encrypting files</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a common authentication method?</p>
+            <form>
+              <input type="radio" id="q3a1" name="aca_q3" />
+              <label for="q3a1">Password</label><br />
+              <input type="radio" id="q3a2" name="aca_q3" />
+              <label for="q3a2">Firewall</label><br />
+              <input type="radio" id="q3a3" name="aca_q3" />
+              <label for="q3a3">Router</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is multi-factor authentication?</p>
+            <form>
+              <input type="radio" id="q4a1" name="aca_q4" />
+              <label for="q4a1">Multiple credentials</label><br />
+              <input type="radio" id="q4a2" name="aca_q4" />
+              <label for="q4a2">Single password</label><br />
+              <input type="radio" id="q4a3" name="aca_q4" />
+              <label for="q4a3">No authentication</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is an access control model?</p>
+            <form>
+              <input type="radio" id="q5a1" name="aca_q5" />
+              <label for="q5a1">RBAC</label><br />
+              <input type="radio" id="q5a2" name="aca_q5" />
+              <label for="q5a2">AES</label><br />
+              <input type="radio" id="q5a3" name="aca_q5" />
+              <label for="q5a3">TLS</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does RBAC stand for?</p>
+            <form>
+              <input type="radio" id="q6a1" name="aca_q6" />
+              <label for="q6a1">Role-Based Access Control</label><br />
+              <input type="radio" id="q6a2" name="aca_q6" />
+              <label for="q6a2">Random-Based Access Control</label><br />
+              <input type="radio" id="q6a3" name="aca_q6" />
+              <label for="q6a3">Rule-Based Access Control</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is biometric authentication?</p>
+            <form>
+              <input type="radio" id="q7a1" name="aca_q7" />
+              <label for="q7a1">Fingerprint scanning</label><br />
+              <input type="radio" id="q7a2" name="aca_q7" />
+              <label for="q7a2">Password entry</label><br />
+              <input type="radio" id="q7a3" name="aca_q7" />
+              <label for="q7a3">Token generation</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a token in authentication?</p>
+            <form>
+              <input type="radio" id="q8a1" name="aca_q8" />
+              <label for="q8a1">Physical or digital key</label><br />
+              <input type="radio" id="q8a2" name="aca_q8" />
+              <label for="q8a2">Encrypted file</label><br />
+              <input type="radio" id="q8a3" name="aca_q8" />
+              <label for="q8a3">Network packet</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What restricts access by time?</p>
+            <form>
+              <input type="radio" id="q9a1" name="aca_q9" />
+              <label for="q9a1">Time-based access control</label><br />
+              <input type="radio" id="q9a2" name="aca_q9" />
+              <label for="q9a2">Packet filtering</label><br />
+              <input type="radio" id="q9a3" name="aca_q9" />
+              <label for="q9a3">Data encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What enhances authentication security?</p>
+            <form>
+              <input type="radio" id="q10a1" name="aca_q10" />
+              <label for="q10a1">Two-factor authentication</label><br />
+              <input type="radio" id="q10a2" name="aca_q10" />
+              <label for="q10a2">Single password</label><br />
+              <input type="radio" id="q10a3" name="aca_q10" />
+              <label for="q10a3">No authentication</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="security-best-practices" />
+          <label for="security-best-practices" class="toggle">
+            Security Best Practices <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a security best practice?</p>
+            <form>
+              <input type="radio" id="q1a1" name="sbp_q1" />
+              <label for="q1a1">Regular updates</label><br />
+              <input type="radio" id="q1a2" name="sbp_q1" />
+              <label for="q1a2">Static IPs</label><br />
+              <input type="radio" id="q1a3" name="sbp_q1" />
+              <label for="q1a3">Frequent reboots</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What strengthens passwords?</p>
+            <form>
+              <input type="radio" id="q2a1" name="sbp_q2" />
+              <label for="q2a1">Complexity</label><br />
+              <input type="radio" id="q2a2" name="sbp_q2" />
+              <label for="q2a2">Short length</label><br />
+              <input type="radio" id="q2a3" name="sbp_q2" />
+              <label for="q2a3">Repeating characters</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is a backup best practice?</p>
+            <form>
+              <input type="radio" id="q3a1" name="sbp_q3" />
+              <label for="q3a1">Regular backups</label><br />
+              <input type="radio" id="q3a2" name="sbp_q3" />
+              <label for="q3a2">Single backup</label><br />
+              <input type="radio" id="q3a3" name="sbp_q3" />
+              <label for="q3a3">No backups</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What prevents phishing?</p>
+            <form>
+              <input type="radio" id="q4a1" name="sbp_q4" />
+              <label for="q4a1">User training</label><br />
+              <input type="radio" id="q4a2" name="sbp_q4" />
+              <label for="q4a2">Static IPs</label><br />
+              <input type="radio" id="q4a3" name="sbp_q4" />
+              <label for="q4a3">Frequent reboots</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What monitors network security?</p>
+            <form>
+              <input type="radio" id="q5a1" name="sbp_q5" />
+              <label for="q5a1">Logging</label><br />
+              <input type="radio" id="q5a2" name="sbp_q5" />
+              <label for="q5a2">Routing</label><br />
+              <input type="radio" id="q5a3" name="sbp_q5" />
+              <label for="q5a3">Switching</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What secures wireless networks?</p>
+            <form>
+              <input type="radio" id="q6a1" name="sbp_q6" />
+              <label for="q6a1">WPA3</label><br />
+              <input type="radio" id="q6a2" name="sbp_q6" />
+              <label for="q6a2">WEP</label><br />
+              <input type="radio" id="q6a3" name="sbp_q6" />
+              <label for="q6a3">Open network</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What limits device access?</p>
+            <form>
+              <input type="radio" id="q7a1" name="sbp_q7" />
+              <label for="q7a1">MAC filtering</label><br />
+              <input type="radio" id="q7a2" name="sbp_q7" />
+              <label for="q7a2">IP routing</label><br />
+              <input type="radio" id="q7a3" name="sbp_q7" />
+              <label for="q7a3">Packet forwarding</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a patch management practice?</p>
+            <form>
+              <input type="radio" id="q8a1" name="sbp_q8" />
+              <label for="q8a1">Timely updates</label><br />
+              <input type="radio" id="q8a2" name="sbp_q8" />
+              <label for="q8a2">Delayed updates</label><br />
+              <input type="radio" id="q8a3" name="sbp_q8" />
+              <label for="q8a3">No updates</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What reduces attack surface?</p>
+            <form>
+              <input type="radio" id="q9a1" name="sbp_q9" />
+              <label for="q9a1">Disabling unused services</label><br />
+              <input type="radio" id="q9a2" name="sbp_q9" />
+              <label for="q9a2">Adding services</label><br />
+              <input type="radio" id="q9a3" name="sbp_q9" />
+              <label for="q9a3">Static IPs</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a security policy best practice?</p>
+            <form>
+              <input type="radio" id="q10a1" name="sbp_q10" />
+              <label for="q10a1">Regular reviews</label><br />
+              <input type="radio" id="q10a2" name="sbp_q10" />
+              <label for="q10a2">Static policies</label><br />
+              <input type="radio" id="q10a3" name="sbp_q10" />
+              <label for="q10a3">No policies</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="../Javascript/Basic_Network_Security.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>

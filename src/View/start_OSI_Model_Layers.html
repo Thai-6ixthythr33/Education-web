@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+ <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to the OSI Model</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/HTML_Introduct.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to the OSI Model
+              </li>
+              <li onclick="changeLesson(1)">Lesson 2: Physical Layer</li>
+              <li onclick="changeLesson(2)">Lesson 3: Data Link Layer</li>
+              <li onclick="changeLesson(3)">Lesson 4: Network Layer</li>
+              <li onclick="changeLesson(4)">Lesson 5: Transport Layer</li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Session, Presentation & Application Layers
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div
+                class="progress"
+                id="progress-bar"
+                style="width: 16.67%"
+              ></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise: OSI Model Layers</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-osi" />
+          <label for="intro-osi" class="toggle">
+            Introduction to the OSI Model <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the OSI Model?</p>
+            <form>
+              <input type="radio" id="q1a1" name="osi_q1" />
+              <label for="q1a1">A network protocol framework</label><br />
+              <input type="radio" id="q1a2" name="osi_q1" />
+              <label for="q1a2">A programming language</label><br />
+              <input type="radio" id="q1a3" name="osi_q1" />
+              <label for="q1a3">A hardware specification</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>How many layers are in the OSI Model?</p>
+            <form>
+              <input type="radio" id="q2a1" name="osi_q2" />
+              <label for="q2a1">Seven</label><br />
+              <input type="radio" id="q2a2" name="osi_q2" />
+              <label for="q2a2">Five</label><br />
+              <input type="radio" id="q2a3" name="osi_q2" />
+              <label for="q2a3">Nine</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the purpose of the OSI Model?</p>
+            <form>
+              <input type="radio" id="q3a1" name="osi_q3" />
+              <label for="q3a1">Standardize network communication</label><br />
+              <input type="radio" id="q3a2" name="osi_q3" />
+              <label for="q3a2">Encrypt data</label><br />
+              <input type="radio" id="q3a3" name="osi_q3" />
+              <label for="q3a3">Manage hardware</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which layer is closest to the user?</p>
+            <form>
+              <input type="radio" id="q4a1" name="osi_q4" />
+              <label for="q4a1">Application Layer</label><br />
+              <input type="radio" id="q4a2" name="osi_q4" />
+              <label for="q4a2">Physical Layer</label><br />
+              <input type="radio" id="q4a3" name="osi_q4" />
+              <label for="q4a3">Network Layer</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>Which layer handles physical connections?</p>
+            <form>
+              <input type="radio" id="q5a1" name="osi_q5" />
+              <label for="q5a1">Physical Layer</label><br />
+              <input type="radio" id="q5a2" name="osi_q5" />
+              <label for="q5a2">Transport Layer</label><br />
+              <input type="radio" id="q5a3" name="osi_q5" />
+              <label for="q5a3">Application Layer</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does the OSI Model facilitate?</p>
+            <form>
+              <input type="radio" id="q6a1" name="osi_q6" />
+              <label for="q6a1">Interoperability</label><br />
+              <input type="radio" id="q6a2" name="osi_q6" />
+              <label for="q6a2">Data encryption</label><br />
+              <input type="radio" id="q6a3" name="osi_q6" />
+              <label for="q6a3">Hardware design</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Who developed the OSI Model?</p>
+            <form>
+              <input type="radio" id="q7a1" name="osi_q7" />
+              <label for="q7a1">ISO</label><br />
+              <input type="radio" id="q7a2" name="osi_q7" />
+              <label for="q7a2">IEEE</label><br />
+              <input type="radio" id="q7a3" name="osi_q7" />
+              <label for="q7a3">IETF</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a benefit of the OSI Model?</p>
+            <form>
+              <input type="radio" id="q8a1" name="osi_q8" />
+              <label for="q8a1">Modular design</label><br />
+              <input type="radio" id="q8a2" name="osi_q8" />
+              <label for="q8a2">Fixed protocols</label><br />
+              <input type="radio" id="q8a3" name="osi_q8" />
+              <label for="q8a3">Hardware control</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Which layer is responsible for routing?</p>
+            <form>
+              <input type="radio" id="q9a1" name="osi_q9" />
+              <label for="q9a1">Network Layer</label><br />
+              <input type="radio" id="q9a2" name="osi_q9" />
+              <label for="q9a2">Data Link Layer</label><br />
+              <input type="radio" id="q9a3" name="osi_q9" />
+              <label for="q9a3">Session Layer</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the OSI Model used for?</p>
+            <form>
+              <input type="radio" id="q10a1" name="osi_q10" />
+              <label for="q10a1">Network troubleshooting</label><br />
+              <input type="radio" id="q10a2" name="osi_q10" />
+              <label for="q10a2">Data encryption</label><br />
+              <input type="radio" id="q10a3" name="osi_q10" />
+              <label for="q10a3">Hardware manufacturing</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="physical-layer" />
+          <label for="physical-layer" class="toggle">
+            Physical Layer <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does the Physical Layer handle?</p>
+            <form>
+              <input type="radio" id="q1a1" name="phy_q1" />
+              <label for="q1a1">Physical connections</label><br />
+              <input type="radio" id="q1a2" name="phy_q1" />
+              <label for="q1a2">Data routing</label><br />
+              <input type="radio" id="q1a3" name="phy_q1" />
+              <label for="q1a3">User interfaces</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is an example of Physical Layer media?</p>
+            <form>
+              <input type="radio" id="q2a1" name="phy_q2" />
+              <label for="q2a1">Ethernet cables</label><br />
+              <input type="radio" id="q2a2" name="phy_q2" />
+              <label for="q2a2">IP addresses</label><br />
+              <input type="radio" id="q2a3" name="phy_q2" />
+              <label for="q2a3">HTTP protocols</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the Physical Layer transmit?</p>
+            <form>
+              <input type="radio" id="q3a1" name="phy_q3" />
+              <label for="q3a1">Raw bits</label><br />
+              <input type="radio" id="q3a2" name="phy_q3" />
+              <label for="q3a2">Data packets</label><br />
+              <input type="radio" id="q3a3" name="phy_q3" />
+              <label for="q3a3">Application data</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What device operates at the Physical Layer?</p>
+            <form>
+              <input type="radio" id="q4a1" name="phy_q4" />
+              <label for="q4a1">Hub</label><br />
+              <input type="radio" id="q4a2" name="phy_q4" />
+              <label for="q4a2">Router</label><br />
+              <input type="radio" id="q4a3" name="phy_q4" />
+              <label for="q4a3">Firewall</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a Physical Layer standard?</p>
+            <form>
+              <input type="radio" id="q5a1" name="phy_q5" />
+              <label for="q5a1">Ethernet</label><br />
+              <input type="radio" id="q5a2" name="phy_q5" />
+              <label for="q5a2">TCP</label><br />
+              <input type="radio" id="q5a3" name="phy_q5" />
+              <label for="q5a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does the Physical Layer define?</p>
+            <form>
+              <input type="radio" id="q6a1" name="phy_q6" />
+              <label for="q6a1">Electrical signals</label><br />
+              <input type="radio" id="q6a2" name="phy_q6" />
+              <label for="q6a2">Routing protocols</label><br />
+              <input type="radio" id="q6a3" name="phy_q6" />
+              <label for="q6a3">Session management</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a Physical Layer connector?</p>
+            <form>
+              <input type="radio" id="q7a1" name="phy_q7" />
+              <label for="q7a1">RJ45</label><br />
+              <input type="radio" id="q7a2" name="phy_q7" />
+              <label for="q7a2">IP address</label><br />
+              <input type="radio" id="q7a3" name="phy_q7" />
+              <label for="q7a3">URL</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge at the Physical Layer?</p>
+            <form>
+              <input type="radio" id="q8a1" name="phy_q8" />
+              <label for="q8a1">Signal interference</label><br />
+              <input type="radio" id="q8a2" name="phy_q8" />
+              <label for="q8a2">Packet loss</label><br />
+              <input type="radio" id="q8a3" name="phy_q8" />
+              <label for="q8a3">Session timeout</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a Physical Layer transmission type?</p>
+            <form>
+              <input type="radio" id="q9a1" name="phy_q9" />
+              <label for="q9a1">Fiber optic</label><br />
+              <input type="radio" id="q9a2" name="phy_q9" />
+              <label for="q9a2">IP packet</label><br />
+              <input type="radio" id="q9a3" name="phy_q9" />
+              <label for="q9a3">HTTP request</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does the Physical Layer ensure?</p>
+            <form>
+              <input type="radio" id="q10a1" name="phy_q10" />
+              <label for="q10a1">Bit transmission</label><br />
+              <input type="radio" id="q10a2" name="phy_q10" />
+              <label for="q10a2">Data encryption</label><br />
+              <input type="radio" id="q10a3" name="phy_q10" />
+              <label for="q10a3">User authentication</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="data-link-layer" />
+          <label for="data-link-layer" class="toggle">
+            Data Link Layer <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does the Data Link Layer handle?</p>
+            <form>
+              <input type="radio" id="q1a1" name="dll_q1" />
+              <label for="q1a1">Node-to-node data transfer</label><br />
+              <input type="radio" id="q1a2" name="dll_q1" />
+              <label for="q1a2">End-to-end delivery</label><br />
+              <input type="radio" id="q1a3" name="dll_q1" />
+              <label for="q1a3">User interfaces</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a Data Link Layer protocol?</p>
+            <form>
+              <input type="radio" id="q2a1" name="dll_q2" />
+              <label for="q2a1">Ethernet</label><br />
+              <input type="radio" id="q2a2" name="dll_q2" />
+              <label for="q2a2">IP</label><br />
+              <input type="radio" id="q2a3" name="dll_q2" />
+              <label for="q2a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the Data Link Layer use?</p>
+            <form>
+              <input type="radio" id="q3a1" name="dll_q3" />
+              <label for="q3a1">MAC addresses</label><br />
+              <input type="radio" id="q3a2" name="dll_q3" />
+              <label for="q3a2">IP addresses</label><br />
+              <input type="radio" id="q3a3" name="dll_q3" />
+              <label for="q3a3">URLs</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What device operates at the Data Link Layer?</p>
+            <form>
+              <input type="radio" id="q4a1" name="dll_q4" />
+              <label for="q4a1">Switch</label><br />
+              <input type="radio" id="q4a2" name="dll_q4" />
+              <label for="q4a2">Router</label><br />
+              <input type="radio" id="q4a3" name="dll_q4" />
+              <label for="q4a3">Hub</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What does the Data Link Layer provide?</p>
+            <form>
+              <input type="radio" id="q5a1" name="dll_q5" />
+              <label for="q5a1">Error detection</label><br />
+              <input type="radio" id="q5a2" name="dll_q5" />
+              <label for="q5a2">Data encryption</label><br />
+              <input type="radio" id="q5a3" name="dll_q5" />
+              <label for="q5a3">Session management</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a Data Link Layer frame?</p>
+            <form>
+              <input type="radio" id="q6a1" name="dll_q6" />
+              <label for="q6a1">Data unit with header</label><br />
+              <input type="radio" id="q6a2" name="dll_q6" />
+              <label for="q6a2">Raw bits</label><br />
+              <input type="radio" id="q6a3" name="dll_q6" />
+              <label for="q6a3">Application data</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a Data Link Layer function?</p>
+            <form>
+              <input type="radio" id="q7a1" name="dll_q7" />
+              <label for="q7a1">Flow control</label><br />
+              <input type="radio" id="q7a2" name="dll_q7" />
+              <label for="q7a2">Routing</label><br />
+              <input type="radio" id="q7a3" name="dll_q7" />
+              <label for="q7a3">Encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a Data Link Layer standard?</p>
+            <form>
+              <input type="radio" id="q8a1" name="dll_q8" />
+              <label for="q8a1">IEEE 802.3</label><br />
+              <input type="radio" id="q8a2" name="dll_q8" />
+              <label for="q8a2">TCP</label><br />
+              <input type="radio" id="q8a3" name="dll_q8" />
+              <label for="q8a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a challenge at the Data Link Layer?</p>
+            <form>
+              <input type="radio" id="q9a1" name="dll_q9" />
+              <label for="q9a1">Frame collisions</label><br />
+              <input type="radio" id="q9a2" name="dll_q9" />
+              <label for="q9a2">Signal interference</label><br />
+              <input type="radio" id="q9a3" name="dll_q9" />
+              <label for="q9a3">Session timeout</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does the Data Link Layer ensure?</p>
+            <form>
+              <input type="radio" id="q10a1" name="dll_q10" />
+              <label for="q10a1">Reliable link transfer</label><br />
+              <input type="radio" id="q10a2" name="dll_q10" />
+              <label for="q10a2">End-to-end delivery</label><br />
+              <input type="radio" id="q10a3" name="dll_q10" />
+              <label for="q10a3">User authentication</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="network-layer" />
+          <label for="network-layer" class="toggle">
+            Network Layer <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does the Network Layer handle?</p>
+            <form>
+              <input type="radio" id="q1a1" name="net_q1" />
+              <label for="q1a1">Packet routing</label><br />
+              <input type="radio" id="q1a2" name="net_q1" />
+              <label for="q1a2">Physical connections</label><br />
+              <input type="radio" id="q1a3" name="net_q1" />
+              <label for="q1a3">User interfaces</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a Network Layer protocol?</p>
+            <form>
+              <input type="radio" id="q2a1" name="net_q2" />
+              <label for="q2a1">IP</label><br />
+              <input type="radio" id="q2a2" name="net_q2" />
+              <label for="q2a2">Ethernet</label><br />
+              <input type="radio" id="q2a3" name="net_q2" />
+              <label for="q2a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the Network Layer use?</p>
+            <form>
+              <input type="radio" id="q3a1" name="net_q3" />
+              <label for="q3a1">IP addresses</label><br />
+              <input type="radio" id="q3a2" name="net_q3" />
+              <label for="q3a2">MAC addresses</label><br />
+              <input type="radio" id="q3a3" name="net_q3" />
+              <label for="q3a3">URLs</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What device operates at the Network Layer?</p>
+            <form>
+              <input type="radio" id="q4a1" name="net_q4" />
+              <label for="q4a1">Router</label><br />
+              <input type="radio" id="q4a2" name="net_q4" />
+              <label for="q4a2">Switch</label><br />
+              <input type="radio" id="q4a3" name="net_q4" />
+              <label for="q4a3">Hub</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What does the Network Layer provide?</p>
+            <form>
+              <input type="radio" id="q5a1" name="net_q5" />
+              <label for="q5a1">Logical addressing</label><br />
+              <input type="radio" id="q5a2" name="net_q5" />
+              <label for="q5a2">Error detection</label><br />
+              <input type="radio" id="q5a3" name="net_q5" />
+              <label for="q5a3">Session management</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a Network Layer packet?</p>
+            <form>
+              <input type="radio" id="q6a1" name="net_q6" />
+              <label for="q6a1">Data with IP header</label><br />
+              <input type="radio" id="q6a2" name="net_q6" />
+              <label for="q6a2">Raw bits</label><br />
+              <input type="radio" id="q6a3" name="net_q6" />
+              <label for="q6a3">Application data</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a Network Layer function?</p>
+            <form>
+              <input type="radio" id="q7a1" name="net_q7" />
+              <label for="q7a1">Path determination</label><br />
+              <input type="radio" id="q7a2" name="net_q7" />
+              <label for="q7a2">Flow control</label><br />
+              <input type="radio" id="q7a3" name="net_q7" />
+              <label for="q7a3">Encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a Network Layer protocol example?</p>
+            <form>
+              <input type="radio" id="q8a1" name="net_q8" />
+              <label for="q8a1">ICMP</label><br />
+              <input type="radio" id="q8a2" name="net_q8" />
+              <label for="q8a2">TCP</label><br />
+              <input type="radio" id="q8a3" name="net_q8" />
+              <label for="q8a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is a challenge at the Network Layer?</p>
+            <form>
+              <input type="radio" id="q9a1" name="net_q9" />
+              <label for="q9a1">Packet loss</label><br />
+              <input type="radio" id="q9a2" name="net_q9" />
+              <label for="q9a2">Frame collisions</label><br />
+              <input type="radio" id="q9a3" name="net_q9" />
+              <label for="q9a3">Session timeout</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does the Network Layer ensure?</p>
+            <form>
+              <input type="radio" id="q10a1" name="net_q10" />
+              <label for="q10a1">Host-to-host delivery</label><br />
+              <input type="radio" id="q10a2" name="net_q10" />
+              <label for="q10a2">Error-free links</label><br />
+              <input type="radio" id="q10a3" name="net_q10" />
+              <label for="q10a3">User authentication</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="transport-layer" />
+          <label for="transport-layer" class="toggle">
+            Transport Layer <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does the Transport Layer handle?</p>
+            <form>
+              <input type="radio" id="q1a1" name="trans_q1" />
+              <label for="q1a1">End-to-end communication</label><br />
+              <input type="radio" id="q1a2" name="trans_q1" />
+              <label for="q1a2">Physical connections</label><br />
+              <input type="radio" id="q1a3" name="trans_q1" />
+              <label for="q1a3">User interfaces</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a Transport Layer protocol?</p>
+            <form>
+              <input type="radio" id="q2a1" name="trans_q2" />
+              <label for="q2a1">TCP</label><br />
+              <input type="radio" id="q2a2" name="trans_q2" />
+              <label for="q2a2">IP</label><br />
+              <input type="radio" id="q2a3" name="trans_q2" />
+              <label for="q2a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the Transport Layer use?</p>
+            <form>
+              <input type="radio" id="q3a1" name="trans_q3" />
+              <label for="q3a1">Port numbers</label><br />
+              <input type="radio" id="q3a2" name="trans_q3" />
+              <label for="q3a2">MAC addresses</label><br />
+              <input type="radio" id="q3a3" name="trans_q3" />
+              <label for="q3a3">URLs</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does the Transport Layer provide?</p>
+            <form>
+              <input type="radio" id="q4a1" name="trans_q4" />
+              <label for="q4a1">Reliable delivery</label><br />
+              <input type="radio" id="q4a2" name="trans_q4" />
+              <label for="q4a2">Error detection</label><br />
+              <input type="radio" id="q4a3" name="trans_q4" />
+              <label for="q4a3">Session management</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a Transport Layer segment?</p>
+            <form>
+              <input type="radio" id="q5a1" name="trans_q5" />
+              <label for="q5a1">Data with TCP header</label><br />
+              <input type="radio" id="q5a2" name="trans_q5" />
+              <label for="q5a2">Raw bits</label><br />
+              <input type="radio" id="q5a3" name="trans_q5" />
+              <label for="q5a3">Application data</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a Transport Layer function?</p>
+            <form>
+              <input type="radio" id="q6a1" name="trans_q6" />
+              <label for="q6a1">Flow control</label><br />
+              <input type="radio" id="q6a2" name="trans_q6" />
+              <label for="q6a2">Routing</label><br />
+              <input type="radio" id="q6a3" name="trans_q6" />
+              <label for="q6a3">Encryption</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a Transport Layer protocol example?</p>
+            <form>
+              <input type="radio" id="q7a1" name="trans_q7" />
+              <label for="q7a1">UDP</label><br />
+              <input type="radio" id="q7a2" name="trans_q7" />
+              <label for="q7a2">IP</label><br />
+              <input type="radio" id="q7a3" name="trans_q7" />
+              <label for="q7a3">HTTP</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge at the Transport Layer?</p>
+            <form>
+              <input type="radio" id="q8a1" name="trans_q8" />
+              <label for="q8a1">Congestion control</label><br />
+              <input type="radio" id="q8a2" name="trans_q8" />
+              <label for="q8a2">Frame collisions</label><br />
+              <input type="radio" id="q8a3" name="trans_q8" />
+              <label for="q8a3">Session timeout</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does TCP ensure?</p>
+            <form>
+              <input type="radio" id="q9a1" name="trans_q9" />
+              <label for="q9a1">Reliable delivery</label><br />
+              <input type="radio" id="q9a2" name="trans_q9" />
+              <label for="q9a2">Best-effort delivery</label><br />
+              <input type="radio" id="q9a3" name="trans_q9" />
+              <label for="q9a3">Physical connections</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does UDP prioritize?</p>
+            <form>
+              <input type="radio" id="q10a1" name="trans_q10" />
+              <label for="q10a1">Speed</label><br />
+              <input type="radio" id="q10a2" name="trans_q10" />
+              <label for="q10a2">Reliability</label><br />
+              <input type="radio" id="q10a3" name="trans_q10" />
+              <label for="q10a3">Encryption</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="app-layer" />
+          <label for="app-layer" class="toggle">
+            Session, Presentation & Application Layers
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What does the Session Layer handle?</p>
+            <form>
+              <input type="radio" id="q1a1" name="app_q1" />
+              <label for="q1a1">Session management</label><br />
+              <input type="radio" id="q1a2" name="app_q1" />
+              <label for="q1a2">Packet routing</label><br />
+              <input type="radio" id="q1a3" name="app_q1" />
+              <label for="q1a3">Physical connections</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What does the Presentation Layer handle?</p>
+            <form>
+              <input type="radio" id="q2a1" name="app_q2" />
+              <label for="q2a1">Data formatting</label><br />
+              <input type="radio" id="q2a2" name="app_q2" />
+              <label for="q2a2">Error detection</label><br />
+              <input type="radio" id="q2a3" name="app_q2" />
+              <label for="q2a3">Routing</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the Application Layer handle?</p>
+            <form>
+              <input type="radio" id="q3a1" name="app_q3" />
+              <label for="q3a1">User interactions</label><br />
+              <input type="radio" id="q3a2" name="app_q3" />
+              <label for="q3a2">Physical connections</label><br />
+              <input type="radio" id="q3a3" name="app_q3" />
+              <label for="q3a3">Packet routing</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is an Application Layer protocol?</p>
+            <form>
+              <input type="radio" id="q4a1" name="app_q4" />
+              <label for="q4a1">HTTP</label><br />
+              <input type="radio" id="q4a2" name="app_q4" />
+              <label for="q4a2">IP</label><br />
+              <input type="radio" id="q4a3" name="app_q4" />
+              <label for="q4a3">Ethernet</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a Session Layer function?</p>
+            <form>
+              <input type="radio" id="q5a1" name="app_q5" />
+              <label for="q5a1">Session establishment</label><br />
+              <input type="radio" id="q5a2" name="app_q5" />
+              <label for="q5a2">Data routing</label><br />
+              <input type="radio" id="q5a3" name="app_q5" />
+              <label for="q5a3">Error detection</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a Presentation Layer function?</p>
+            <form>
+              <input type="radio" id="q6a1" name="app_q6" />
+              <label for="q6a1">Encryption</label><br />
+              <input type="radio" id="q6a2" name="app_q6" />
+              <label for="q6a2">Routing</label><br />
+              <input type="radio" id="q6a3" name="app_q6" />
+              <label for="q6a3">Flow control</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is an Application Layer protocol example?</p>
+            <form>
+              <input type="radio" id="q7a1" name="app_q7" />
+              <label for="q7a1">FTP</label><br />
+              <input type="radio" id="q7a2" name="app_q7" />
+              <label for="q7a2">TCP</label><br />
+              <input type="radio" id="q7a3" name="app_q7" />
+              <label for="q7a3">IP</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a challenge at the Application Layer?</p>
+            <form>
+              <input type="radio" id="q8a1" name="app_q8" />
+              <label for="q8a1">Protocol compatibility</label><br />
+              <input type="radio" id="q8a2" name="app_q8" />
+              <label for="q8a2">Signal interference</label><br />
+              <input type="radio" id="q8a3" name="app_q8" />
+              <label for="q8a3">Frame collisions</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does the Presentation Layer ensure?</p>
+            <form>
+              <input type="radio" id="q9a1" name="app_q9" />
+              <label for="q9a1">Data translation</label><br />
+              <input type="radio" id="q9a2" name="app_q9" />
+              <label for="q9a2">Packet routing</label><br />
+              <input type="radio" id="q9a3" name="app_q9" />
+              <label for="q9a3">Error detection</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does the Application Layer provide?</p>
+            <form>
+              <input type="radio" id="q10a1" name="app_q10" />
+              <label for="q10a1">Network services</label><br />
+              <input type="radio" id="q10a2" name="app_q10" />
+              <label for="q10a2">Physical connections</label><br />
+              <input type="radio" id="q10a3" name="app_q10" />
+              <label for="q10a3">Error correction</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/OSI_Model_Layers.js"></script>
+  </body>
+</html>

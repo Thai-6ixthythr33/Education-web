@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Online Education</h1>
+        <nav>
+          <a href="#">Courses</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+      </header>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Website Development</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="website_dev_placeholder.jpg"
+          >
+            <source src="../../image/Website_Intro.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li onclick="changeLesson(5)">Lesson 6: Website Deployment</li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 64%"></div>
+            </div>
+            <span id="progress-text">Lesson 6 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Exercise Section -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="website-deployment" />
+          <label for="website-deployment" class="toggle">
+            Website Deployment <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is website deployment?</p>
+            <form>
+              <input type="radio" id="q1a1" name="wd_q1" />
+              <label for="q1a1">Making a site live</label><br />
+              <input type="radio" id="q1a2" name="wd_q1" />
+              <label for="q1a2">Writing code</label><br />
+              <input type="radio" id="q1a3" name="wd_q1" />
+              <label for="q1a3">Designing UI</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a domain name?</p>
+            <form>
+              <input type="radio" id="q2a1" name="wd_q2" />
+              <label for="q2a1">Website address</label><br />
+              <input type="radio" id="q2a2" name="wd_q2" />
+              <label for="q2a2">Server IP</label><br />
+              <input type="radio" id="q2a3" name="wd_q2" />
+              <label for="q2a3">CSS file</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is web hosting?</p>
+            <form>
+              <input type="radio" id="q3a1" name="wd_q3" />
+              <label for="q3a1">Server for site files</label><br />
+              <input type="radio" id="q3a2" name="wd_q3" />
+              <label for="q3a2">Local storage</label><br />
+              <input type="radio" id="q3a3" name="wd_q3" />
+              <label for="q3a3">UI framework</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What connects a domain to hosting?</p>
+            <form>
+              <input type="radio" id="q4a1" name="wd_q4" />
+              <label for="q4a1">DNS</label><br />
+              <input type="radio" id="q4a2" name="wd_q4" />
+              <label for="q4a2">HTML</label><br />
+              <input type="radio" id="q4a3" name="wd_q4" />
+              <label for="q4a3">CSS</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What secures a deployed website?</p>
+            <form>
+              <input type="radio" id="q5a1" name="wd_q5" />
+              <label for="q5a1">HTTPS</label><br />
+              <input type="radio" id="q5a2" name="wd_q5" />
+              <label for="q5a2">FTP</label><br />
+              <input type="radio" id="q5a3" name="wd_q5" />
+              <label for="q5a3">SMTP</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a static hosting service?</p>
+            <form>
+              <input type="radio" id="q6a1" name="wd_q6" />
+              <label for="q6a1">Netlify</label><br />
+              <input type="radio" id="q6a2" name="wd_q6" />
+              <label for="q6a2">MongoDB</label><br />
+              <input type="radio" id="q6a3" name="wd_q6" />
+              <label for="q6a3">Express</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a deployment pipeline?</p>
+            <form>
+              <input type="radio" id="q7a1" name="wd_q7" />
+              <label for="q7a1">Automated release process</label><br />
+              <input type="radio" id="q7a2" name="wd_q7" />
+              <label for="q7a2">Manual coding process</label><br />
+              <input type="radio" id="q7a3" name="wd_q7" />
+              <label for="q7a3">UI design process</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a domain registrar?</p>
+            <form>
+              <input type="radio" id="q8a1" name="wd_q8" />
+              <label for="q8a1">GoDaddy</label><br />
+              <input type="radio" id="q8a2" name="wd_q8" />
+              <label for="q8a2">React</label><br />
+              <input type="radio" id="q8a3" name="wd_q8" />
+              <label for="q8a3">Angular</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What improves hosting performance?</p>
+            <form>
+              <input type="radio" id="q9a1" name="wd_q9" />
+              <label for="q9a1">CDN</label><br />
+              <input type="radio" id="q9a2" name="wd_q9" />
+              <label for="q9a2">CSS</label><br />
+              <input type="radio" id="q9a3" name="wd_q9" />
+              <label for="q9a3">HTML</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a benefit of website deployment?</p>
+            <form>
+              <input type="radio" id="q10a1" name="wd_q10" />
+              <label for="q10a1">Global accessibility</label><br />
+              <input type="radio" id="q10a2" name="wd_q10" />
+              <label for="q10a2">Local storage</label><br />
+              <input type="radio" id="q10a3" name="wd_q10" />
+              <label for="q10a3">UI rendering</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="../Javascript/Build_Website.js"></script>
+  </body>
+</html>

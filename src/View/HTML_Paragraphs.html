@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+       <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html"> Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+           
+          </div>
+        </div>
+      </div>
+    </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">HTML Paragraphs</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="placeholder.jpg"
+          >
+            <source src="../../image/Paragraphs.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 6: HTML Paragraphs
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 100%"></div>
+            </div>
+            <span id="progress-text">Lesson 6 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="html-paragraphs" />
+          <label for="html-paragraphs" class="toggle">
+            HTML Paragraphs <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct HTML element to define a
+              paragraph?
+            </p>
+            <form>
+              <input type="radio" id="q1a1" name="html_q1" />
+              <label for="q1a1">&lt;p&gt;</label><br />
+              <input type="radio" id="q1a2" name="html_q1" />
+              <label for="q1a2">&lt;paragraph&gt;</label><br />
+              <input type="radio" id="q1a3" name="html_q1" />
+              <label for="q1a3">&lt;text&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>
+              Which of the following is used to close an HTML paragraph element?
+            </p>
+            <form>
+              <input type="radio" id="q2a1" name="html_q2" />
+              <label for="q2a1">&lt;/p&gt;</label><br />
+              <input type="radio" id="q2a2" name="html_q2" />
+              <label for="q2a2">&lt;/paragraph&gt;</label><br />
+              <input type="radio" id="q2a3" name="html_q2" />
+              <label for="q2a3">&lt;/text&gt;</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct usage of a paragraph tag
+              inside HTML?
+            </p>
+            <form>
+              <input type="radio" id="q3a1" name="html_q3" />
+              <label for="q3a1">&lt;p&gt;This is a paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q3a2" name="html_q3" />
+              <label for="q3a2"
+                >&lt;paragraph&gt;This is a paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q3a3" name="html_q3" />
+              <label for="q3a3"
+                >&lt;text&gt;This is a paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              Which of the following is an example of a paragraph that contains
+              line breaks inside it?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="html_q4" />
+              <label for="q4a1"
+                >&lt;p&gt;This is a paragraph&lt;br&gt;with a line
+                break&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q4a2" name="html_q4" />
+              <label for="q4a2"
+                >&lt;p&gt;This is a paragraph &lt;break&gt; with a line
+                break&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q4a3" name="html_q4" />
+              <label for="q4a3"
+                >&lt;paragraph&gt;This is a paragraph &lt;break&gt; with a line
+                break&lt;/paragraph&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct way to create a paragraph
+              with a specific class for styling?
+            </p>
+            <form>
+              <input type="radio" id="q5a1" name="html_q5" />
+              <label for="q5a1"
+                >&lt;p class="text"&gt;This is a paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q5a2" name="html_q5" />
+              <label for="q5a2"
+                >&lt;paragraph class="text"&gt;This is a
+                paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q5a3" name="html_q5" />
+              <label for="q5a3"
+                >&lt;text class="text"&gt;This is a
+                paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>
+              Which of the following allows you to create multiple paragraphs in
+              HTML?
+            </p>
+            <form>
+              <input type="radio" id="q6a1" name="html_q6" />
+              <label for="q6a1"
+                >&lt;p&gt;First paragraph&lt;/p&gt;&lt;p&gt;Second
+                paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q6a2" name="html_q6" />
+              <label for="q6a2"
+                >&lt;text&gt;First paragraph&lt;/text&gt;&lt;text&gt;Second
+                paragraph&lt;/text&gt;</label
+              ><br />
+              <input type="radio" id="q6a3" name="html_q6" />
+              <label for="q6a3"
+                >&lt;paragraph&gt;First
+                paragraph&lt;/paragraph&gt;&lt;paragraph&gt;Second
+                paragraph&lt;/paragraph&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>
+              Which of the following correctly defines a paragraph with a `lang`
+              attribute for the language?
+            </p>
+            <form>
+              <input type="radio" id="q7a1" name="html_q7" />
+              <label for="q7a1"
+                >&lt;p lang="en"&gt;This is a paragraph in
+                English&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q7a2" name="html_q7" />
+              <label for="q7a2"
+                >&lt;paragraph lang="en"&gt;This is a paragraph in
+                English&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q7a3" name="html_q7" />
+              <label for="q7a3"
+                >&lt;text lang="en"&gt;This is a paragraph in
+                English&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>
+              Which of the following is the correct way to insert a paragraph
+              with text aligned to the center?
+            </p>
+            <form>
+              <input type="radio" id="q8a1" name="html_q8" />
+              <label for="q8a1"
+                >&lt;p style="text-align: center"&gt;This is a centered
+                paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q8a2" name="html_q8" />
+              <label for="q8a2"
+                >&lt;paragraph style="text-align: center"&gt;This is a centered
+                paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q8a3" name="html_q8" />
+              <label for="q8a3"
+                >&lt;text style="text-align: center"&gt;This is a centered
+                paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              Which of the following will correctly format a paragraph to have a
+              larger font size?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="html_q9" />
+              <label for="q9a1"
+                >&lt;p style="font-size: 20px"&gt;This is a large
+                paragraph&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q9a2" name="html_q9" />
+              <label for="q9a2"
+                >&lt;paragraph style="font-size: 20px"&gt;This is a large
+                paragraph&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q9a3" name="html_q9" />
+              <label for="q9a3"
+                >&lt;text style="font-size: 20px"&gt;This is a large
+                paragraph&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>
+              Which of the following can be used to create a paragraph that
+              includes a hyperlink?
+            </p>
+            <form>
+              <input type="radio" id="q10a1" name="html_q10" />
+              <label for="q10a1"
+                >&lt;p&gt;&lt;a href="https://example.com"&gt;Click
+                here&lt;/a&gt; to visit&lt;/p&gt;</label
+              ><br />
+              <input type="radio" id="q10a2" name="html_q10" />
+              <label for="q10a2"
+                >&lt;paragraph&gt;&lt;a href="https://example.com"&gt;Click
+                here&lt;/a&gt; to visit&lt;/paragraph&gt;</label
+              ><br />
+              <input type="radio" id="q10a3" name="html_q10" />
+              <label for="q10a3"
+                >&lt;text&gt;&lt;a href="https://example.com"&gt;Click
+                here&lt;/a&gt; to visit&lt;/text&gt;</label
+              >
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+ 
+  </body>
+</html>

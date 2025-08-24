@@ -1,0 +1,360 @@
+/* Responsive Design */
+/* Large screens */
+@media (min-width: 1200px) {
+  .hero-content {
+    max-width: 40%;
+  }
+
+  .hero-image img {
+    max-width: 600px;
+  }
+
+  .course-grid {
+    grid-template-columns: repeat(auto-fit, minmax(4, 1fr));
+  }
+
+  .features {
+    gap: 2rem;
+  }
+
+  .feature {
+    max-width: 350px;
+  }
+
+  .social-container {
+    margin-top: 2rem;
+    margin: 0 30px;
+    text-decoration: none;
+  }
+
+  .social-icon-te ion-icon {
+    color: #0084ff;
+    font-size: 50px;
+    transition: 0.3s;
+    margin: 0 15px;
+  }
+  .social-icon-fb ion-icon {
+    color: #3b5998;
+    font-size: 50px;
+    transition: 0.3s;
+    margin: 0 15px;
+  }
+  .social-icon-ig ion-icon {
+    color: #e1306c;
+    font-size: 50px;
+    transition: 0.3s;
+    margin: 0 15px;
+  }
+  .social-icon-tw ion-icon {
+    color: #1da1f2;
+    font-size: 50px;
+    transition: 0.3s;
+    margin: 0 15px;
+  }
+  .social-icon-yt ion-icon {
+    color: #ff0000;
+    font-size: 50px;
+    transition: 0.3s;
+    margin: 0 15px;
+  }
+
+  .social-icon-te ion-icon:hover {
+    color: #005bb5;
+    transform: scale(1.2);
+  }
+  .social-icon-fb ion-icon:hover {
+    color: #2d4373;
+    transform: scale(1.2);
+  }
+  .social-icon-ig ion-icon:hover {
+    color: #c13584;
+    transform: scale(1.2);
+  }
+  .social-icon-tw ion-icon:hover {
+    color: #0d8ecf;
+    transform: scale(1.2);
+  }
+  .social-icon-yt ion-icon:hover {
+    color: #cc0000;
+    transform: scale(1.2);
+  }
+  .social-container h4 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 24px;
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 991px) {
+  .navbar {
+    padding: clamp(0.8rem, 2vw, 1rem) 2rem !important;
+  }
+
+  .navbar-collapse {
+    background: #ffffff; /* Ensure background matches navbar */
+    padding: 1rem; /* Add padding for better spacing */
+    border-radius: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .navbar-nav {
+    flex-direction: column !important; /* Stack links vertically */
+    gap: 1rem !important; /* Adjust gap for mobile */
+    align-items: flex-start !important; /* Align items to the left */
+  }
+
+  .navbar-nav .nav-link {
+    font-size: clamp(
+      1rem,
+      2vw,
+      1.1rem
+    ) !important; /* Slightly larger font for mobile */
+    padding: 0.5rem 0 !important; /* Adjust padding */
+  }
+
+  .navbar-nav .nav-link.disabled {
+    width: 100%; /* Make the Log in button full-width */
+    text-align: center; /* Center text */
+    padding: clamp(0.4rem, 1vw, 0.5rem) !important; /* Adjust padding */
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(1.8rem, 4vw, 2.2rem);
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .features {
+    flex-direction: column;
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  .feature {
+    max-width: 100%;
+  }
+
+  .popular-courses {
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about,
+  .contact {
+    padding: clamp(2rem, 4vw, 3rem) 2rem;
+  }
+
+  .footer {
+    padding: 2rem;
+  }
+
+  .social-container {
+    gap: 1rem;
+    margin: 0.5rem;
+    margin-bottom: auto;
+  }
+
+  .social-container h4 {
+    font-size: 25px;
+    margin-bottom: auto;
+  }
+
+  .social-container a ion-icon {
+    font-size: 44px;
+    margin: 0.5rem;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 600px) {
+  .features {
+    flex-direction: column;
+    padding: 2rem 1rem;
+  }
+
+  .feature {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .feature img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .feature h3 {
+    font-size: 1.2rem;
+  }
+
+  .feature p {
+    font-size: 0.95rem;
+  }
+
+  .social-container {
+    gap: 1rem;
+    margin-top: 1rem;
+    margin: 15px;
+    text-align: center;
+  }
+
+  .social-container h4 {
+    font-size: 20px;
+    margin-top: 0.5rem;
+    margin-bottom: 0rem;
+  }
+
+  .social-container a ion-icon {
+    font-size: 30px;
+    margin: auto;
+  }
+
+  /* Responsive Design */
+  @media (min-width: 1200px) {
+    .hero-content {
+      max-width: 40%;
+    }
+    .hero-image img {
+      max-width: 600px;
+    }
+    .course-grid {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    .features {
+      gap: 2rem;
+    }
+    .feature {
+      max-width: 350px;
+    }
+  }
+
+  @media (max-width: 991px) {
+    .navbar {
+      padding: clamp(0.8rem, 2vw, 1rem) 2rem !important;
+    }
+
+    .container-fluid {
+      flex-wrap: nowrap !important;
+      align-items: center;
+    }
+
+    .navbar-brand {
+      flex-grow: 0;
+    }
+
+    .navbar-toggler {
+      margin-left: 0.5rem;
+    }
+
+    .navbar-collapse {
+      background: #ffffff;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      position: absolute;
+      top: 100%;
+      right: 2rem; /* Aligns menu under toggle button */
+      left: auto;
+      width: auto; /* Compact menu width */
+      max-width: 200px; /* Limits menu width for better alignment */
+      z-index: 1000;
+    }
+
+    .navbar-nav {
+      flex-direction: column !important;
+      gap: 0.6rem !important;
+      align-items: flex-start !important;
+      padding: 0.5rem 0;
+    }
+
+    .navbar-nav .nav-link {
+      font-size: clamp(0.95rem, 1.8vw, 1rem) !important;
+      padding: 0.4rem 0 !important;
+    }
+
+    .navbar-nav .login-btn {
+      width: fit-content;
+      padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+      font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+    }
+
+    .hero {
+      flex-direction: column;
+      text-align: center;
+      padding: clamp(2rem, 4vw, 3rem) 2rem;
+    }
+
+    /* [Rest of your existing media query styles remain unchanged] */
+  }
+
+  @media (max-width: 480px) {
+    .navbar-brand {
+      font-size: clamp(1.3rem, 3vw, 1.5rem) !important;
+    }
+
+    .navbar-toggler {
+      padding: 0.4rem !important;
+    }
+
+    .navbar-collapse {
+      right: 1rem; /* Adjust for smaller screens */
+      max-width: 160px; /* Smaller menu width */
+    }
+
+    .navbar-nav .nav-link {
+      font-size: clamp(0.85rem, 1.6vw, 0.9rem) !important;
+    }
+
+    .navbar-nav .login-btn {
+      padding: clamp(0.15rem, 0.4vw, 0.25rem) clamp(0.4rem, 0.8vw, 0.6rem) !important;
+      font-size: clamp(0.7rem, 1vw, 0.75rem) !important;
+    }
+
+    /* [Rest of your existing media query styles remain unchanged] */
+  }
+
+  .navbar-nav .nav-link {
+    text-decoration: none !important;
+    color: #1e293b !important;
+    font-weight: 500 !important;
+    font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+
+  .navbar-nav .nav-link:hover {
+    color: #10b981 !important;
+    transform: scale(1.1);
+  }
+
+  .navbar-nav .signup-btn {
+    background: #10b981 !important;
+    text-decoration: none !important;
+    color: #ffffff !important;
+    padding: clamp(0.3rem, 1vw, 0.1rem) clamp(1rem, 2vw, 1.3rem) !important;
+    border-radius: 0.5rem !important;
+    font-weight: 600 !important;
+    transition: background 0.3s ease, transform 0.3s ease;
+    animation: pulse 2s infinite ease-in-out;
+  }
+
+  .navbar-nav .signup-btn:hover {
+    background: #059669 !important;
+    transform: scale(1.05);
+    animation: none;
+  }
+}

@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Courses - Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f9fafb;
+        color: #1e293b;
+        line-height: 1.8;
+        overflow-x: hidden;
+        font-size: clamp(16px, 2.5vw, 18px);
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateX(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+          box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+        }
+        50% {
+          transform: scale(1.02);
+          box-shadow: 0 0 0 10px rgba(16, 185, 129, 0);
+        }
+      }
+
+      @keyframes imageScale {
+        from {
+          transform: scale(1);
+        }
+        to {
+          transform: scale(1.05);
+        }
+      }
+
+      /* Navbar */
+      .navbar {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        padding: clamp(1rem, 2vw, 1.2rem) 3rem !important;
+        background: #ffffff !important;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      }
+
+      .container-fluid {
+        padding: 0 !important;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .navbar-brand {
+        font-size: clamp(1.5rem, 3vw, 1.7rem) !important;
+        font-weight: 700 !important;
+        color: #10b981 !important;
+        animation: fadeIn 1s ease-out;
+      }
+
+      .navbar-toggler {
+        border: none !important;
+        padding: 0.5rem !important;
+        margin-left: 0.5rem;
+      }
+
+      .navbar-collapse {
+        flex-grow: 0 !important;
+      }
+
+      .navbar-nav {
+        display: flex !important;
+        gap: clamp(1rem, 2vw, 1.5rem) !important;
+        align-items: center;
+      }
+
+      .navbar-nav .nav-link {
+        text-decoration: none !important;
+        color: #1e293b !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+        transition: color 0.3s ease;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #10b981 !important;
+      }
+
+      .navbar-nav .login-btn {
+        background: #10b981 !important;
+        color: #ffffff !important;
+        padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+        border-radius: 0.4rem !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+        text-decoration: none !important;
+        transition: background 0.3s ease;
+      }
+
+      .navbar-nav .login-btn:hover {
+        background: #059669 !important;
+      }
+
+      /* Hero Section */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: clamp(2rem, 5vw, 4rem) 3rem;
+        background: linear-gradient(135deg, #ecfdf5 0%, #e0e7ff 100%);
+      }
+
+      /* All Courses Section */
+      .all-courses {
+        padding: clamp(2rem, 5vw, 4rem) 3rem;
+        background: #f9fafb;
+      }
+
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .section-header h2 {
+        font-size: clamp(1.6rem, 3vw, 1.8rem);
+        font-weight: 700;
+        color: #1e293b;
+      }
+
+      .course-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: clamp(1rem, 2vw, 1.5rem);
+      }
+
+      .course-grid a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .course-card {
+        background: #ffffff;
+        border-radius: 0.75rem;
+        padding: 1.3rem;
+        text-align: center;
+        border: 1px solid #e5e7eb;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        animation: slideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+        position: relative; /* Contains absolutely positioned .coming-soon */
+      }
+
+      .course-card:nth-child(n) {
+        animation-delay: calc(0.1s * (var(--n) - 1));
+      }
+
+      .course-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+      }
+
+      .course-card img {
+        width: 100%;
+        height: clamp(180px, 25vw, 220px);
+        object-fit: contain;
+        border-radius: 0.5rem;
+        margin-bottom: 1rem;
+        transition: transform 0.3s ease;
+      }
+
+      .course-card:hover img {
+        animation: imageScale 0.3s ease forwards;
+      }
+
+      .course-card h4 {
+        font-size: clamp(1.1rem, 2vw, 1.2rem);
+        font-weight: 600;
+        color: #1e293b;
+        margin-bottom: 0.5rem;
+      }
+
+      .course-card p {
+        color: #475569;
+        font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+      }
+
+      .course-card .coming-soon {
+        background: #10b981;
+        color: #ffffff;
+        font-size: clamp(0.6rem, 0.8vw, 0.65rem);
+        font-weight: 500;
+        padding: 0.15rem 0.3rem;
+        border-radius: 0.3rem;
+        position: absolute;
+        top: 0; /* Sticks to the top edge of the course card */
+        right: 0; /* Sticks to the right edge of the course card */
+        display: inline-block;
+        transition: background 0.3s ease, transform 0.3s ease;
+      }
+
+      .course-card .coming-soon:hover {
+        background: #059669;
+        transform: scale(1.05);
+      }
+
+      /* Footer */
+      .footer {
+        padding: clamp(1.5rem, 3vw, 2rem) 3rem;
+        background: #1e3a8a;
+        color: #ffffff;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: clamp(0.8rem, 1.5vw, 0.85rem);
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .footer-links a {
+        margin-left: 1.2rem;
+        color: #dbeafe;
+        text-decoration: none;
+        transition: color 0.3s ease, transform 0.3s ease;
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+        transform: scale(1.1);
+      }
+
+      /* Responsive Design */
+      @media (min-width: 1200px) {
+        .hero-content {
+          max-width: 40%;
+        }
+        .hero-image img {
+          max-width: 600px;
+        }
+        .course-grid {
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .features {
+          gap: 2rem;
+        }
+        .feature {
+          max-width: 350px;
+        }
+        .all-courses {
+          padding: clamp(3rem, 5vw, 5rem) 4rem;
+        }
+      }
+
+      @media (max-width: 991px) {
+        .navbar {
+          padding: clamp(0.8rem, 2vw, 1rem) 2rem !important;
+        }
+        .container-fluid {
+          flex-wrap: nowrap !important;
+          align-items: center;
+        }
+        .navbar-brand {
+          flex-grow: 0;
+        }
+        .navbar-toggler {
+          margin-left: 0.5rem;
+        }
+        .navbar-collapse {
+          background: #ffffff;
+          padding: 0.5rem 1rem;
+          border-radius: 0.5rem;
+          position: absolute;
+          top: 100%;
+          right: 2rem;
+          left: auto;
+          width: auto;
+          max-width: 200px;
+          z-index: 1000;
+        }
+        .navbar-nav {
+          flex-direction: column !important;
+          gap: 0.6rem !important;
+          align-items: flex-start !important;
+          padding: 0.5rem 0;
+        }
+        .navbar-nav .nav-link {
+          font-size: clamp(0.95rem, 1.8vw, 1rem) !important;
+          padding: 0.4rem 0 !important;
+        }
+        .navbar-nav .login-btn {
+          width: fit-content;
+          padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+          font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+        }
+        .hero {
+          flex-direction: column;
+          text-align: center;
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+        .all-courses {
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .navbar {
+          padding: clamp(0.8rem, 2vw, 1rem) 2rem;
+          flex-direction: column;
+          gap: 1rem;
+        }
+        .nav-links {
+          gap: 1rem;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+        .course-grid {
+          grid-template-columns: 1fr;
+        }
+        .footer {
+          padding: 2rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .navbar-brand {
+          font-size: clamp(1.3rem, 3vw, 1.5rem) !important;
+        }
+        .navbar-toggler {
+          padding: 0.4rem !important;
+        }
+        .navbar-collapse {
+          right: 1rem;
+          max-width: 160px;
+        }
+        .navbar-nav .nav-link {
+          font-size: clamp(0.85rem, 1.6vw, 0.9rem) !important;
+        }
+        .navbar-nav .login-btn {
+          padding: clamp(0.15rem, 0.4vw, 0.25rem) clamp(0.4rem, 0.8vw, 0.6rem) !important;
+          font-size: clamp(0.7rem, 1vw, 0.75rem) !important;
+        }
+        .logo {
+          font-size: clamp(1.3rem, 3vw, 1.5rem);
+        }
+        .nav-links a {
+          font-size: clamp(0.85rem, 2vw, 0.9rem);
+        }
+        .signup-btn {
+          padding: clamp(0.3rem, 1vw, 0.4rem) clamp(0.8rem, 2vw, 1rem);
+        }
+        .section-header h2 {
+          font-size: clamp(1.4rem, 3vw, 1.6rem);
+        }
+        .course-card img {
+          height: clamp(160px, 20vw, 180px);
+        }
+      }
+
+      .navbar-nav .nav-link {
+        text-decoration: none !important;
+        color: #1e293b !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+        transition: color 0.3s ease, transform 0.3s ease;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #10b981 !important;
+        transform: scale(1.1);
+      }
+
+      .navbar-nav .signup-btn {
+        background: #10b981 !important;
+        text-decoration: none !important;
+        color: #ffffff !important;
+        padding: clamp(0.1rem, 1vw, 0.1rem) clamp(1rem, 1vw, 1.3rem) !important;
+        border-radius: 0.5rem !important;
+        font-weight: 600 !important;
+        transition: background 0.3s ease, transform 0.3s ease;
+        animation: pulse 2s infinite ease-in-out;
+      }
+
+      .navbar-nav .signup-btn:hover {
+        background: #059669 !important;
+        transform: scale(1.05);
+        animation: none;
+      }
+
+      .navbar-nav .nav-link.disabled {
+        background: #10b981 !important;
+        color: #ffffff !important;
+        padding: clamp(0.4rem, 1vw, 0.5rem) clamp(1rem, 2vw, 1.3rem) !important;
+        border-radius: 0.5rem !important;
+        font-weight: 600 !important;
+        transition: background 0.3s ease, transform 0.3s ease;
+        animation: pulse 2s infinite ease-in-out;
+      }
+
+      .navbar-nav .nav-link.disabled:hover {
+        background: #059669 !important;
+        transform: scale(1.05);
+        animation: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html"> Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="../View/index.html">Home</a>
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+            <a class="signup-btn" href="../View/login.html">Log in</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="all-courses">
+      <div class="section-header">
+        <h2>All Courses</h2>
+      </div>
+      <div class="course-grid">
+        <a href="introductor_web.html" style="--n: 1">
+          <div class="course-card">
+            <img src="../../image/web_imag.png" alt="Web Development" />
+            <h4>Web Development</h4>
+            <p>8,750 enrolled - 12 hr</p>
+          </div>
+        </a>
+        <a href="introductor_Data_Science.html" style="--n: 2">
+          <div class="course-card">
+            <img src="../../image/data-science.png" alt="Data Science" />
+            <h4>Data Science</h4>
+            <p>6,300 enrolled - 10 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_Graphic_Design.html" style="--n: 3">
+          <div class="course-card">
+            <img src="../../image/Graphic_Design.webp" alt="Graphic Design" />
+            <h4>Graphic Design</h4>
+            <p>4,100 enrolled - 8 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_cybersecurity.html" style="--n: 4">
+          <div class="course-card">
+            <img src="../../image/Cybersecurity.jpg" alt="Cybersecurity" />
+            <h4>Cybersecurity</h4>
+            <p>7,800 enrolled - 11 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_Cloud_Computing.html" style="--n: 5">
+          <div class="course-card">
+            <img src="../../image/Cloud_Computing.webp" alt="Cloud Computing" />
+            <h4>Cloud Computing</h4>
+            <p>6,500 enrolled - 10 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_Computer_Network.html" style="--n: 6">
+          <div class="course-card">
+            <img
+              src="../../image/Computer_Networking.jpg"
+              alt="Computer Networking"
+            />
+            <h4>Computer Network</h4>
+            <p>7,200 enrolled - 12 hr</p>
+          </div>
+        </a>
+        <a href="introduction_Mobile_Development.html" style="--n: 7">
+          <div class="course-card">
+            <img
+              src="../../image/Mobile_App.png"
+              alt="Mobile App Development"
+            />
+            <h4>Mobile Development</h4>
+            <p>5,200 enrolled - 9 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_Artificial_Intelligence.html" style="--n: 8">
+          <div class="course-card">
+            <img
+              src="../../image/Artificial_Intelligence.png"
+              alt="Artificial Intelligence"
+            />
+            <h4>Artificial Intelligence</h4>
+            <p>9,100 enrolled - 14 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_UI_UX_Design.html" style="--n: 9">
+          <div class="course-card">
+            <img src="../../image/ui-ux-design.png" alt="UI/UX Design" />
+            <h4>UI/UX Design</h4>
+            <p>5,800 enrolled - 9 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_DevOps.html" style="--n: 10">
+          <div class="course-card">
+            <img
+              src="../../image/DevOps_Fundamentals-removebg-preview.png"
+              alt="DevOps Fundamentals"
+            />
+            <h4>DevOps Fundamentals</h4>
+            <p>6,700 enrolled - 11 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_Machine_Learning.html" style="--n: 11">
+          <div class="course-card">
+            <img
+              src="../../image/machine_learning.png"
+              alt="Machine Learning"
+            />
+            <h4>Machine Learning</h4>
+            <p>7,500 enrolled - 13 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 12">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img
+              src="../../image/digital-marketing.png"
+              alt="Digital Marketing"
+            />
+            <h4>Digital Marketing</h4>
+            <p>5,600 enrolled - 10 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 13">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img src="../../image/Photography.png" alt="Photography" />
+            <h4>Photography</h4>
+            <p>0 enrolled - 8 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 14">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img
+              src="../../image/Blockchain_Basics.png"
+              alt="Blockchain Basics"
+            />
+            <h4>Blockchain Basics</h4>
+            <p>0 enrolled - 11 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 15">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img src="../../image/data-analysis.png" alt="Data Analysis" />
+            <h4>Data Analysis</h4>
+            <p>0 enrolled - 10 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 16">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img
+              src="../../image/game-developer-advanyages.png"
+              alt="Game Development"
+            />
+            <h4>Game Development</h4>
+            <p>0 enrolled - 12 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 17">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img
+              src="../../image/Python_Programming.png"
+              alt="Python Programming"
+            />
+            <h4>Python Programming</h4>
+            <p>0 enrolled - 11 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 18">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img src="../../image/3D_Modeling.webp" alt="3D Modeling" />
+            <h4>3D Modeling</h4>
+            <p>0 enrolled - 9 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 19">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img src="../../image/Cyber_Ethics.avif" alt="Cyber Ethics" />
+            <h4>Cyber Ethics</h4>
+            <p>0 enrolled - 8 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 20">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img
+              src="../../image/Internet-Of-Things-team.png"
+              alt="Internet of Things"
+            />
+            <h4>Internet of Things</h4>
+            <p>0 enrolled - 10 hr</p>
+          </div>
+        </a>
+        <a href="#" style="--n: 21">
+          <div class="course-card">
+            <p class="coming-soon">Course Up Coming Soon!!</p>
+            <img
+              src="../../image/Payment-Fraud-Prevention-4-1.png"
+              alt="Quantum Computing"
+            />
+            <h4>Quantum Computing</h4>
+            <p>0 enrolled - 10 hr</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-bottom">
+        <p>© 2025 Online Education, All rights reserved.</p>
+        <nav class="footer-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">FAQ</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

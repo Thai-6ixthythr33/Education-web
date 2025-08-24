@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="left-panel">
+        <h2 id="lesson-title">Introduction to Wireframing</h2>
+        <video id="lesson-video" controls playsinline poster="placeholder.jpg">
+          <source src="../../image/Wireframing_Intro.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="right-panel">
+        <div class="lessons">
+          <h3>Video Lessons</h3>
+          <ul id="lesson-list">
+            <li class="active" onclick="changeLesson(0)">
+              Lesson 1: Introduction to Wireframing
+            </li>
+            <li onclick="changeLesson(1)">
+              Lesson 2: Wireframing Tools and Techniques
+            </li>
+            <li onclick="changeLesson(2)">
+              Lesson 3: Low-Fidelity Prototyping
+            </li>
+            <li onclick="changeLesson(3)">
+              Lesson 4: High-Fidelity Prototyping
+            </li>
+            <li onclick="changeLesson(4)">
+              Lesson 5: Prototyping Tools (Figma & Sketch)
+            </li>
+            <li onclick="changeLesson(5)">
+              Lesson 6: Integrating User Feedback into Prototypes
+            </li>
+          </ul>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress" id="progress-bar" style="width: 33%"></div>
+          </div>
+          <span id="progress-text">Lesson 1 of 6</span>
+          <button class="next-button" onclick="nextLesson()">Next</button>
+        </div>
+      </div>
+    </main>
+
+    <section class="faq-section">
+      <h2>Exercise</h2>
+
+      <div class="wrapper">
+        <input type="checkbox" id="intro-wireframing" />
+        <label for="intro-wireframing" class="toggle">
+          Introduction to Wireframing <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>What is the primary purpose of a wireframe in UX design?</p>
+          <form>
+            <input type="radio" id="q1a1" name="wireframe_q1" />
+            <label for="q1a1">To create a final visual design</label><br />
+            <input type="radio" id="q1a2" name="wireframe_q1" />
+            <label for="q1a2"
+              >To outline the structure and layout of a user interface</label
+            ><br />
+            <input type="radio" id="q1a3" name="wireframe_q1" />
+            <label for="q1a3">To write backend code for functionality</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>Which of the following best describes a wireframe?</p>
+          <form>
+            <input type="radio" id="q2a1" name="wireframe_q2" />
+            <label for="q2a1">A high-fidelity prototype with full styling</label
+            ><br />
+            <input type="radio" id="q2a2" name="wireframe_q2" />
+            <label for="q2a2"
+              >A basic visual guide representing the skeletal framework of a
+              design</label
+            ><br />
+            <input type="radio" id="q2a3" name="wireframe_q2" />
+            <label for="q2a3">A detailed user flow diagram</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>What is typically included in a wireframe?</p>
+          <form>
+            <input type="radio" id="q3a1" name="wireframe_q3" />
+            <label for="q3a1">Detailed color schemes and typography</label
+            ><br />
+            <input type="radio" id="q3a2" name="wireframe_q3" />
+            <label for="q3a2"
+              >Basic shapes, layout, and navigation structure</label
+            ><br />
+            <input type="radio" id="q3a3" name="wireframe_q3" />
+            <label for="q3a3">Interactive animations</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>Why are wireframes created before high-fidelity prototypes?</p>
+          <form>
+            <input type="radio" id="q4a1" name="wireframe_q4" />
+            <label for="q4a1">To finalize branding elements</label><br />
+            <input type="radio" id="q4a2" name="wireframe_q4" />
+            <label for="q4a2">To test and validate layout ideas quickly</label
+            ><br />
+            <input type="radio" id="q4a3" name="wireframe_q4" />
+            <label for="q4a3">To implement backend functionality</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>Which of the following is a benefit of wireframing?</p>
+          <form>
+            <input type="radio" id="q5a1" name="wireframe_q5" />
+            <label for="q5a1">Reduces development time by skipping design</label
+            ><br />
+            <input type="radio" id="q5a2" name="wireframe_q5" />
+            <label for="q5a2">Facilitates early feedback and iteration</label
+            ><br />
+            <input type="radio" id="q5a3" name="wireframe_q5" />
+            <label for="q5a3">Provides a fully functional prototype</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="wireframing-tools" />
+        <label for="wireframing-tools" class="toggle">
+          Wireframing Tools and Techniques <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>Which of the following is a popular wireframing tool?</p>
+          <form>
+            <input type="radio" id="q1a1" name="wireframe_q1" />
+            <label for="q1a1">Figma</label><br />
+            <input type="radio" id="q1a2" name="wireframe_q1" />
+            <label for="q1a2">Photoshop</label><br />
+            <input type="radio" id="q1a3" name="wireframe_q1" />
+            <label for="q1a3">Microsoft Excel</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>
+            Which tool is known for its collaboration features in wireframing?
+          </p>
+          <form>
+            <input type="radio" id="q2a1" name="wireframe_q2" />
+            <label for="q2a1">Sketch</label><br />
+            <input type="radio" id="q2a2" name="wireframe_q2" />
+            <label for="q2a2">Figma</label><br />
+            <input type="radio" id="q2a3" name="wireframe_q2" />
+            <label for="q2a3">Notepad</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>Which technique is commonly used in paper wireframing?</p>
+          <form>
+            <input type="radio" id="q3a1" name="wireframe_q3" />
+            <label for="q3a1">Sketching basic layouts by hand</label><br />
+            <input type="radio" id="q3a2" name="wireframe_q3" />
+            <label for="q3a2">Writing code for layouts</label><br />
+            <input type="radio" id="q3a3" name="wireframe_q3" />
+            <label for="q3a3">Creating 3D models</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>Which tool allows for both wireframing and prototyping?</p>
+          <form>
+            <input type="radio" id="q4a1" name="wireframe_q4" />
+            <label for="q4a1">Balsamiq</label><br />
+            <input type="radio" id="q4a2" name="wireframe_q4" />
+            <label for="q4a2">Adobe XD</label><br />
+            <input type="radio" id="q4a3" name="wireframe_q4" />
+            <label for="q4a3">Microsoft Word</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>What is a key feature of Balsamiq for wireframing?</p>
+          <form>
+            <input type="radio" id="q5a1" name="wireframe_q5" />
+            <label for="q5a1">High-fidelity design capabilities</label><br />
+            <input type="radio" id="q5a2" name="wireframe_q5" />
+            <label for="q5a2">Low-fidelity, sketch-like interface</label><br />
+            <input type="radio" id="q5a3" name="wireframe_q5" />
+            <label for="q5a3">Advanced animation tools</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="low-fidelity-prototyping" />
+        <label for="low-fidelity-prototyping" class="toggle">
+          Low-Fidelity Prototyping <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>What is a characteristic of low-fidelity prototypes?</p>
+          <form>
+            <input type="radio" id="q1a1" name="prototype_q1" />
+            <label for="q1a1">Highly detailed visuals and interactions</label
+            ><br />
+            <input type="radio" id="q1a2" name="prototype_q1" />
+            <label for="q1a2">Simple, minimal designs for quick testing</label
+            ><br />
+            <input type="radio" id="q1a3" name="prototype_q1" />
+            <label for="q1a3">Fully functional code</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>Which material is commonly used for low-fidelity prototyping?</p>
+          <form>
+            <input type="radio" id="q2a1" name="prototype_q2" />
+            <label for="q2a1">Paper and pencil</label><br />
+            <input type="radio" id="q2a2" name="prototype_q2" />
+            <label for="q2a2">3D printing</label><br />
+            <input type="radio" id="q2a3" name="prototype_q2" />
+            <label for="q2a3">Virtual reality tools</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>What is the main goal of low-fidelity prototyping?</p>
+          <form>
+            <input type="radio" id="q3a1" name="prototype_q3" />
+            <label for="q3a1">To create a final product</label><br />
+            <input type="radio" id="q3a2" name="prototype_q3" />
+            <label for="q3a2">To test basic functionality and layout</label
+            ><br />
+            <input type="radio" id="q3a3" name="prototype_q3" />
+            <label for="q3a3">To implement complex animations</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>Which tool is often used for digital low-fidelity prototyping?</p>
+          <form>
+            <input type="radio" id="q4a1" name="prototype_q4" />
+            <label for="q4a1">Balsamiq</label><br />
+            <input type="radio" id="q4a2" name="prototype_q4" />
+            <label for="q4a2">Photoshop</label><br />
+            <input type="radio" id="q4a3" name="prototype_q4" />
+            <label for="q4a3">Blender</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>Why are low-fidelity prototypes preferred for early testing?</p>
+          <form>
+            <input type="radio" id="q5a1" name="prototype_q5" />
+            <label for="q5a1">They are cheaper and faster to create</label
+            ><br />
+            <input type="radio" id="q5a2" name="prototype_q5" />
+            <label for="q5a2">They include full styling and branding</label
+            ><br />
+            <input type="radio" id="q5a3" name="prototype_q5" />
+            <label for="q5a3">They are fully interactive</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="high-fidelity-prototyping" />
+        <label for="high-fidelity-prototyping" class="toggle">
+          High-Fidelity Prototyping <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>
+            What distinguishes high-fidelity prototypes from low-fidelity ones?
+          </p>
+          <form>
+            <input type="radio" id="q1a1" name="prototype_q1" />
+            <label for="q1a1">They lack interactivity</label><br />
+            <input type="radio" id="q1a2" name="prototype_q1" />
+            <label for="q1a2"
+              >They include detailed visuals and interactions</label
+            ><br />
+            <input type="radio" id="q1a3" name="prototype_q1" />
+            <label for="q1a3">They are created on paper</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>Which tool is commonly used for high-fidelity prototyping?</p>
+          <form>
+            <input type="radio" id="q2a1" name="prototype_q2" />
+            <label for="q2a1">Figma</label><br />
+            <input type="radio" id="q2a2" name="prototype_q2" />
+            <label for="q2a2">Notepad</label><br />
+            <input type="radio" id="q2a3" name="prototype_q2" />
+            <label for="q2a3">Microsoft Paint</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>What is a key benefit of high-fidelity prototypes?</p>
+          <form>
+            <input type="radio" id="q3a1" name="prototype_q3" />
+            <label for="q3a1">Quick and cheap to produce</label><br />
+            <input type="radio" id="q3a2" name="prototype_q3" />
+            <label for="q3a2"
+              >Realistic representation of the final product</label
+            ><br />
+            <input type="radio" id="q3a3" name="prototype_q3" />
+            <label for="q3a3">No need for user testing</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>High-fidelity prototypes are typically used for:</p>
+          <form>
+            <input type="radio" id="q4a1" name="prototype_q4" />
+            <label for="q4a1">Initial brainstorming</label><br />
+            <input type="radio" id="q4a2" name="prototype_q4" />
+            <label for="q4a2">Final user testing and stakeholder approval</label
+            ><br />
+            <input type="radio" id="q4a3" name="prototype_q4" />
+            <label for="q4a3">Backend development</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>Which feature is commonly included in high-fidelity prototypes?</p>
+          <form>
+            <input type="radio" id="q5a1" name="prototype_q5" />
+            <label for="q5a1">Rough sketches</label><br />
+            <input type="radio" id="q5a2" name="prototype_q5" />
+            <label for="q5a2">Interactive elements like buttons and menus</label
+            ><br />
+            <input type="radio" id="q5a3" name="prototype_q5" />
+            <label for="q5a3">Database integration</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="prototyping-tools" />
+        <label for="prototyping-tools" class="toggle">
+          Prototyping Tools (Figma & Sketch)
+          <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>Which feature makes Figma suitable for prototyping?</p>
+          <form>
+            <input type="radio" id="q1a1" name="tools_q1" />
+            <label for="q1a1">Real-time collaboration</label><br />
+            <input type="radio" id="q1a2" name="tools_q1" />
+            <label for="q1a2">3D modeling capabilities</label><br />
+            <input type="radio" id="q1a3" name="tools_q1" />
+            <label for="q1a3">Code editing</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>What is a key advantage of Sketch for prototyping?</p>
+          <form>
+            <input type="radio" id="q2a1" name="tools_q2" />
+            <label for="q2a1">Cloud-based storage</label><br />
+            <input type="radio" id="q2a2" name="tools_q2" />
+            <label for="q2a2">Vector-based design tools</label><br />
+            <input type="radio" id="q2a3" name="tools_q2" />
+            <label for="q2a3">Database integration</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>
+            Which tool supports plugins to extend prototyping functionality?
+          </p>
+          <form>
+            <input type="radio" id="q3a1" name="tools_q3" />
+            <label for="q3a1">Figma</label><br />
+            <input type="radio" id="q3a2" name="tools_q3" />
+            <label for="q3a2">Sketch</label><br />
+            <input type="radio" id="q3a3" name="tools_q3" />
+            <label for="q3a3">Both Figma and Sketch</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>Which platform is Figma primarily designed for?</p>
+          <form>
+            <input type="radio" id="q4a1" name="tools_q4" />
+            <label for="q4a1">MacOS only</label><br />
+            <input type="radio" id="q4a2" name="tools_q4" />
+            <label for="q4a2">Web-based, cross-platform</label><br />
+            <input type="radio" id="q4a3" name="tools_q4" />
+            <label for="q4a3">Windows only</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>Which tool is known for its robust design system management?</p>
+          <form>
+            <input type="radio" id="q5a1" name="tools_q5" />
+            <label for="q5a1">Figma</label><br />
+            <input type="radio" id="q5a2" name="tools_q5" />
+            <label for="q5a2">Sketch</label><br />
+            <input type="radio" id="q5a3" name="tools_q5" />
+            <label for="q5a3">Microsoft PowerPoint</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="user-feedback" />
+        <label for="user-feedback" class="toggle">
+          Integrating User Feedback into Prototypes
+          <i class="fa-solid fa-plus icon"></i>
+        </label>
+
+        <!-- Question 1 -->
+        <div class="content">
+          <p>Why is user feedback important in prototyping?</p>
+          <form>
+            <input type="radio" id="q1a1" name="feedback_q1" />
+            <label for="q1a1">To finalize the color scheme</label><br />
+            <input type="radio" id="q1a2" name="feedback_q1" />
+            <label for="q1a2">To improve usability and meet user needs</label
+            ><br />
+            <input type="radio" id="q1a3" name="feedback_q1" />
+            <label for="q1a3">To write backend code</label>
+          </form>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="content">
+          <p>Which method is commonly used to collect user feedback?</p>
+          <form>
+            <input type="radio" id="q2a1" name="feedback_q2" />
+            <label for="q2a1">Usability testing sessions</label><br />
+            <input type="radio" id="q2a2" name="feedback_q2" />
+            <label for="q2a2">Database analysis</label><br />
+            <input type="radio" id="q2a3" name="feedback_q2" />
+            <label for="q2a3">Code reviews</label>
+          </form>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="content">
+          <p>How can user feedback be integrated into a prototype?</p>
+          <form>
+            <input type="radio" id="q3a1" name="feedback_q3" />
+            <label for="q3a1">By rewriting the entire codebase</label><br />
+            <input type="radio" id="q3a2" name="feedback_q3" />
+            <label for="q3a2"
+              >By iterating on design elements based on user input</label
+            ><br />
+            <input type="radio" id="q3a3" name="feedback_q3" />
+            <label for="q3a3">By ignoring user suggestions</label>
+          </form>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="content">
+          <p>
+            What is a common tool for sharing prototypes to gather feedback?
+          </p>
+          <form>
+            <input type="radio" id="q4a1" name="feedback_q4" />
+            <label for="q4a1">Figma</label><br />
+            <input type="radio" id="q4a2" name="feedback_q4" />
+            <label for="q4a2">Microsoft Excel</label><br />
+            <input type="radio" id="q4a3" name="feedback_q4" />
+            <label for="q4a3">Notepad</label>
+          </form>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="content">
+          <p>What should be prioritized when acting on user feedback?</p>
+          <form>
+            <input type="radio" id="q5a1" name="feedback_q5" />
+            <label for="q5a1">Adding complex animations</label><br />
+            <input type="radio" id="q5a2" name="feedback_q5" />
+            <label for="q5a2"
+              >Addressing usability issues and user pain points</label
+            ><br />
+            <input type="radio" id="q5a3" name="feedback_q5" />
+            <label for="q5a3">Finalizing the color palette</label>
+          </form>
+        </div>
+
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

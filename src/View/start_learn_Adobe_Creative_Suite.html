@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../View/index.html">
+            Online Education</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../View/view_all.html"
+                >Courses</a
+              >
+              <a class="nav-link" href="../View/About.html">About</a>
+              <a class="nav-link" href="../View/Contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <div class="left-panel">
+          <h2 id="lesson-title">Introduction to Adobe Creative Suite</h2>
+          <video
+            id="lesson-video"
+            controls
+            playsinline
+            poster="adobe_suite_placeholder.jpg"
+          >
+            <source src="../../image/Adobe_Suite_Intro.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="right-panel">
+          <div class="lessons">
+            <h3>Video Lessons</h3>
+            <ul id="lesson-list">
+              <li class="active" onclick="changeLesson(0)">
+                Lesson 1: Introduction to Adobe Creative Suite
+              </li>
+              <li onclick="changeLesson(1)">
+                Lesson 2: Adobe Photoshop Basics
+              </li>
+              <li onclick="changeLesson(2)">
+                Lesson 3: Adobe Illustrator Fundamentals
+              </li>
+              <li onclick="changeLesson(3)">
+                Lesson 4: Adobe InDesign Essentials
+              </li>
+              <li onclick="changeLesson(4)">
+                Lesson 5: Integrating Adobe Tools
+              </li>
+              <li onclick="changeLesson(5)">
+                Lesson 6: Creative Suite Workflows
+              </li>
+            </ul>
+          </div>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress" id="progress-bar" style="width: 33%"></div>
+            </div>
+            <span id="progress-text">Lesson 1 of 6</span>
+            <button class="next-button" onclick="nextLesson()">Next</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FAQ Section starting here -->
+      <section class="faq-section">
+        <h2>Exercise</h2>
+
+        <div class="wrapper">
+          <input type="checkbox" id="intro-adobe" />
+          <label for="intro-adobe" class="toggle">
+            Introduction to Adobe Creative Suite
+            <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is Adobe Creative Suite?</p>
+            <form>
+              <input type="radio" id="q1a1" name="adobe_q1" />
+              <label for="q1a1"
+                >A collection of graphic design and media editing tools</label
+              ><br />
+              <input type="radio" id="q1a2" name="adobe_q1" />
+              <label for="q1a2">A web development framework</label><br />
+              <input type="radio" id="q1a3" name="adobe_q1" />
+              <label for="q1a3">A programming language</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>Which Adobe tool is primarily used for photo editing?</p>
+            <form>
+              <input type="radio" id="q2a1" name="adobe_q2" />
+              <label for="q2a1">Illustrator</label><br />
+              <input type="radio" id="q2a2" name="adobe_q2" />
+              <label for="q2a2">Photoshop</label><br />
+              <input type="radio" id="q2a3" name="adobe_q2" />
+              <label for="q2a3">InDesign</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>Which Adobe tool is best for creating vector graphics?</p>
+            <form>
+              <input type="radio" id="q3a1" name="adobe_q3" />
+              <label for="q3a1">Photoshop</label><br />
+              <input type="radio" id="q3a2" name="adobe_q3" />
+              <label for="q3a2">Illustrator</label><br />
+              <input type="radio" id="q3a3" name="adobe_q3" />
+              <label for="q3a3">Premiere Pro</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>Which Adobe tool is used for layout design and publishing?</p>
+            <form>
+              <input type="radio" id="q4a1" name="adobe_q4" />
+              <label for="q4a1">After Effects</label><br />
+              <input type="radio" id="q4a2" name="adobe_q4" />
+              <label for="q4a2">InDesign</label><br />
+              <input type="radio" id="q4a3" name="adobe_q4" />
+              <label for="q4a3">Lightroom</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is Adobe Creative Cloud?</p>
+            <form>
+              <input type="radio" id="q5a1" name="adobe_q5" />
+              <label for="q5a1">A cloud storage service for documents</label
+              ><br />
+              <input type="radio" id="q5a2" name="adobe_q5" />
+              <label for="q5a2">A subscription service for Adobe tools</label
+              ><br />
+              <input type="radio" id="q5a3" name="adobe_q5" />
+              <label for="q5a3">A photo editing app</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>Which Adobe tool is used for video editing?</p>
+            <form>
+              <input type="radio" id="q6a1" name="adobe_q6" />
+              <label for="q6a1">Illustrator</label><br />
+              <input type="radio" id="q6a2" name="adobe_q6" />
+              <label for="q6a2">Premiere Pro</label><br />
+              <input type="radio" id="q6a3" name="adobe_q6" />
+              <label for="q6a3">InDesign</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a key benefit of using Adobe Creative Suite?</p>
+            <form>
+              <input type="radio" id="q7a1" name="adobe_q7" />
+              <label for="q7a1">Free access to all tools</label><br />
+              <input type="radio" id="q7a2" name="adobe_q7" />
+              <label for="q7a2">Integration between tools</label><br />
+              <input type="radio" id="q7a3" name="adobe_q7" />
+              <label for="q7a3">Limited file formats</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>Which Adobe tool is best for creating motion graphics?</p>
+            <form>
+              <input type="radio" id="q8a1" name="adobe_q8" />
+              <label for="q8a1">Photoshop</label><br />
+              <input type="radio" id="q8a2" name="adobe_q8" />
+              <label for="q8a2">After Effects</label><br />
+              <input type="radio" id="q8a3" name="adobe_q8" />
+              <label for="q8a3">InDesign</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>
+              What file format is commonly associated with Adobe Illustrator?
+            </p>
+            <form>
+              <input type="radio" id="q9a1" name="adobe_q9" />
+              <label for="q9a1">.psd</label><br />
+              <input type="radio" id="q9a2" name="adobe_q9" />
+              <label for="q9a2">.ai</label><br />
+              <input type="radio" id="q9a3" name="adobe_q9" />
+              <label for="q9a3">.indd</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is Adobe XD used for?</p>
+            <form>
+              <input type="radio" id="q10a1" name="adobe_q10" />
+              <label for="q10a1">Video editing</label><br />
+              <input type="radio" id="q10a2" name="adobe_q10" />
+              <label for="q10a2">UI/UX design and prototyping</label><br />
+              <input type="radio" id="q10a3" name="adobe_q10" />
+              <label for="q10a3">Photo editing</label>
+            </form>
+          </div>
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="photoshop-basics" />
+          <label for="photoshop-basics" class="toggle">
+            Adobe Photoshop Basics <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is the primary function of Adobe Photoshop?</p>
+            <form>
+              <input type="radio" id="q1a1" name="adobe_q1" />
+              <label for="q1a1">Vector graphic design</label><br />
+              <input type="radio" id="q1a2" name="adobe_q1" />
+              <label for="q1a2">Raster image editing</label><br />
+              <input type="radio" id="q1a3" name="adobe_q1" />
+              <label for="q1a3">Page layout design</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a layer in Photoshop?</p>
+            <form>
+              <input type="radio" id="q2a1" name="adobe_q2" />
+              <label for="q2a1">A tool for cropping images</label><br />
+              <input type="radio" id="q2a2" name="adobe_q2" />
+              <label for="q2a2">A separate editable element in an image</label
+              ><br />
+              <input type="radio" id="q2a3" name="adobe_q2" />
+              <label for="q2a3">A color adjustment tool</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What does the Move tool in Photoshop do?</p>
+            <form>
+              <input type="radio" id="q3a1" name="adobe_q3" />
+              <label for="q3a1">Adjusts image colors</label><br />
+              <input type="radio" id="q3a2" name="adobe_q3" />
+              <label for="q3a2">Repositions layers or selections</label><br />
+              <input type="radio" id="q3a3" name="adobe_q3" />
+              <label for="q3a3">Creates text</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is the purpose of the Brush tool in Photoshop?</p>
+            <form>
+              <input type="radio" id="q4a1" name="adobe_q4" />
+              <label for="q4a1">To crop images</label><br />
+              <input type="radio" id="q4a2" name="adobe_q4" />
+              <label for="q4a2">To paint or draw on an image</label><br />
+              <input type="radio" id="q4a3" name="adobe_q4" />
+              <label for="q4a3">To adjust layer opacity</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common use of the Clone Stamp tool?</p>
+            <form>
+              <input type="radio" id="q5a1" name="adobe_q5" />
+              <label for="q5a1">To remove blemishes or duplicate areas</label
+              ><br />
+              <input type="radio" id="q5a2" name="adobe_q5" />
+              <label for="q5a2">To create vector shapes</label><br />
+              <input type="radio" id="q5a3" name="adobe_q5" />
+              <label for="q5a3">To adjust text alignment</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What does the Crop tool do in Photoshop?</p>
+            <form>
+              <input type="radio" id="q6a1" name="adobe_q6" />
+              <label for="q6a1">Changes image colors</label><br />
+              <input type="radio" id="q6a2" name="adobe_q6" />
+              <label for="q6a2">Trims or resizes an image</label><br />
+              <input type="radio" id="q6a3" name="adobe_q6" />
+              <label for="q6a3">Adds text to an image</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is the purpose of adjustment layers in Photoshop?</p>
+            <form>
+              <input type="radio" id="q7a1" name="adobe_q7" />
+              <label for="q7a1">To create new shapes</label><br />
+              <input type="radio" id="q7a2" name="adobe_q7" />
+              <label for="q7a2">To apply non-destructive edits</label><br />
+              <input type="radio" id="q7a3" name="adobe_q7" />
+              <label for="q7a3">To merge all layers</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is the file extension for a Photoshop project file?</p>
+            <form>
+              <input type="radio" id="q8a1" name="adobe_q8" />
+              <label for="q8a1">.ai</label><br />
+              <input type="radio" id="q8a2" name="adobe_q8" />
+              <label for="q8a2">.psd</label><br />
+              <input type="radio" id="q8a3" name="adobe_q8" />
+              <label for="q8a3">.indd</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is the Magic Wand tool used for?</p>
+            <form>
+              <input type="radio" id="q9a1" name="adobe_q9" />
+              <label for="q9a1">To draw shapes</label><br />
+              <input type="radio" id="q9a2" name="adobe_q9" />
+              <label for="q9a2">To select similar-colored areas</label><br />
+              <input type="radio" id="q9a3" name="adobe_q9" />
+              <label for="q9a3">To adjust text size</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What does the Healing Brush tool do?</p>
+            <form>
+              <input type="radio" id="q10a1" name="adobe_q10" />
+              <label for="q10a1">Draws vector lines</label><br />
+              <input type="radio" id="q10a2" name="adobe_q10" />
+              <label for="q10a2">Repairs imperfections in images</label><br />
+              <input type="radio" id="q10a3" name="adobe_q10" />
+              <label for="q10a3">Creates text effects</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="illustrator-fundamentals" />
+          <label for="illustrator-fundamentals" class="toggle">
+            Adobe Illustrator Fundamentals <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is Adobe Illustrator primarily used for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="adobe_q1" />
+              <label for="q1a1">Photo editing</label><br />
+              <input type="radio" id="q1a2" name="adobe_q1" />
+              <label for="q1a2">Vector graphic design</label><br />
+              <input type="radio" id="q1a3" name="adobe_q1" />
+              <label for="q1a3">Video editing</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a vector graphic?</p>
+            <form>
+              <input type="radio" id="q2a1" name="adobe_q2" />
+              <label for="q2a1">A pixel-based image</label><br />
+              <input type="radio" id="q2a2" name="adobe_q2" />
+              <label for="q2a2">A scalable image made of paths</label><br />
+              <input type="radio" id="q2a3" name="adobe_q2" />
+              <label for="q2a3">A text-based image</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the Pen tool used for in Illustrator?</p>
+            <form>
+              <input type="radio" id="q3a1" name="adobe_q3" />
+              <label for="q3a1">To paint colors</label><br />
+              <input type="radio" id="q3a2" name="adobe_q3" />
+              <label for="q3a2">To create precise paths and shapes</label><br />
+              <input type="radio" id="q3a3" name="adobe_q3" />
+              <label for="q3a3">To adjust text alignment</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does the Pathfinder tool do?</p>
+            <form>
+              <input type="radio" id="q4a1" name="adobe_q4" />
+              <label for="q4a1">Edits image colors</label><br />
+              <input type="radio" id="q4a2" name="adobe_q4" />
+              <label for="q4a2">Combines or divides shapes</label><br />
+              <input type="radio" id="q4a3" name="adobe_q4" />
+              <label for="q4a3">Creates text effects</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is an Artboard in Illustrator?</p>
+            <form>
+              <input type="radio" id="q5a1" name="adobe_q5" />
+              <label for="q5a1">A tool for drawing shapes</label><br />
+              <input type="radio" id="q5a2" name="adobe_q5" />
+              <label for="q5a2">A canvas for creating designs</label><br />
+              <input type="radio" id="q5a3" name="adobe_q5" />
+              <label for="q5a3">A color adjustment panel</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the purpose of the Layers panel in Illustrator?</p>
+            <form>
+              <input type="radio" id="q6a1" name="adobe_q6" />
+              <label for="q6a1">To adjust image brightness</label><br />
+              <input type="radio" id="q6a2" name="adobe_q6" />
+              <label for="q6a2">To organize and manage design elements</label
+              ><br />
+              <input type="radio" id="q6a3" name="adobe_q6" />
+              <label for="q6a3">To crop images</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What does the Shape Builder tool do?</p>
+            <form>
+              <input type="radio" id="q7a1" name="adobe_q7" />
+              <label for="q7a1">Adjusts text size</label><br />
+              <input type="radio" id="q7a2" name="adobe_q7" />
+              <label for="q7a2">Merges or subtracts overlapping shapes</label
+              ><br />
+              <input type="radio" id="q7a3" name="adobe_q7" />
+              <label for="q7a3">Changes image colors</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is the file extension for an Illustrator project?</p>
+            <form>
+              <input type="radio" id="q8a1" name="adobe_q8" />
+              <label for="q8a1">.psd</label><br />
+              <input type="radio" id="q8a2" name="adobe_q8" />
+              <label for="q8a2">.ai</label><br />
+              <input type="radio" id="q8a3" name="adobe_q8" />
+              <label for="q8a3">.indd</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What is the Direct Selection tool used for?</p>
+            <form>
+              <input type="radio" id="q9a1" name="adobe_q9" />
+              <label for="q9a1">To select entire objects</label><br />
+              <input type="radio" id="q9a2" name="adobe_q9" />
+              <label for="q9a2">To edit individual anchor points</label><br />
+              <input type="radio" id="q9a3" name="adobe_q9" />
+              <label for="q9a3">To apply color gradients</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a common use of Illustrator in design?</p>
+            <form>
+              <input type="radio" id="q10a1" name="adobe_q10" />
+              <label for="q10a1">Photo retouching</label><br />
+              <input type="radio" id="q10a2" name="adobe_q10" />
+              <label for="q10a2">Creating logos and illustrations</label><br />
+              <input type="radio" id="q10a3" name="adobe_q10" />
+              <label for="q10a3">Editing videos</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="indesign-essentials" />
+          <label for="indesign-essentials" class="toggle">
+            Adobe InDesign Essentials <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is Adobe InDesign primarily used for?</p>
+            <form>
+              <input type="radio" id="q1a1" name="adobe_q1" />
+              <label for="q1a1">Photo editing</label><br />
+              <input type="radio" id="q1a2" name="adobe_q1" />
+              <label for="q1a2">Layout design and publishing</label><br />
+              <input type="radio" id="q1a3" name="adobe_q1" />
+              <label for="q1a3">Vector graphic creation</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a Master Page in InDesign?</p>
+            <form>
+              <input type="radio" id="q2a1" name="adobe_q2" />
+              <label for="q2a1">A tool for editing images</label><br />
+              <input type="radio" id="q2a2" name="adobe_q2" />
+              <label for="q2a2">A template for consistent page layouts</label
+              ><br />
+              <input type="radio" id="q2a3" name="adobe_q2" />
+              <label for="q2a3">A color adjustment panel</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>What is the purpose of the Text Frame in InDesign?</p>
+            <form>
+              <input type="radio" id="q3a1" name="adobe_q3" />
+              <label for="q3a1">To draw shapes</label><br />
+              <input type="radio" id="q3a2" name="adobe_q3" />
+              <label for="q3a2">To hold and format text</label><br />
+              <input type="radio" id="q3a3" name="adobe_q3" />
+              <label for="q3a3">To adjust image colors</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What does the Place command do in InDesign?</p>
+            <form>
+              <input type="radio" id="q4a1" name="adobe_q4" />
+              <label for="q4a1">Changes font styles</label><br />
+              <input type="radio" id="q4a2" name="adobe_q4" />
+              <label for="q4a2">Imports images or text into a document</label
+              ><br />
+              <input type="radio" id="q4a3" name="adobe_q4" />
+              <label for="q4a3">Adjusts page margins</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>What is a common use of InDesign?</p>
+            <form>
+              <input type="radio" id="q5a1" name="adobe_q5" />
+              <label for="q5a1">Video editing</label><br />
+              <input type="radio" id="q5a2" name="adobe_q5" />
+              <label for="q5a2">Creating magazines and brochures</label><br />
+              <input type="radio" id="q5a3" name="adobe_q5" />
+              <label for="q5a3">Photo retouching</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the role of the Pages panel in InDesign?</p>
+            <form>
+              <input type="radio" id="q6a1" name="adobe_q6" />
+              <label for="q6a1">To adjust colors</label><br />
+              <input type="radio" id="q6a2" name="adobe_q6" />
+              <label for="q6a2">To manage document pages</label><br />
+              <input type="radio" id="q6a3" name="adobe_q6" />
+              <label for="q6a3">To create vector shapes</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>What is a Style in InDesign?</p>
+            <form>
+              <input type="radio" id="q7a1" name="adobe_q7" />
+              <label for="q7a1">A tool for drawing shapes</label><br />
+              <input type="radio" id="q7a2" name="adobe_q7" />
+              <label for="q7a2"
+                >A set of formatting rules for text or objects</label
+              ><br />
+              <input type="radio" id="q7a3" name="adobe_q7" />
+              <label for="q7a3">A color adjustment tool</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is the file extension for an InDesign project?</p>
+            <form>
+              <input type="radio" id="q8a1" name="adobe_q8" />
+              <label for="q8a1">.psd</label><br />
+              <input type="radio" id="q8a2" name="adobe_q8" />
+              <label for="q8a2">.indd</label><br />
+              <input type="radio" id="q8a3" name="adobe_q8" />
+              <label for="q8a3">.ai</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>What does the Swatches panel do in InDesign?</p>
+            <form>
+              <input type="radio" id="q9a1" name="adobe_q9" />
+              <label for="q9a1">Manages text alignment</label><br />
+              <input type="radio" id="q9a2" name="adobe_q9" />
+              <label for="q9a2">Stores and applies colors</label><br />
+              <input type="radio" id="q9a3" name="adobe_q9" />
+              <label for="q9a3">Creates text frames</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is the purpose of the Bleed in InDesign?</p>
+            <form>
+              <input type="radio" id="q10a1" name="adobe_q10" />
+              <label for="q10a1">To adjust text size</label><br />
+              <input type="radio" id="q10a2" name="adobe_q10" />
+              <label for="q10a2"
+                >To extend content beyond page edges for printing</label
+              ><br />
+              <input type="radio" id="q10a3" name="adobe_q10" />
+              <label for="q10a3">To crop images</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="integrating-tools" />
+          <label for="integrating-tools" class="toggle">
+            Integrating Adobe Tools <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>How can Photoshop and Illustrator be used together?</p>
+            <form>
+              <input type="radio" id="q1a1" name="adobe_q1" />
+              <label for="q1a1">To edit videos</label><br />
+              <input type="radio" id="q1a2" name="adobe_q1" />
+              <label for="q1a2">To combine raster and vector graphics</label
+              ><br />
+              <input type="radio" id="q1a3" name="adobe_q1" />
+              <label for="q1a3">To create text layouts</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a benefit of using InDesign with Photoshop?</p>
+            <form>
+              <input type="radio" id="q2a1" name="adobe_q2" />
+              <label for="q2a1">Creating vector shapes</label><br />
+              <input type="radio" id="q2a2" name="adobe_q2" />
+              <label for="q2a2">Placing edited images into layouts</label><br />
+              <input type="radio" id="q2a3" name="adobe_q2" />
+              <label for="q2a3">Editing video clips</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>How can Illustrator assets be used in InDesign?</p>
+            <form>
+              <input type="radio" id="q3a1" name="adobe_q3" />
+              <label for="q3a1">To edit photos</label><br />
+              <input type="radio" id="q3a2" name="adobe_q3" />
+              <label for="q3a2">To place scalable logos and graphics</label
+              ><br />
+              <input type="radio" id="q3a3" name="adobe_q3" />
+              <label for="q3a3">To adjust text colors</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>
+              What is a common workflow between Photoshop and After Effects?
+            </p>
+            <form>
+              <input type="radio" id="q4a1" name="adobe_q4" />
+              <label for="q4a1">Creating page layouts</label><br />
+              <input type="radio" id="q4a2" name="adobe_q4" />
+              <label for="q4a2">Using edited images in motion graphics</label
+              ><br />
+              <input type="radio" id="q4a3" name="adobe_q4" />
+              <label for="q4a3">Adjusting font styles</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>How does Adobe Bridge aid Creative Suite integration?</p>
+            <form>
+              <input type="radio" id="q5a1" name="adobe_q5" />
+              <label for="q5a1">By editing images</label><br />
+              <input type="radio" id="q5a2" name="adobe_q5" />
+              <label for="q5a2">By organizing and managing assets</label><br />
+              <input type="radio" id="q5a3" name="adobe_q5" />
+              <label for="q5a3">By creating vector shapes</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is the benefit of using Creative Cloud Libraries?</p>
+            <form>
+              <input type="radio" id="q6a1" name="adobe_q6" />
+              <label for="q6a1">Editing videos</label><br />
+              <input type="radio" id="q6a2" name="adobe_q6" />
+              <label for="q6a2">Sharing assets across Adobe tools</label><br />
+              <input type="radio" id="q6a3" name="adobe_q6" />
+              <label for="q6a3">Adjusting text alignment</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>How can Photoshop and InDesign work together for a magazine?</p>
+            <form>
+              <input type="radio" id="q7a1" name="adobe_q7" />
+              <label for="q7a1">To create vector logos</label><br />
+              <input type="radio" id="q7a2" name="adobe_q7" />
+              <label for="q7a2">To edit photos and layout pages</label><br />
+              <input type="radio" id="q7a3" name="adobe_q7" />
+              <label for="q7a3">To edit videos</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What format allows seamless transfer between Adobe tools?</p>
+            <form>
+              <input type="radio" id="q8a1" name="adobe_q8" />
+              <label for="q8a1">.jpg</label><br />
+              <input type="radio" id="q8a2" name="adobe_q8" />
+              <label for="q8a2">.psd or .ai</label><br />
+              <input type="radio" id="q8a3" name="adobe_q8" />
+              <label for="q8a3">.txt</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>Why is file linking useful in InDesign?</p>
+            <form>
+              <input type="radio" id="q9a1" name="adobe_q9" />
+              <label for="q9a1">To edit text styles</label><br />
+              <input type="radio" id="q9a2" name="adobe_q9" />
+              <label for="q9a2"
+                >To update assets from Photoshop or Illustrator</label
+              ><br />
+              <input type="radio" id="q9a3" name="adobe_q9" />
+              <label for="q9a3">To create animations</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>How can Adobe XD integrate with Photoshop?</p>
+            <form>
+              <input type="radio" id="q10a1" name="adobe_q10" />
+              <label for="q10a1">To create page layouts</label><br />
+              <input type="radio" id="q10a2" name="adobe_q10" />
+              <label for="q10a2">To import edited images into prototypes</label
+              ><br />
+              <input type="radio" id="q10a3" name="adobe_q10" />
+              <label for="q10a3">To edit vector shapes</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <input type="checkbox" id="creative-suite-workflows" />
+          <label for="creative-suite-workflows" class="toggle">
+            Creative Suite Workflows <i class="fa-solid fa-plus icon"></i>
+          </label>
+
+          <!-- Question 1 -->
+          <div class="content">
+            <p>What is a common workflow for creating a brochure?</p>
+            <form>
+              <input type="radio" id="q1a1" name="adobe_q1" />
+              <label for="q1a1">Edit videos in Premiere Pro</label><br />
+              <input type="radio" id="q1a2" name="adobe_q1" />
+              <label for="q1a2"
+                >Edit images in Photoshop, create graphics in Illustrator,
+                layout in InDesign</label
+              ><br />
+              <input type="radio" id="q1a3" name="adobe_q1" />
+              <label for="q1a3">Create animations in After Effects</label>
+            </form>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="content">
+            <p>What is a typical workflow for designing a logo?</p>
+            <form>
+              <input type="radio" id="q2a1" name="adobe_q2" />
+              <label for="q2a1">Edit photos in Photoshop</label><br />
+              <input type="radio" id="q2a2" name="adobe_q2" />
+              <label for="q2a2">Create vector graphics in Illustrator</label
+              ><br />
+              <input type="radio" id="q2a3" name="adobe_q2" />
+              <label for="q2a3">Layout pages in InDesign</label>
+            </form>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="content">
+            <p>How can a designer prepare assets for a website?</p>
+            <form>
+              <input type="radio" id="q3a1" name="adobe_q3" />
+              <label for="q3a1">Create layouts in InDesign</label><br />
+              <input type="radio" id="q3a2" name="adobe_q3" />
+              <label for="q3a2"
+                >Design graphics in Illustrator, edit images in Photoshop,
+                prototype in XD</label
+              ><br />
+              <input type="radio" id="q3a3" name="adobe_q3" />
+              <label for="q3a3">Edit videos in Premiere Pro</label>
+            </form>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="content">
+            <p>What is a key step in a print design workflow?</p>
+            <form>
+              <input type="radio" id="q4a1" name="adobe_q4" />
+              <label for="q4a1">Creating animations</label><br />
+              <input type="radio" id="q4a2" name="adobe_q4" />
+              <label for="q4a2">Setting up bleeds and margins in InDesign</label
+              ><br />
+              <input type="radio" id="q4a3" name="adobe_q4" />
+              <label for="q4a3">Editing audio files</label>
+            </form>
+          </div>
+
+          <!-- Question 5 -->
+          <div class="content">
+            <p>How can Creative Suite streamline a branding project?</p>
+            <form>
+              <input type="radio" id="q5a1" name="adobe_q5" />
+              <label for="q5a1">By limiting tool usage</label><br />
+              <input type="radio" id="q5a2" name="adobe_q5" />
+              <label for="q5a2"
+                >By integrating tools for logos, images, and layouts</label
+              ><br />
+              <input type="radio" id="q5a3" name="adobe_q5" />
+              <label for="q5a3">By reducing file compatibility</label>
+            </form>
+          </div>
+
+          <!-- Question 6 -->
+          <div class="content">
+            <p>What is a common workflow for a social media campaign?</p>
+            <form>
+              <input type="radio" id="q6a1" name="adobe_q6" />
+              <label for="q6a1">Creating layouts in InDesign</label><br />
+              <input type="radio" id="q6a2" name="adobe_q6" />
+              <label for="q6a2"
+                >Editing images in Photoshop, creating graphics in
+                Illustrator</label
+              ><br />
+              <input type="radio" id="q6a3" name="adobe_q6" />
+              <label for="q6a3">Editing audio in Audition</label>
+            </form>
+          </div>
+
+          <!-- Question 7 -->
+          <div class="content">
+            <p>Why is exporting assets important in a workflow?</p>
+            <form>
+              <input type="radio" id="q7a1" name="adobe_q7" />
+              <label for="q7a1">To adjust text styles</label><br />
+              <input type="radio" id="q7a2" name="adobe_q7" />
+              <label for="q7a2">To prepare files for different platforms</label
+              ><br />
+              <input type="radio" id="q7a3" name="adobe_q7" />
+              <label for="q7a3">To create animations</label>
+            </form>
+          </div>
+
+          <!-- Question 8 -->
+          <div class="content">
+            <p>What is a benefit of using templates in Creative Suite?</p>
+            <form>
+              <input type="radio" id="q8a1" name="adobe_q8" />
+              <label for="q8a1">Increasing design time</label><br />
+              <input type="radio" id="q8a2" name="adobe_q8" />
+              <label for="q8a2">Streamlining repetitive tasks</label><br />
+              <input type="radio" id="q8a3" name="adobe_q8" />
+              <label for="q8a3">Reducing file compatibility</label>
+            </form>
+          </div>
+
+          <!-- Question 9 -->
+          <div class="content">
+            <p>How can a designer ensure consistency in a project?</p>
+            <form>
+              <input type="radio" id="q9a1" name="adobe_q9" />
+              <label for="q9a1">Using different tools for each task</label
+              ><br />
+              <input type="radio" id="q9a2" name="adobe_q9" />
+              <label for="q9a2"
+                >Using Creative Cloud Libraries for shared assets</label
+              ><br />
+              <input type="radio" id="q9a3" name="adobe_q9" />
+              <label for="q9a3">Creating new fonts for each project</label>
+            </form>
+          </div>
+
+          <!-- Question 10 -->
+          <div class="content">
+            <p>What is a common final step in a Creative Suite workflow?</p>
+            <form>
+              <input type="radio" id="q10a1" name="adobe_q10" />
+              <label for="q10a1">Creating new layers</label><br />
+              <input type="radio" id="q10a2" name="adobe_q10" />
+              <label for="q10a2">Exporting files for print or digital use</label
+              ><br />
+              <input type="radio" id="q10a3" name="adobe_q10" />
+              <label for="q10a3">Adjusting text alignment</label>
+            </form>
+          </div>
+
+          <div class="content" style="text-align: center">
+            <button type="submit" class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+  </body>
+</html>

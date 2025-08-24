@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../Style/Responsive.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f9fafb;
+        color: #1e293b;
+        line-height: 1.8;
+        overflow-x: hidden;
+        font-size: clamp(16px, 2.5vw, 18px);
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateX(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes imageScale {
+        from {
+          transform: scale(1);
+        }
+        to {
+          transform: scale(1.05);
+        }
+      }
+
+      /* Navbar */
+      .navbar {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        padding: clamp(1rem, 2vw, 1.2rem) 3rem !important;
+        background: #ffffff !important;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      }
+
+      .container-fluid {
+        padding: 0 !important;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .navbar-brand {
+        font-size: clamp(1.5rem, 3vw, 1.7rem) !important;
+        font-weight: 700 !important;
+        color: #10b981 !important;
+        animation: fadeIn 1s ease-out;
+      }
+
+      .navbar-toggler {
+        border: none !important;
+        padding: 0.5rem !important;
+        margin-left: 0.5rem;
+      }
+
+      .navbar-collapse {
+        flex-grow: 0 !important;
+      }
+
+      .navbar-nav {
+        display: flex !important;
+        gap: clamp(1rem, 2vw, 1.5rem) !important;
+        align-items: center;
+      }
+
+      .navbar-nav .nav-link {
+        text-decoration: none !important;
+        color: #1e293b !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+        transition: color 0.3s ease;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #10b981 !important;
+      }
+
+      .navbar-nav .login-btn {
+        background: #10b981 !important;
+        color: #ffffff !important;
+        padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+        border-radius: 0.4rem !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+        text-decoration: none !important;
+        transition: background 0.3s ease;
+      }
+
+      .navbar-nav .login-btn:hover {
+        background: #059669 !important;
+      }
+
+      /* Hero Section and other styles remain unchanged */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: clamp(2rem, 5vw, 4rem) 3rem;
+        background: linear-gradient(135deg, #ecfdf5 0%, #e0e7ff 100%);
+      }
+
+      /* [Rest of your existing styles for hero, features, popular-courses, about, contact, footer remain unchanged] */
+
+      /* Responsive Design */
+      @media (min-width: 1200px) {
+        .hero-content {
+          max-width: 40%;
+        }
+        .hero-image img {
+          max-width: 600px;
+        }
+        .course-grid {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 24px;
+        }
+
+        .features {
+          gap: 2rem;
+        }
+        .feature {
+          max-width: 350px;
+        }
+      }
+
+      @media (max-width: 991px) {
+        .navbar {
+          padding: clamp(0.8rem, 2vw, 1rem) 2rem !important;
+        }
+
+        .container-fluid {
+          flex-wrap: nowrap !important;
+          align-items: center;
+        }
+
+        .navbar-brand {
+          flex-grow: 0;
+        }
+
+        .navbar-toggler {
+          margin-left: 0.5rem;
+        }
+
+        .navbar-collapse {
+          background: #ffffff;
+          padding: 0.5rem 1rem;
+          border-radius: 0.5rem;
+          position: absolute;
+          top: 100%;
+          right: 2rem;
+          left: auto;
+          width: auto;
+          max-width: 200px;
+          z-index: 1000;
+        }
+
+        .navbar-nav {
+          flex-direction: column !important;
+          gap: 0.6rem !important;
+          align-items: flex-start !important;
+          padding: 0.5rem 0;
+        }
+
+        .navbar-nav .nav-link {
+          font-size: clamp(0.95rem, 1.8vw, 1rem) !important;
+          padding: 0.4rem 0 !important;
+        }
+
+        .navbar-nav .login-btn {
+          width: fit-content;
+          padding: clamp(0.2rem, 0.5vw, 0.3rem) clamp(0.5rem, 1vw, 0.7rem) !important;
+          font-size: clamp(0.75rem, 1.1vw, 0.8rem) !important;
+        }
+
+        .hero {
+          flex-direction: column;
+          text-align: center;
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .navbar-brand {
+          font-size: clamp(1.3rem, 3vw, 1.5rem) !important;
+        }
+
+        .navbar-toggler {
+          padding: 0.4rem !important;
+        }
+
+        .navbar-collapse {
+          right: 1rem; /* Adjust for smaller screens */
+          max-width: 160px; /* Smaller menu width */
+        }
+
+        .navbar-nav .nav-link {
+          font-size: clamp(0.85rem, 1.6vw, 0.9rem) !important;
+        }
+
+        .navbar-nav .login-btn {
+          padding: clamp(0.15rem, 0.4vw, 0.25rem) clamp(0.4rem, 0.8vw, 0.6rem) !important;
+          font-size: clamp(0.7rem, 1vw, 0.75rem) !important;
+        }
+
+        /* [Rest of your existing media query styles remain unchanged] */
+      }
+
+      .navbar-nav .nav-link {
+        text-decoration: none !important;
+        color: #1e293b !important;
+        font-weight: 500 !important;
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem) !important;
+        transition: color 0.3s ease, transform 0.3s ease;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #10b981 !important;
+        transform: scale(1.1);
+      }
+
+      .navbar-nav .signup-btn {
+        background: #10b981 !important;
+        text-decoration: none !important;
+        color: #ffffff !important;
+        padding: clamp(0.1rem, 1vw, 0.2rem) clamp(1rem, 2vw, 1.3rem) !important;
+        border-radius: 0.5rem !important;
+        font-weight: 600 !important;
+        transition: background 0.3s ease, transform 0.3s ease;
+        animation: pulse 2s infinite ease-in-out;
+      }
+
+      .navbar-nav .signup-btn:hover {
+        background: #059669 !important;
+        transform: scale(1.05);
+        animation: none;
+      }
+
+      /* Hero Section */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: clamp(2rem, 5vw, 4rem) 3rem;
+        background: linear-gradient(135deg, #ecfdf5 0%, #e0e7ff 100%);
+      }
+
+      .hero-content {
+        max-width: 50%;
+        animation: fadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s both;
+      }
+
+      .hero-content h1 {
+        font-size: clamp(2rem, 4vw, 2.8rem);
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 1.2rem;
+      }
+
+      .hero-content p {
+        font-size: clamp(1rem, 2vw, 1.1rem);
+        color: #475569;
+        margin-bottom: 1.8rem;
+      }
+
+      .browse-btn {
+        background: #1e3a8a;
+        color: #ffffff;
+        padding: clamp(0.6rem, 1.5vw, 0.7rem) clamp(1.5rem, 2vw, 1.8rem);
+        text-decoration: none;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        transition: background 0.3s ease, transform 0.3s ease;
+        animation: pulse 2s infinite ease-in-out;
+      }
+
+      .browse-btn:hover {
+        background: #1e40af;
+        transform: scale(1.05);
+        animation: none;
+      }
+
+      .hero-image img {
+        max-width: 100%;
+        width: clamp(300px, 50vw, 500px);
+        height: auto;
+        border-radius: 1rem;
+        animation: fadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+      }
+
+      /* Features Section */
+      .features {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: clamp(2rem, 5vw, 4rem) 1rem;
+        gap: 1.5rem;
+        background: #ffffff;
+        text-align: center;
+      }
+
+      /* Features Section */
+      .features {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: clamp(2rem, 5vw, 4rem) 1rem;
+        gap: 1.5rem;
+        background: #ffffff;
+        text-align: center;
+      }
+
+      /* Individual Feature Card */
+      .feature {
+        flex: 1 1 260px;
+        max-width: 300px;
+        padding: 1.5rem;
+        background: #f9fafb;
+        border-radius: 0.75rem;
+        border: 1px solid #e5e7eb;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        animation: slideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+        opacity: 0;
+      }
+
+      /* Animation delays */
+      .feature:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+      .feature:nth-child(2) {
+        animation-delay: 0.3s;
+      }
+      .feature:nth-child(3) {
+        animation-delay: 0.5s;
+      }
+
+      @keyframes slideIn {
+        0% {
+          transform: translateY(40px);
+          opacity: 0;
+        }
+        100% {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      .feature:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+      }
+
+      .feature img {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 1rem;
+      }
+
+      .feature h3 {
+        font-size: clamp(1.2rem, 2vw, 1.4rem);
+        font-weight: 600;
+        color: #1e293b;
+        margin-bottom: 0.7rem;
+      }
+
+      .feature p {
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem);
+        color: #475569;
+      }
+
+      @media (max-width: 600px) {
+        .features {
+          flex-direction: column;
+          align-items: center;
+          padding: 2rem 1rem;
+        }
+
+        .feature {
+          max-width: 100%;
+          width: 100%;
+        }
+
+        .feature img {
+          width: 50px;
+          height: 50px;
+        }
+
+        .feature h3 {
+          font-size: 1.2rem;
+        }
+
+        .feature p {
+          font-size: 0.95rem;
+        }
+      }
+
+      /* Popular Courses */
+      .popular-courses {
+        padding: clamp(2rem, 5vw, 4rem) 3rem;
+        background: #f9fafb;
+      }
+
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .section-header h2 {
+        font-size: clamp(1.6rem, 3vw, 1.8rem);
+        font-weight: 700;
+        color: #1e293b;
+      }
+
+      .section-header a {
+        color: #10b981;
+        font-weight: 600;
+        font-size: clamp(0.9rem, 1.5vw, 0.95rem);
+        text-decoration: none;
+        transition: color 0.3s ease, transform 0.3s ease;
+      }
+
+      .section-header a:hover {
+        color: #059669;
+        transform: scale(1.1);
+      }
+
+      .course-grid {
+        display: grid;
+        grid-template-columns: repeat(
+          auto-fit,
+          minmax(4, 1fr)
+        ); /* Responsive columns */
+        gap: 20px;
+        padding: 20px;
+      }
+
+      .course-grid a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .course-card {
+        background-color: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden; /* Ensure content stays inside */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        height: 100%;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .course-card:nth-child(2) {
+        animation-delay: 0.1s;
+      }
+      .course-card:nth-child(3) {
+        animation-delay: 0.2s;
+      }
+      .course-card:nth-child(4) {
+        animation-delay: 0.3s;
+      }
+      .course-card:nth-child(5) {
+        animation-delay: 0.4s;
+      }
+      .course-card:nth-child(6) {
+        animation-delay: 0.5s;
+      }
+      .course-card:nth-child(7) {
+        animation-delay: 0.6s;
+      }
+      .course-card:nth-child(8) {
+        animation-delay: 0.7s;
+      }
+      .course-card:nth-child(9) {
+        animation-delay: 0.8s;
+      }
+      .course-card:nth-child(10) {
+        animation-delay: 0.9s;
+      }
+
+      .course-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+      }
+
+      .course-card img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        max-height: 200px;
+        transition: transform 0.3s ease;
+      }
+
+      .course-card:hover img {
+        animation: imageScale 0.3s ease forwards;
+        transform: scale(1.05);
+      }
+
+      .course-card h4 {
+        font-size: clamp(1.1rem, 2vw, 1.2rem);
+        font-weight: 600;
+        color: #1e293b;
+        margin-bottom: 0.5rem;
+      }
+
+      .course-card p {
+        color: #475569;
+        font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+      }
+      .course-card .coming-soon {
+        background: #10b981;
+        color: #ffffff;
+        font-size: clamp(0.6rem, 0.8vw, 0.65rem);
+        font-weight: 500;
+        padding: 0.15rem 0.3rem;
+        border-radius: 0.3rem;
+        position: absolute;
+        top: 0; /* Sticks to the top edge of the course card */
+        right: 0; /* Sticks to the right edge of the course card */
+        display: inline-block;
+        transition: background 0.3s ease, transform 0.3s ease;
+      }
+
+      .course-card .coming-soon:hover {
+        background: #059669;
+        transform: scale(1.05);
+      }
+      .course-card {
+        position: relative; /* Needed for absolutely positioned child */
+      }
+
+      .course-card h4 {
+        font-size: clamp(1.1rem, 2vw, 1.2rem);
+        font-weight: 600;
+        color: #1e293b;
+        margin-bottom: 0.5rem;
+      }
+
+      .course-card p {
+        color: #475569;
+        font-size: clamp(0.85rem, 1.5vw, 0.9rem);
+      }
+
+      /* About Section */
+      .about {
+        padding: clamp(2rem, 5vw, 4rem) 3rem;
+        background: #ffffff;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .about h2 {
+        font-size: clamp(1.6rem, 3vw, 1.8rem);
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 1rem;
+      }
+
+      .about p {
+        color: #475569;
+        font-size: clamp(0.9rem, 1.5vw, 1rem);
+        max-width: 650px;
+      }
+
+      /* Contact Section */
+      .contact {
+        padding: clamp(2rem, 5vw, 3rem) 3rem;
+        text-align: left;
+        background: #f9fafb;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .contact h2 {
+        font-size: clamp(1.4rem, 2.5vw, 1.6rem);
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 1rem;
+      }
+
+      .contact-btn {
+        background: #1e3a8a;
+        color: #ffffff;
+        padding: clamp(0.6rem, 1.5vw, 0.7rem) clamp(1.5rem, 2vw, 1.8rem);
+        text-decoration: none;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        transition: background 0.3s ease, transform 0.3s ease;
+        animation: pulse 2s infinite ease-in-out;
+      }
+
+      .contact-btn:hover {
+        background: #1e40af;
+        transform: scale(1.05);
+        animation: none;
+      }
+
+      /* Footer */
+      .footer {
+        padding: clamp(1.5rem, 3vw, 2rem) 3rem;
+        background: #1e3a8a;
+        color: #ffffff;
+        animation: fadeIn 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: clamp(0.8rem, 1.5vw, 0.85rem);
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .footer-links a {
+        margin-left: 1.2rem;
+        color: #dbeafe;
+        text-decoration: none;
+        transition: color 0.3s ease, transform 0.3s ease;
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+        transform: scale(1.1);
+      }
+
+      /* Responsive Design */
+      /* Large screens */
+      @media (min-width: 1200px) {
+        .hero-content {
+          max-width: 40%;
+        }
+
+        .hero-image img {
+          max-width: 600px;
+        }
+
+        .course-grid {
+          grid-template-columns: repeat(auto-fit, minmax(3, 1fr));
+        }
+
+        .features {
+          gap: 2rem;
+        }
+
+        .feature {
+          max-width: 350px;
+        }
+      }
+
+      /* Medium screens (tablets) */
+      @media (max-width: 991px) {
+        .navbar {
+          padding: clamp(0.8rem, 2vw, 1rem) 2rem !important;
+        }
+
+        .navbar-collapse {
+          background: #ffffff;
+          padding: 1rem;
+          border-radius: 0.5rem;
+          margin-top: 0.5rem;
+        }
+
+        .navbar-nav {
+          flex-direction: column !important;
+          gap: 1rem !important;
+          align-items: flex-start !important;
+        }
+
+        .navbar-nav .nav-link {
+          font-size: clamp(1rem, 2vw, 1.1rem) !important;
+          padding: 0.5rem 0 !important;
+        }
+
+        .navbar-nav .nav-link.disabled {
+          width: 100%;
+          text-align: center;
+          padding: clamp(0.4rem, 1vw, 0.5rem) !important;
+        }
+
+        .hero {
+          flex-direction: column;
+          text-align: center;
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+
+        .hero-content {
+          max-width: 100%;
+          margin-bottom: 2rem;
+        }
+
+        .hero-content h1 {
+          font-size: clamp(1.8rem, 4vw, 2.2rem);
+        }
+
+        .hero-image img {
+          width: 100%;
+          max-width: 400px;
+        }
+
+        .features {
+          flex-direction: column;
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+
+        .feature {
+          max-width: 100%;
+        }
+
+        .popular-courses {
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+
+        .course-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .about,
+        .contact {
+          padding: clamp(2rem, 4vw, 3rem) 2rem;
+        }
+
+        .footer {
+          padding: 2rem;
+        }
+      }
+
+      /* Small screens (mobile) */
+      @media (max-width: 600px) {
+        .features {
+          flex-direction: column;
+          align-items: center;
+          padding: 2rem 1rem;
+        }
+
+        .feature {
+          max-width: 100%;
+          width: 100%;
+        }
+
+        .feature img {
+          width: 50px;
+          height: 50px;
+        }
+
+        .feature h3 {
+          font-size: 1.2rem;
+        }
+
+        .feature p {
+          font-size: 0.95rem;
+        }
+      }
+    </style>
+    <!-- Responsive -->
+    <link rel="stylesheet" href="../Style/Responsive.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Home</a>
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+            <a class="signup-btn" href="../View/login.html">Log in</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Learn Anything, Anytime, Anywhere</h1>
+        <p>
+          Unlock your potential with our diverse range of courses, designed for
+          flexible learning from the comfort of your home.
+        </p>
+        <a href="../View/view_all.html" class="browse-btn">Browse Courses</a>
+      </div>
+      <div class="hero-image">
+        <img src="../../image/image_one.jpg" alt="Learning Illustration" />
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <img src="../../image/person.png" alt="Person" />
+        <h3>Expert Instructors</h3>
+        <p>Learn from industry professionals with real-world IT experience.</p>
+      </div>
+      <div class="feature">
+        <img src="../../image/Flexible_Learning.png" alt="Flexible Learning" />
+        <h3>Flexible Learning</h3>
+        <p>Access content anytime, anywhere — learn at your own pace.</p>
+      </div>
+      <div class="feature">
+        <img src="../../image/certification.png" alt="Certification" />
+        <h3>Certification</h3>
+        <p>Earn recognized IT certifications to boost your career profile.</p>
+      </div>
+    </section>
+
+    <section class="popular-courses">
+      <div class="section-header">
+        <h2>Popular Courses</h2>
+        <a href="../View/view_all.html">View All</a>
+      </div>
+      <div class="course-grid">
+        <a href="../View/introductor_web.html">
+          <div class="course-card">
+            <img src="../../image/web_imag.png" alt="Web Development" />
+            <h4>Web Development</h4>
+            <p>8,750 enrolled - 12 hr</p>
+          </div>
+        </a>
+        <a href="../View/introductor_Data_Science.html">
+          <div class="course-card">
+            <img src="../../image/data-science.png" alt="Data Science" />
+            <h4>Data Science</h4>
+            <p>6,300 enrolled - 10 hr</p>
+          </div>
+        </a>
+        <a href="../View/Introduction_Graphic_Design.html">
+          <div class="course-card">
+            <img src="../../image/Graphic_Design.webp" alt="Graphic Design" />
+            <h4>Graphic Design</h4>
+            <p>4,100 enrolled - 8 hr</p>
+          </div>
+        </a>
+        <a href="../View/Introduction_cybersecurity.html">
+          <div class="course-card">
+            <img src="../../image/Cybersecurity.jpg" alt="Cybersecurity" />
+            <h4>Cybersecurity</h4>
+            <p>7,800 enrolled - 11 hr</p>
+          </div>
+        </a>
+        <a href="../View/Introduction_Cloud_Computing.html">
+          <div class="course-card">
+            <img src="../../image/Cloud_Computing.webp" alt="Cloud Computing" />
+            <h4>Cloud Computing</h4>
+            <p>6,500 enrolled - 10 hr</p>
+          </div>
+        </a>
+        <a href="../View/Introduction_Computer_Network.html">
+          <div class="course-card">
+            <img
+              src="../../image/Computer_Networking.jpg"
+              alt="Computer Networking"
+            />
+            <h4>Computer Network</h4>
+            <p>7,200 enrolled - 12 hr</p>
+          </div>
+        </a>
+        <a href="../View/introduction_Mobile_Development.html">
+          <div class="course-card">
+            <img
+              src="../../image/Mobile_App.png"
+              alt="Mobile App Development"
+            />
+            <h4>Mobile Development</h4>
+            <p>5,200 enrolled - 9 hr</p>
+          </div>
+        </a>
+        <a href="../View/Introduction_Artificial_Intelligence.html">
+          <div class="course-card">
+            <img
+              src="../../image/Artificial_Intelligence.png"
+              alt="Artificial Intelligence"
+            />
+            <h4>Artificial Intelligence</h4>
+            <p>9,100 enrolled - 14 hr</p>
+          </div>
+        </a>
+        <a href="../View/Introduction_UI_UX_Design.html">
+          <div class="course-card">
+            <img src="../../image/ui-ux-design.png" alt="UI/UX Design" />
+            <h4>UI/UX Design</h4>
+            <p>5,800 enrolled - 9 hr</p>
+          </div>
+        </a>
+        <a href="../View/Introduction_DevOps.html">
+          <div class="course-card">
+            <img
+              src="../../image/DevOps_Fundamentals-removebg-preview.png"
+              alt="DevOps Fundamentals"
+            />
+            <h4>DevOps Fundamentals</h4>
+            <p>6,700 enrolled - 11 hr</p>
+          </div>
+        </a>
+        <a href="Machine_Learning.html">
+          <div class="course-card">
+            <img
+              src="../../image/Machine_Learning.png"
+              alt="Game Development"
+            />
+            <h4>Machine Learning</h4>
+            <p>7,500 enrolled - 12 hr</p>
+          </div>
+        </a>
+        <a href="Introduction_Data_Analysis.html" style="--n: 15">
+          <div class="course-card">
+            <img src="../../image/data-analysis.png" alt="Data Analysis" />
+            <h4>Data Analysis</h4>
+            <p>1,200 enrolled - 10 hr</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>About Us</h2>
+      <p>
+        We provide a platform for online learning that helps you achieve your
+        goals with expert-led courses and flexible learning options.
+      </p>
+    </section>
+
+    <section class="contact">
+      <h2>Get in Touch</h2>
+      <a href="../View/Contact.html" class="contact-btn">Contact Us</a>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-bottom">
+        <p>© 2025 Online Education, All rights reserved.</p>
+        <nav class="footer-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="../View/Contact.html">Contact Us</a>
+          <a href="#">FAQ</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN (required for navbar toggle functionality) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

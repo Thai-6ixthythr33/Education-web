@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Education</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <link href="../Style/start_learning_style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../View/index.html">Online Education</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active"
+              aria-current="page"
+              href="../View/view_all.html"
+              >Courses</a
+            >
+            <a class="nav-link" href="../View/About.html">About</a>
+            <a class="nav-link" href="../View/Contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="left-panel">
+        <h2 id="lesson-title">Introduction to Docker and Containerization</h2>
+        <video id="lesson-video" controls playsinline poster="placeholder.jpg">
+          <source src="../../image/Docker_Intro.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="right-panel">
+        <div class="lessons">
+          <h3>Video Lessons</h3>
+          <ul id="lesson-list">
+            <li class="active" onclick="changeLesson(0)">
+              Lesson 1: Introduction to Docker and Containerization
+            </li>
+            <li onclick="changeLesson(1)">
+              Lesson 2: Installing and Setting Up Docker
+            </li>
+            <li onclick="changeLesson(2)">Lesson 3: Building Docker Images</li>
+            <li onclick="changeLesson(3)">
+              Lesson 4: Managing Docker Containers
+            </li>
+            <li onclick="changeLesson(4)">
+              Lesson 5: Multi-Container Apps with Docker Compose
+            </li>
+            <li onclick="changeLesson(5)">
+              Lesson 6: Orchestration with Docker Swarm
+            </li>
+          </ul>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress" id="progress-bar" style="width: 16.67%"></div>
+          </div>
+          <span id="progress-text">Lesson 1 of 6</span>
+          <button class="next-button" onclick="nextLesson()">Next</button>
+        </div>
+      </div>
+    </main>
+
+    <section class="faq-section">
+      <h2>Exercise</h2>
+
+      <div class="wrapper">
+        <input type="checkbox" id="intro-docker" />
+        <label for="intro-docker" class="toggle">
+          Introduction to Docker and Containerization
+          <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is Docker?</p>
+          <form>
+            <input type="radio" id="q1a1" name="dc_q1" />
+            <label for="q1a1">A platform for containerization</label><br />
+            <input type="radio" id="q1a2" name="dc_q1" />
+            <label for="q1a2">A programming language</label><br />
+            <input type="radio" id="q1a3" name="dc_q1" />
+            <label for="q1a3">A database management tool</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a container?</p>
+          <form>
+            <input type="radio" id="q2a1" name="dc_q2" />
+            <label for="q2a1"
+              >A lightweight, isolated environment for apps</label
+            ><br />
+            <input type="radio" id="q2a2" name="dc_q2" />
+            <label for="q2a2">A full virtual machine</label><br />
+            <input type="radio" id="q2a3" name="dc_q2" />
+            <label for="q2a3">A UI design tool</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a key benefit of containerization?</p>
+          <form>
+            <input type="radio" id="q3a1" name="dc_q3" />
+            <label for="q3a1">Consistency across environments</label><br />
+            <input type="radio" id="q3a2" name="dc_q3" />
+            <label for="q3a2">Increased hardware usage</label><br />
+            <input type="radio" id="q3a3" name="dc_q3" />
+            <label for="q3a3">Slower deployment times</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>How does Docker differ from virtual machines?</p>
+          <form>
+            <input type="radio" id="q4a1" name="dc_q4" />
+            <label for="q4a1">Containers share the host OS</label><br />
+            <input type="radio" id="q4a2" name="dc_q4" />
+            <label for="q4a2">Containers require a full OS</label><br />
+            <input type="radio" id="q4a3" name="dc_q4" />
+            <label for="q4a3">Containers are hardware-based</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does Docker use to package applications?</p>
+          <form>
+            <input type="radio" id="q5a1" name="dc_q5" />
+            <label for="q5a1">Images</label><br />
+            <input type="radio" id="q5a2" name="dc_q5" />
+            <label for="q5a2">Virtual disks</label><br />
+            <input type="radio" id="q5a3" name="dc_q5" />
+            <label for="q5a3">Code compilers</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="docker-installation" />
+        <label for="docker-installation" class="toggle">
+          Installing and Setting Up Docker <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is required to install Docker on a system?</p>
+          <form>
+            <input type="radio" id="q1a1" name="di_q1" />
+            <label for="q1a1">Docker Desktop or Docker Engine</label><br />
+            <input type="radio" id="q1a2" name="di_q1" />
+            <label for="q1a2">A graphic design tool</label><br />
+            <input type="radio" id="q1a3" name="di_q1" />
+            <label for="q1a3">A code editor</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>Which command verifies Docker installation?</p>
+          <form>
+            <input type="radio" id="q2a1" name="di_q2" />
+            <label for="q2a1">docker --version</label><br />
+            <input type="radio" id="q2a2" name="di_q2" />
+            <label for="q2a2">docker install</label><br />
+            <input type="radio" id="q2a3" name="di_q2" />
+            <label for="q2a3">docker setup</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is Docker Desktop used for?</p>
+          <form>
+            <input type="radio" id="q3a1" name="di_q3" />
+            <label for="q3a1">Managing Docker on GUI-based systems</label><br />
+            <input type="radio" id="q3a2" name="di_q3" />
+            <label for="q3a2">Editing source code</label><br />
+            <input type="radio" id="q3a3" name="di_q3" />
+            <label for="q3a3">Designing UI layouts</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What OS supports Docker Desktop?</p>
+          <form>
+            <input type="radio" id="q4a1" name="di_q4" />
+            <label for="q4a1">Windows, macOS, and Linux</label><br />
+            <input type="radio" id="q4a2" name="di_q4" />
+            <label for="q4a2">Windows only</label><br />
+            <input type="radio" id="q4a3" name="di_q4" />
+            <label for="q4a3">macOS only</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What command tests Docker functionality?</p>
+          <form>
+            <input type="radio" id="q5a1" name="di_q5" />
+            <label for="q5a1">docker run hello-world</label><br />
+            <input type="radio" id="q5a2" name="di_q5" />
+            <label for="q5a2">docker start test</label><br />
+            <input type="radio" id="q5a3" name="di_q5" />
+            <label for="q5a3">docker create app</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="docker-images" />
+        <label for="docker-images" class="toggle">
+          Building Docker Images <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is a Docker image?</p>
+          <form>
+            <input type="radio" id="q1a1" name="di_q1" />
+            <label for="q1a1">A blueprint for containers</label><br />
+            <input type="radio" id="q1a2" name="di_q1" />
+            <label for="q1a2">A running application</label><br />
+            <input type="radio" id="q1a3" name="di_q1" />
+            <label for="q1a3">A database schema</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What file defines a Docker image?</p>
+          <form>
+            <input type="radio" id="q2a1" name="di_q2" />
+            <label for="q2a1">Dockerfile</label><br />
+            <input type="radio" id="q2a2" name="di_q2" />
+            <label for="q2a2">Jenkinsfile</label><br />
+            <input type="radio" id="q2a3" name="di_q2" />
+            <label for="q2a3">Makefile</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What command builds a Docker image?</p>
+          <form>
+            <input type="radio" id="q3a1" name="di_q3" />
+            <label for="q3a1">docker build</label><br />
+            <input type="radio" id="q3a2" name="di_q3" />
+            <label for="q3a2">docker run</label><br />
+            <input type="radio" id="q3a3" name="di_q3" />
+            <label for="q3a3">docker push</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does a Dockerfile instruction like FROM do?</p>
+          <form>
+            <input type="radio" id="q4a1" name="di_q4" />
+            <label for="q4a1">Specifies the base image</label><br />
+            <input type="radio" id="q4a2" name="di_q4" />
+            <label for="q4a2">Runs the container</label><br />
+            <input type="radio" id="q4a3" name="di_q4" />
+            <label for="q4a3">Deletes the image</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>Where are Docker images stored?</p>
+          <form>
+            <input type="radio" id="q5a1" name="di_q5" />
+            <label for="q5a1">Docker Hub or local registry</label><br />
+            <input type="radio" id="q5a2" name="di_q5" />
+            <label for="q5a2">Local filesystem only</label><br />
+            <input type="radio" id="q5a3" name="di_q5" />
+            <label for="q5a3">Code editor</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="docker-containers" />
+        <label for="docker-containers" class="toggle">
+          Managing Docker Containers <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What command starts a Docker container?</p>
+          <form>
+            <input type="radio" id="q1a1" name="dc_q1" />
+            <label for="q1a1">docker run</label><br />
+            <input type="radio" id="q1a2" name="dc_q1" />
+            <label for="q1a2">docker build</label><br />
+            <input type="radio" id="q1a3" name="dc_q1" />
+            <label for="q1a3">docker push</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What command lists running containers?</p>
+          <form>
+            <input type="radio" id="q2a1" name="dc_q2" />
+            <label for="q2a1">docker ps</label><br />
+            <input type="radio" id="q2a2" name="dc_q2" />
+            <label for="q2a2">docker ls</label><br />
+            <input type="radio" id="q2a3" name="dc_q2" />
+            <label for="q2a3">docker list</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>How do you stop a running container?</p>
+          <form>
+            <input type="radio" id="q3a1" name="dc_q3" />
+            <label for="q3a1">docker stop</label><br />
+            <input type="radio" id="q3a2" name="dc_q3" />
+            <label for="q3a2">docker kill</label><br />
+            <input type="radio" id="q3a3" name="dc_q3" />
+            <label for="q3a3">docker pause</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does docker rm do?</p>
+          <form>
+            <input type="radio" id="q4a1" name="dc_q4" />
+            <label for="q4a1">Removes a container</label><br />
+            <input type="radio" id="q4a2" name="dc_q4" />
+            <label for="q4a2">Restarts a container</label><br />
+            <input type="radio" id="q4a3" name="dc_q4" />
+            <label for="q4a3">Renames a container</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What flag runs a container in the background?</p>
+          <form>
+            <input type="radio" id="q5a1" name="dc_q5" />
+            <label for="q5a1">-d</label><br />
+            <input type="radio" id="q5a2" name="dc_q5" />
+            <label for="q5a2">-i</label><br />
+            <input type="radio" id="q5a3" name="dc_q5" />
+            <label for="q5a3">-t</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="docker-compose" />
+        <label for="docker-compose" class="toggle">
+          Multi-Container Apps with Docker Compose
+          <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is Docker Compose used for?</p>
+          <form>
+            <input type="radio" id="q1a1" name="dco_q1" />
+            <label for="q1a1">Managing multiple containers</label><br />
+            <input type="radio" id="q1a2" name="dco_q1" />
+            <label for="q1a2">Building single images</label><br />
+            <input type="radio" id="q1a3" name="dco_q1" />
+            <label for="q1a3">Designing UI layouts</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What file defines a Docker Compose setup?</p>
+          <form>
+            <input type="radio" id="q2a1" name="dco_q2" />
+            <label for="q2a1">docker-compose.yml</label><br />
+            <input type="radio" id="q2a2" name="dco_q2" />
+            <label for="q2a2">Dockerfile</label><br />
+            <input type="radio" id="q2a3" name="dco_q2" />
+            <label for="q2a3">Jenkinsfile</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What command starts Docker Compose services?</p>
+          <form>
+            <input type="radio" id="q3a1" name="dco_q3" />
+            <label for="q3a1">docker-compose up</label><br />
+            <input type="radio" id="q3a2" name="dco_q3" />
+            <label for="q3a2">docker-compose run</label><br />
+            <input type="radio" id="q3a3" name="dco_q3" />
+            <label for="q3a3">docker-compose build</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What does Docker Compose manage?</p>
+          <form>
+            <input type="radio" id="q4a1" name="dco_q4" />
+            <label for="q4a1">Multiple containers as services</label><br />
+            <input type="radio" id="q4a2" name="dco_q4" />
+            <label for="q4a2">Single container instances</label><br />
+            <input type="radio" id="q4a3" name="dco_q4" />
+            <label for="q4a3">Database schemas</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What feature does Docker Compose enable for containers?</p>
+          <form>
+            <input type="radio" id="q5a1" name="dco_q5" />
+            <label for="q5a1">Networking between containers</label><br />
+            <input type="radio" id="q5a2" name="dco_q5" />
+            <label for="q5a2">Hardware acceleration</label><br />
+            <input type="radio" id="q5a3" name="dco_q5" />
+            <label for="q5a3">UI rendering</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+
+      <div class="wrapper">
+        <input type="checkbox" id="docker-swarm" />
+        <label for="docker-swarm" class="toggle">
+          Orchestration with Docker Swarm <i class="fa-solid fa-plus icon"></i>
+        </label>
+        <div class="content">
+          <p>What is Docker Swarm used for?</p>
+          <form>
+            <input type="radio" id="q1a1" name="ds_q1" />
+            <label for="q1a1">Orchestrating multiple containers</label><br />
+            <input type="radio" id="q1a2" name="ds_q1" />
+            <label for="q1a2">Building single images</label><br />
+            <input type="radio" id="q1a3" name="ds_q1" />
+            <label for="q1a3">Designing UI prototypes</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a Docker Swarm node?</p>
+          <form>
+            <input type="radio" id="q2a1" name="ds_q2" />
+            <label for="q2a1">A machine in the Swarm cluster</label><br />
+            <input type="radio" id="q2a2" name="ds_q2" />
+            <label for="q2a2">A single container</label><br />
+            <input type="radio" id="q2a3" name="ds_q2" />
+            <label for="q2a3">A database table</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What command initializes a Docker Swarm?</p>
+          <form>
+            <input type="radio" id="q3a1" name="ds_q3" />
+            <label for="q3a1">docker swarm init</label><br />
+            <input type="radio" id="q3a2" name="ds_q3" />
+            <label for="q3a2">docker swarm start</label><br />
+            <input type="radio" id="q3a3" name="ds_q3" />
+            <label for="q3a3">docker swarm create</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What is a Docker Swarm service?</p>
+          <form>
+            <input type="radio" id="q4a1" name="ds_q4" />
+            <label for="q4a1">A scalable group of containers</label><br />
+            <input type="radio" id="q4a2" name="ds_q4" />
+            <label for="q4a2">A single image</label><br />
+            <input type="radio" id="q4a3" name="ds_q4" />
+            <label for="q4a3">A UI component</label>
+          </form>
+        </div>
+        <div class="content">
+          <p>What feature does Docker Swarm provide?</p>
+          <form>
+            <input type="radio" id="q5a1" name="ds_q5" />
+            <label for="q5a1">Load balancing</label><br />
+            <input type="radio" id="q5a2" name="ds_q5" />
+            <label for="q5a2">Image editing</label><br />
+            <input type="radio" id="q5a3" name="ds_q5" />
+            <label for="q5a3">Database indexing</label>
+          </form>
+        </div>
+        <div class="content" style="text-align: center">
+          <button type="submit" class="submit-button">Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="../Javascript/start_learn_html.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
